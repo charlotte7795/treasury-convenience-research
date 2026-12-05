@@ -1,0 +1,120 @@
+currency,measure,target_rows,nonmissing,missing,first,last,note
+AUD,outstanding_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,cb_held_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,net_supply_pct_gdp,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,outstanding_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,cb_held_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,net_supply_pct_gdp,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CAD,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,outstanding_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,cb_held_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,net_supply_pct_gdp,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+CHF,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,outstanding_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,cb_held_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,net_supply_pct_gdp,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+DKK,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,outstanding_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,cb_held_lcu_bn,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,net_supply_pct_gdp,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+EUR,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,outstanding_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,cb_held_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,net_supply_pct_gdp,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+GBP,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,outstanding_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,cb_held_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,net_supply_pct_gdp,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,outstanding_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+NZD,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,outstanding_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,cb_held_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,nominal_gdp_4q_lcu_bn,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,net_supply_pct_gdp,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,outstanding_public_date,19,19,0,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,holdings_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+SEK,gdp_public_date,19,0,19,2021-12-31,2026-06-30,"Germany matching panel is separate; zeros here are counts, never missing amounts imputed to zero"
+AUD,AGSSHTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,AGBTNHTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,SEMISHTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,AGSHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,TNOTHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,NSWTCHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,TCVHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,QTCHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,WATCHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,SAFAHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,TASCHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,NTTYHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,ACTTHSTOT,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_summary.csv
+AUD,ADBHFEB2017D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHJUL2017D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHJAN2018D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHOCT2018D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHMAR2019D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHOCT2019D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2020D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2020D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHMAY2021D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHDEC2021D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHJUL2022D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2022D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2023D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2024D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2024D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2025D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2025D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2026D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHSEP2026D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2027D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2027D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHMAY2028D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2028D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2029D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2029D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHMAY2030D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHDEC2030D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHJUN2031D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2031D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHMAY2032D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHNOV2032D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,ADBHAPR2033D,118,118,0,2017-01-31 00:00:00,2026-10-30 00:00:00,rba_ags_bonds.csv
+AUD,DSOSNAB,408,362,46,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOSNANC,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOSNAA,408,343,65,1992-09-30 00:00:00,2021-03-31 00:00:00,rba_d4.csv
+AUD,DSOSNANR,408,356,52,1997-01-31 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOSNAT,408,362,46,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOLNAB,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOLNANC,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOLNAA,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOLNANR,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOLNAT,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOGSAS,408,394,14,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOGSAL,408,394,14,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSONSOB,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSONSONC,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSONSOA,408,331,77,1992-09-30 00:00:00,2020-03-31 00:00:00,rba_d4.csv
+AUD,DSONSOT,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOMINAE,408,408,0,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv
+AUD,DSOMIRMS,408,316,92,1992-09-30 00:00:00,2026-08-31 00:00:00,rba_d4.csv

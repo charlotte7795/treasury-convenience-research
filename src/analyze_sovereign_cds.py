@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 from openpyxl import load_workbook
+from openpyxl.utils.datetime import from_excel
 from scipy.stats import norm
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,12 +26,20 @@ FACTORS = ["dlog_vix", "spx_return", "d_ig_bps", "d_hy_bps"]
 MARKET = ["vix_index", "spx_index", "ig_oas", "hy_oas"]
 
 
+def quote_date(value, epoch):
+    if isinstance(value, date):
+        return pd.Timestamp(value)
+    if isinstance(value, (int, float)) and np.isfinite(value) and 40000 < value < 60000:
+        return pd.Timestamp(from_excel(value, epoch))
+    return pd.NaT
+
+
 def load_cds(folder):
     workbook, extraction = [folder / name for name in FOREIGN_WORKBOOKS]
-    if not (workbook.is_file() and extraction.is_file()):
-        raise FileNotFoundError(f"Place the two local CDS workbooks described in {folder / 'README.md'} before rerunning.")
+    if not workbook.is_file():
+        raise FileNotFoundError(f"Place the raw CDS workbook described in {folder / 'README.md'} before rerunning.")
     wb = load_workbook(workbook, read_only=True, data_only=True)
-    data, metadata = [], []
+    data, metadata, checks = [], [], []
     for sheet in wb:
         rows = list(sheet.values)
         if not str(rows[0][0]).endswith("SOVEREIGN CDS"):
@@ -38,20 +47,41 @@ def load_cds(folder):
         currency = rows[2][1]
         tenor = "10y" if sheet.title.endswith("10Y") else "5y"
         metadata.append((currency, tenor, rows[3][1], rows[4][1]))
-        for row in rows:
-            if isinstance(row[0], date) and isinstance(row[1], (int, float)):
-                data.append((pd.Timestamp(row[0]), currency, tenor, float(row[1])))
+        old_dates, fixed_dates, serials = [], [], 0
+        for row in rows[10:]:
+            if not isinstance(row[1], (int, float)):
+                continue
+            dt = quote_date(row[0], wb.epoch)
+            if pd.isna(dt):
+                raise ValueError(f"Numeric CDS quote without a valid source date: {sheet.title} {row[:2]}")
+            if isinstance(row[0], date):
+                old_dates.append(dt)
+            else:
+                serials += 1
+            fixed_dates.append(dt)
+            data.append((dt, currency, tenor, float(row[1])))
+        checks.append(dict(currency=currency, tenor=tenor, sheet=sheet.title,
+                           excel_epoch=str(wb.epoch.date()), old_date_object_count=len(old_dates),
+                           fixed_count=len(fixed_dates), serial_dates_added=serials,
+                           old_first=min(old_dates) if old_dates else pd.NaT,
+                           old_last=max(old_dates) if old_dates else pd.NaT,
+                           fixed_first=min(fixed_dates), fixed_last=max(fixed_dates),
+                           duplicate_dates=len(fixed_dates)-len(set(fixed_dates)),
+                           independent_extraction_present=extraction.is_file()))
     wb.close()
     cds = pd.DataFrame(data, columns=KEY + [CDS])
     meta = pd.DataFrame(metadata, columns=["currency", "tenor", "country", "ticker"])
-    extracted = pd.read_excel(extraction,
-                              sheet_name="LONG_DATA", usecols=[0, 2, 3, 4])
-    extracted.columns = KEY + ["pdf_cds"]
-    extracted.tenor = extracted.tenor.str.lower()
-    comparison = cds.merge(extracted, on=KEY, how="outer", indicator=True, validate="one_to_one")
-    assert comparison._merge.eq("both").all()
-    assert comparison.cds.eq(comparison.pdf_cds).all()
-    assert len(meta) == 16 and cds.cds.gt(0).all() and cds.date.between(START, END).all()
+    if extraction.is_file():
+        extracted = pd.read_excel(extraction, sheet_name="LONG_DATA", usecols=[0, 2, 3, 4])
+        extracted.columns = KEY + ["pdf_cds"]
+        extracted.tenor = extracted.tenor.str.lower()
+        comparison = cds.merge(extracted, on=KEY, how="outer", indicator=True, validate="one_to_one")
+        assert comparison._merge.eq("both").all()
+        assert comparison.cds.eq(comparison.pdf_cds).all()
+    assert len(meta) == 16 and cds.cds.gt(0).all() and np.isfinite(cds.cds).all()
+    assert cds.date.between(START, END).all() and cds.date.dt.weekday.lt(5).all()
+    assert not cds.duplicated(KEY).any() and cds.date.dt.normalize().eq(cds.date).all()
+    cds.attrs["ingestion_audit"] = pd.DataFrame(checks)
     return cds, meta
 
 
@@ -350,6 +380,8 @@ def run(repo=ROOT, cds_inputs=INPUT, output=None, us_path=None):
     output.mkdir(parents=True, exist_ok=True)
     us_path = Path(us_path) if us_path else cds_inputs / "us_sovereign_cds.csv"
     cds, metadata = load_cds(cds_inputs)
+    cds.attrs["ingestion_audit"].to_csv(output / "sovereign_cds_ingestion_check.csv", index=False)
+    cds.to_csv(output / "sovereign_cds_daily_fixed.csv", index=False)
     rates, market = load_repo(repo)
     daily = cds.merge(rates, on=KEY, validate="one_to_one").dropna(subset=OUTCOMES)
     weekly = aggregate_weeks(daily).merge(market, on="week", how="left", validate="many_to_one")

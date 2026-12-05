@@ -1,0 +1,9 @@
+currency,status,definition
+CAD,Included,"G4 bonds at published par; excludes bills, government accounts and index uplift"
+GBP,Included with qualification,Conventional gilts; monetary-policy APF only
+SEK,Included,Conventional bonds matched to SO1xxx Riksbank holdings
+EUR,Separate scope sensitivity,"Long-term German general government, not federal-only Bunds"
+NZD,Included via D30; former result stays withdrawn,NZDM market nominal bonds; D30 RBNZ nominal holdings minus NZDM non-market RBNZ issuance; not LSAP-only
+AUD,Excluded from dynamics,Only one verified gross-stock anchor; no matched historical stock panel
+CHF,Excluded,Matching central-bank holdings not verified
+DKK,Excluded,Matching central-bank holdings not verified

@@ -1,6 +1,14 @@
 # Shared Data: Where to Start
 
-Updated November 19, 2026, with sovereign-CDS provenance and aggregate results. CIP outcomes retain the October 9 snapshot; risk/NZD workbooks were exported November 2 and public sovereign-supply sources collected November 3. Market accounting ends September 30; complete risk weeks end September 25; the earlier U.S. supply/inventory regressions end May 2026.
+Updated December 4, 2026 with AOFM/RBA Australian supply, corrected RBNZ D30 holdings, the raw CDS workbook and final mechanism/trading results. CIP outcomes retain the October 9 snapshot; market accounting ends September 30, foreign supply ends June 2026, and the earlier U.S. supply/inventory regressions end May 2026.
+
+## Latest Inputs and Outputs
+
+- `official/aofm_2026-12-04/`: all four supplied nominal bond stock/issuance/buyback/switch XLSX files, original bytes and source/checksum manifest.
+- `official/rbnz_d30_2026-11-17/`: nominal central-government holdings workbook and source notes. Do not substitute NZDM non-market issuance for RBNZ market holdings.
+- `refresh/sovereign_cds_2026-11-19/`: actual 16-series saved-value workbook, not only an empty request template. The parser restores 978 CAD 5Y Excel serial dates using the workbook epoch. Instrument metadata is not independently terminal-certified.
+- [Latest final results](../results/final_execution_2026-12-04/): scope receipts, actual monthly/quarterly panels, stock-flow bridges, coefficients, matched CDS samples and trading paths; 12 PNG/PDF figure pairs. These files restore to the corresponding `output/final_execution_2026-12-04/` paths.
+- [Pre-Australia results](../results/archive/pre_australia_2026-12-04/) and [pre-acquisition audit](../results/supply_audit_2026-12-04/) are historical snapshots. The corrected quarterly collection is `outputs/samim-stress-supply/sovereign_stress_supply_corrected_panel.csv`.
 
 ## Read or Analyze the Results First
 
@@ -67,6 +75,6 @@ Charlotte confirmed private-team sharing on October 22 and explicitly confirmed 
 
 ### Sovereign CDS
 
-`python -m src.analyze_sovereign_cds` recreates the weekly country regressions and rebound comparisons in `output/tables/`. This requires the two separately held source workbooks named in the [input inventory](refresh/sovereign_cds_2026-11-19/). Both workbooks cover USD senior sovereign CDS from the available dates through September 30, 2026. EUR uses German CDS. CAD uses the supplied CANPAC quotes, and the reported checks include omitting CAD. Quote-unit and reference-entity verification should use the Bloomberg description screens.
+`python -m src.analyze_sovereign_cds` recreates the weekly regressions and rebound comparisons using the included raw workbook. The separate independent extraction remains absent; its reconciliation is performed only if supplied. Date/count/value validation is not a substitute for contract metadata: EUR uses the supplied German curve and CAD uses supplied CANPAC labels, both conditional on source definitions. Existing DES/FLDS confirmation is requested, not another price-history download.
 
 For the U.S.-relative run, use a like-for-like daily USD senior sovereign CDS export for both 5Y and 10Y from January 2023 through September 2026. Supply a local `us_sovereign_cds.csv` with `date,tenor,us_cds` columns (ISO date, `5y` or `10y`, spread in bps) under the CDS snapshot directory, or pass `--us-cds PATH`. The original foreign workbooks do not contain either U.S. series. Without the U.S. file, the relative comparison table reports algebraic thresholds and leaves measured values blank.

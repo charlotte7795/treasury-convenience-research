@@ -4,11 +4,20 @@ from tempfile import TemporaryDirectory
 
 import numpy as np
 import pandas as pd
+from openpyxl.utils.datetime import CALENDAR_MAC_1904, CALENDAR_WINDOWS_1900, to_excel
 
 from src import analyze_sovereign_cds as cds
 
 
 class SovereignCDSTests(unittest.TestCase):
+    def test_excel_date_system_and_native_dates(self):
+        expected = pd.Timestamp("2023-01-03")
+        for epoch in (CALENDAR_WINDOWS_1900, CALENDAR_MAC_1904):
+            self.assertEqual(cds.quote_date(to_excel(expected, epoch), epoch), expected)
+            self.assertEqual(cds.quote_date(expected, epoch), expected)
+        self.assertTrue(pd.isna(cds.quote_date("#N/A", CALENDAR_WINDOWS_1900)))
+        self.assertTrue(pd.isna(cds.quote_date(100, CALENDAR_WINDOWS_1900)))
+
     @unittest.skipUnless(all((cds.INPUT / f).is_file() for f in cds.FOREIGN_WORKBOOKS),
                          "local source workbooks are needed for row-level reconciliation")
     def test_archived_workbooks_agree(self):

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-04",
+  "mode": "Audit only: no new regressions, financial data downloads or pipeline edits",
+  "inventory_rows": 63,
+  "protected_files_unchanged": {
+    "src/analyze_sovereign_cds.py": "a732838f06c916b5fd9ab6818be9bbe01e3ef8b1e50eb6dc6789c4070e07d335",
+    "src/analyze_treasury_interim.py": "75f09e7673a3b8ba79a8df2bd4fb69b74fa237977974da651b3f07d45329c4c6",
+    "src/analyze_risk_properties.py": "d561a07ce59df0c5daa82630a1c32e8155cdc2b5edb106eed20ef41738dd0de8",
+    "src/analyze_eq5_supply_extension.py": "e8445c3f2538b3065b11b58de1616d139d46d6d447ba2303bab1f2875441475c",
+    "src/analyze_treasury_paper_trades.py": "e0e72292ecfcae83b2e4b61b1ba79b6f2f2ef85bf88206c9f9ebf2d5d0684ca2",
+    "src/analyze_stress_supply_pilot.py": "6cf037e69fcc7b24ad0a8b410da224fa79f9e10810d5cf2b544030f65b0128e2",
+    "src/analyze_treasury_forecasting.py": "b6b2bf85df5708aedb34b1b75ddae9b4c92907fda618fdc651b37648016b5056",
+    "src/analyze_treasury_stationarity.py": "8336a4a1a991fdfc00bb94dca1f17f7a194f7b447538ca66b4aee75d86d4dc27",
+    "src/analyze_foreign_swap_spread_rebound.py": "5e355fddac10edac428f0f5b051372ff289e8c237cc6f8caa8a558210175b461",
+    "src/analyze_post_meeting_research.py": "d24de5233807b8ecac29f8ca7708f039cb205768eb498dc298acae54061fd65c",
+    "src/analyze_supply_dynamics.py": "ca21ecdb10ea42fc7677e8eae40d2071a894fd897d9ce26a080364791cd83eb0",
+    "src/analyze_eq5_supply_dealer_robustness.py": "a2beddefe5f850b7bfb36ecb90e24074e426e32449c7cda3788a91977a519d97",
+    "src/analyze_eq5_ust_extension_first_pass.py": "289c48026788e0b79d2ef3464e520eef9d4470bcbae429652d786bd107fdd5d9",
+    "src/analyze_treasury_model_selection.py": "5fb9e0964cd2edb57fa7425ae3c6ba36812552edcc8e16a51fe3f83284aa040e",
+    "src/analyze_treasury_final.py": "4bc3d601b99d29489406bd065512a3788ea27b5f62efc8f7194afb3a62f7c6c4",
+    "src/analyze_country_stress_attribution.py": "e21712ed9b26dd18334451b987c3ae53dd375d2f52d152fd293b01e7705db143",
+    "src/analyze_credit_risk_extension.py": "5e7afe9778d975f65fca6a4a8d1fda071555b4965fc4a4304ee99cb260a3c474",
+    "src/analyze_eq5_supply_dealer_official.py": "9a4241d57b181811c1dfa33df6c10711cb9c14799188c84ff6131a6ec848c7c3",
+    "notebooks/raw_and_processed_replication.ipynb": "403149a38697ee8683e1310d7493a00485e662697722f7b3469e8c63f9e74719",
+    "notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication.ipynb": "f8581136e93b2a7b5b9424606f1842f281b8b81d2c533cdd40475c235aa3da0c",
+    "notebooks/processed_data_replication.ipynb": "08ef539c25416e941ab8e6bb343d7ab3424c80908455e050da014ec8f41e2d5a",
+    "notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb": "55517f20b7bb76f46f63f33051a29e54ecf69f66670118a323c462a62adf9408"
+  },
+  "local_cds_source_sha256": "a263f4a7af3f82c6fb3515fc459aeb183ec77d0bef9b823857992d3f19bb8e97",
+  "missing_extraction": "Sovereign_CDS_5Y_10Y_Complete_Extracted.xlsx",
+  "scope": "Local project and collaboration copies, prior saved results, and official-source metadata"
+}

@@ -1,0 +1,2 @@
+currency,start,end,nominal_purchases_bn,active_apf_sales_bn,passive_maturity_runoff_bn,observed_holdings_change_bn,reconciliation_error_bn,scope
+GBP,2023-03-31,2026-06-30,0.0,90.77429999999998,179.5635,-270.3378000000001,-5.684341886080802e-14,Monetary-policy APF only; actual settlement/ISIN nominal records

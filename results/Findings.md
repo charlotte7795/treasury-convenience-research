@@ -1,4 +1,6 @@
-# Treasury Convenience: Final Research Findings
+# Treasury Convenience: Historical Accounting Findings
+
+Historical October accounting snapshot. The controlling December 4 economic/trading conclusions are in [Final Research Findings](final_execution_2026-12-04/Final_Research_Findings.md) and notebook Sections 15R-15S. The text below is retained for history, not the current supply or execution conclusion.
 
 Updated: 2026-10-09
 

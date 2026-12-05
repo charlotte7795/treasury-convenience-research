@@ -1,8 +1,17 @@
 # Treasury Convenience: Raw Replication and the Recent Rebound
 
-Research workspace for Charlotte Liu and Qiyuan Cong. Updated November 19, 2026, with the sovereign-CDS and time-series extensions. CIP outcomes use the October 9 quote snapshot, monthly accounting ends September 30, weekly risk tests end September 25, and the earlier U.S. supply/inventory regressions end May 2026. This synchronization is not a new market-data download.
+Research workspace for Charlotte Liu and Qiyuan Cong. Updated December 4, 2026, including the validated Australian supply files, corrected NZD holdings, repaired CDS dates and post-signal trading evaluation. CIP quotes retain the October 9 snapshot; monthly accounting ends September 30, weekly risk tests end September 25, and the foreign-supply mechanism sample ends June 2026. New official supply inputs do not extend the frozen price sample.
 
-**Latest research:** the [executed canonical notebook](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb) includes Extension 1 on sovereign CDS and Extension 2 on Treasury-convenience forecasts and paper trading. Start with the [current progress summary](docs/Current_Progress.md). The [project proposal](assignment/Project%20Proposal.pdf) describes the planned extensions.
+**Latest research:** notebook **15R-15S** and [Final Research Findings](results/final_execution_2026-12-04/Final_Research_Findings.md) control the economic/trading conclusions. Read the [executed notebook](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb) or [current progress](docs/Current_Progress.md). The [project proposal](assignment/Project%20Proposal.pdf) and teammate presentations are preserved rather than regenerated.
+
+## December 4 Update
+
+- [Final tables and 12 PNG/PDF figure pairs](results/final_execution_2026-12-04/) and a [downloadable results bundle](results/Final_Research_Results_2026-12-04.zip).
+- Australia: 55 matched face-value months / 19 quarter-ends, with 1,006 positive RBA bond-month positions reconciled. Outside-RBA nominal stock rises AUD 164.75bn from March 2023 to June 2026; about 64.6% corresponds to lower RBA holdings. The reductions align with maturities, not independently observed gross active trades.
+- Supply remains inconclusive after the predeclared Australia and broader-Germany additions. Core-plus-Australia net-change slopes are +10.24/+5.85 bp per 10 GDP pp, with 95% intervals spanning zero. Do not keep adding specifications to seek significance.
+- All 978 Canadian 5Y Excel-serial dates are recovered. Raw CDS coefficients reproduce the archived results; curve identity/units remain conditional on supplied metadata. Joint supply/CDS tests have 42 rows and 13 quarters at each tenor, with different eligible countries and imprecise coefficients.
+- Corrected equal-weight MA(1) trading proxy: +2.59 bp gross / -15.41 bp at an illustrative 0.25 bp cost, on identical 72 origins. The old +21.58 bp headline is superseded because of sample and entry-timing differences. This is a normalized DV01 spread-P&L proxy, not actual investment returns.
+- [Audit snapshot](results/supply_audit_2026-12-04/Audit_Report.md), [pre-Australia history](results/archive/pre_australia_2026-12-04/), [changelog](results/final_execution_2026-12-04/Changelog.md), and [remaining metadata confirmation](results/final_execution_2026-12-04/Remaining_Data_Gaps.md). The initial NZD net-supply screen remains withdrawn.
 
 ## Research Question
 
@@ -22,14 +31,14 @@ We reconstruct government-bond covered interest parity (CIP) deviations from Blo
 - AUD, Germany/EUR and SEK have the largest negative country contrasts on the same dates. The common U.S. term is counted once; this is accounting, not causal attribution.
 - Sovereign CDS: country and week fixed-effects slopes for the foreign local yield-minus-swap spread are +0.255 at 5Y and +0.232 at 10Y. The CDS-implied 2023-to-2026 movement is negative while the actual foreign contribution is positive in the matched windows. The U.S.-relative specification is implemented and the deck reports the required U.S. CDS moves. Realized U.S.-relative estimates require the two missing daily U.S. series.
 - One-week forecasts: the random walk leads both fixed-eight baskets by RMSE. GARCH leads 5Y basket variance forecasts by QLIKE, while EWMA leads 5Y bilateral spreads. Paper-trading results are sensitive to costs and entry time.
-- Fixed-baseline net-supply associations remain positive in a six-market scope sensitivity. Standardized net-minus-gross intervals all include zero; historical release vintages are not fully verified. No stronger explanatory-power or causal claim is made.
+- The former NZD-based fixed-exposure net-supply screen is withdrawn. Corrected D30 NZD and validated AOFM Australia enter the final quarterly mechanism tests; those tests do not robustly establish supply as the explanation for the rebound. Historical release vintages remain unverified, so no Supply-ARMAX is introduced.
 
 This is a completed **bounded raw replication plus descriptive extension**. It is not exact replication of every figure/table in the paper, independently validated dollar-convenience estimation, or causal identification.
 
 ## Start Here
 
 1. [Current progress, evidence dates and remaining gaps](docs/Current_Progress.md).
-2. [Full executed notebook](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb), the canonical research log. Section 15C is the reviewed monthly accounting; Extension 1 precedes Sections 15J–15O, which form Extension 2.
+2. [Full executed notebook](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb), the canonical research log. Section 15C controls monthly accounting, 15R final supply/CDS, and 15S corrected trading. Earlier sections preserve history, not competing final headlines.
 3. [Editable extensions deck](results/extensions.pptx) covers sovereign CDS, stationarity, model selection, forecast errors, volatility and paper trading. [Presentation PDF](results/Treasury_Convenience_Final_Presentation.pdf) and [editable PowerPoint](results/Treasury_Convenience_Final_Presentation.pptx) preserve the earlier descriptive presentation, not all November extensions.
 4. [Shared data and quick start](data/README.md): public inputs, authorized Bloomberg value exports, the refresh workbook and ready-to-analyze panels.
 5. [Notebook source](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication.ipynb), [result tables](results/tables/) and [figures](results/figures/). Section 15D is the older May-end risk diagnostic, superseded by Sections 15E-15F.
@@ -53,7 +62,7 @@ python -m unittest discover -s tests
 python -m src.build_research_notebook --execute
 ```
 
-The recorded snapshot requires no live Bloomberg connection. The source and executed notebooks preserve historical sections; do not interpret every historical draft result as the controlling latest result.
+The recorded snapshot requires no live Bloomberg connection. After restoration, `python -m src.finalize_supply_research` reproduces the final economic/trading outputs. The source and executed notebooks preserve historical sections; do not interpret every historical draft or presentation as the controlling latest result.
 
 ## Repository Contents
 

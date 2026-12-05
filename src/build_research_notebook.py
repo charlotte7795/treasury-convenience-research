@@ -43,9 +43,9 @@ cells = [
 
 ## Raw Bloomberg Replication Notebook
 
-Updated: 2026-11-19. CIP outcomes retain the October 9 quote snapshot and monthly accounting through September 30. The new risk/NZD exports contain observations through September 30; weekly risk models use complete weeks through September 25. U.S. supply/inventory regressions still end in May 2026. Section 15D's older VIX-only test ends May 29 and is retained as a historical snapshot.
+Updated: 2026-12-04. CIP outcomes retain the October 9 quote snapshot and monthly accounting through September 30. Weekly risk models use complete weeks through September 25. **Sections 15R-15S contain the final locked supply tests, repaired CDS ingestion, advisor figures and corrected trading performance.** Sections 15P-15Q preserve the preceding work. The invalid NZD measurement and non-executable trading headlines remain withdrawn/superseded. Earlier U.S. supply/inventory regressions still end in May 2026.
 
-**Reviewed accounting baseline: Section 15C.** Extension 1 covers sovereign CDS, followed by Extension 2 on stationarity, forecasting and trading.  Sections 15E-15G cover risk tests and country stress attribution. Sections 15H-15I compare pre-sample debt exposures and a narrower net bond stock on matched stress weeks. Convenience levels rebounded, but the recent stress-week evidence does not establish restored safe-haven behavior. These are relative-price associations, not causal effects or exact Table 5 replication.
+**Reviewed accounting baseline: Section 15C; final economic/trading evidence: 15R-15S.** Outside-CB stocks rose across the measured markets, but the locked quarterly tests do not robustly explain spread compression, including after CDS adjustment. The random walk leads the basket forecasts; corrected zero-cost trading gains are small and uncertain and turn negative under an illustrative cost. Convenience levels rebounded, but this does not establish restored safe-haven behavior or executable profits. The former net-supply screen in 15I is withdrawn.
 
 The deliverable is a bounded raw G10 5Y/10Y replication plus a descriptive relative-convenience extension. It does not claim exact replication of every paper figure/table or causal identification.
 
@@ -1665,77 +1665,11 @@ Collect matched nominal central-government marketable debt outstanding, the face
         r"""
 ## 15I. Does Subtracting Central-Bank Holdings Change the Stress Result?
 
-### Matched-sample design and data
+**Withdrawn on December 4, 2026.** The NZDM workbook's Definition tab classifies its RBNZ column under non-market securities issued to the central bank. It is not total RBNZ holdings of marketable government bonds and does not measure the LSAP portfolio. The former four-/six-market net-supply coefficients in this section must not be used as research evidence. The original source files and old tables remain archived for audit; the default calculation now rejects this scope.
 
-Compare general-government debt from Section 15H with gross bond stock and net bond stock on the **same countries and weeks**. Hold the stock observation quarter fixed: 2021 Q4 for CAD/GBP/NZD/SEK, then 2022 Q2 for the same four, then add AUD and finally Germany. Australia's June 2022 gross leg is AUD 830.512 billion from [AOFM's original 2021-22 report, Note 2](https://www.aofm.gov.au/sites/default/files/2022-10-14/AOFM_Annual%20Report%202021-22_PRINT%20FA%20v2.pdf); the holding comes from [RBA A3.1, AGSHSTOT](https://www.rba.gov.au/statistics/tables/). The original collection is in `outputs/samim-stress-supply/sovereign_stress_supply_public_panel.csv` and its workbook. GBP subtracts only monetary-policy APF holdings. These are market-specific bond-stock measures, not matched 5Y/10Y issuance or tradable free float.
+The [RBNZ description of its balance sheet](https://www.rbnz.govt.nz/financial-markets/using-our-balance-sheet-to-support-monetary-and-financial-stability/our-response-to-covid-19) distinguishes non-market domestic-liquidity bonds from the LSAP programme. The correct nominal debt/secondary-market data lead is [RBNZ D30](https://www.rbnz.govt.nz/statistics/series/new-zealand-debt-securities/holdings-of-central-government-debt-securities). Its published financial-corporation total must not be mistaken for central-bank holdings either.
 
-Germany is a **scope sensitivity** using long-term general-government securities at face value in both [ECB CSEC (issuance)](https://data.ecb.europa.eu/data/datasets/CSEC/CSEC.M.N.DE.W0.S13.S1.N.L.LE.F3.L._Z.EUR._T.F.V.N._T) and [ECB SHSS (euro-area central bank holdings)](https://data.ecb.europa.eu/data/datasets/SHSS/SHSS.Q.N.U2.DE.S121.S13.N.A.LE.F3.L._Z.XDC._T.F.V.N._T). This pair is not federal-only Bund supply. The complete 19-quarter supplemental series is saved separately; it is not silently substituted into the federal target panel. The latest holdings observation is provisional, and neither current download establishes a historical release vintage.
-
-The quarter labels precede the stress sample, but most exact value vintages and publication dates are not verified. **This is a fixed-baseline, latest-vintage sensitivity; not an as-of backtest.** No later exposure observations are used in these estimates. Compare one cross-country slope per week, using the unchanged VIX labels and outcome calendars from Section 15G. The exposure is in units of 10 GDP percentage points. To avoid mistaking different cross-country dispersion for economic strength, also compare the associations for one full-cohort standard deviation of each exposure. HAC intervals are exploratory and conditional on this small, selected set of markets.
-"""
-    ),
-    code(
-        r"""
-from src.analyze_stress_supply_pilot import run_paired_diagnostic
-supply_exposures, supply_estimates, supply_advantage = run_paired_diagnostic()
-supply_government = supply_estimates.query("outcome == 'd_x_govt_raw_bps'")
-supply_full = supply_government.query("omitted == 'none' and sample in ['all', 'ex_tariff']")
-display(supply_exposures.round(3))
-display(supply_full[['design', 'tenor', 'sample', 'exposure', 'n_stress',
-    'bps_per_10pp', 'ci_low', 'ci_high', 'bps_per_full_cohort_sd']].round(3))
-"""
-    ),
-    code(
-        r"""
-import matplotlib.pyplot as plt
-
-fig, axes = plt.subplots(1, 2, figsize=(10, 4), sharex=True, sharey=True)
-design_labels = {'2021Q4_four': '2021 Q4 | 4 markets', '2022Q2_four': '2022 Q2 | 4 markets',
-                 '2022Q2_plus_AUD': '2022 Q2 | add Australia', '2022Q2_plus_AUD_DE': '2022 Q2 | add Germany'}
-plot_data = supply_full.query("sample == 'ex_tariff'")
-for ax, tenor in zip(axes, ['5y', '10y']):
-    for field, label, color, offset in [
-        ('imf_gross_pct_gdp', 'IMF gross debt', '#655F73', -0.18),
-        ('gross_market_pct_gdp', 'Gross bond stock', '#AA6B20', 0),
-        ('net_market_pct_gdp', 'Net bond stock', '#007C72', 0.18),
-    ]:
-        part = plot_data.query("tenor == @tenor and exposure == @field").set_index('design').loc[list(design_labels)]
-        ax.scatter(part.bps_per_full_cohort_sd, [j + offset for j in range(len(design_labels))],
-                   label=label, color=color, s=34)
-    ax.axvline(0, color='0.45', linewidth=0.8)
-    ax.set(yticks=range(len(design_labels)), yticklabels=list(design_labels.values()), title=tenor.upper(),
-           xlabel='Stress slope, bps per cohort SD')
-    ax.grid(axis='x', alpha=0.2)
-axes[0].invert_yaxis()
-axes[0].legend(loc='lower center', bbox_to_anchor=(1.05, -0.38), ncol=3, frameon=False)
-fig.suptitle('Gross versus net supply | excluding the two April 2025 tariff weeks')
-fig.tight_layout()
-plot_path = FIGURE_DIR / 'stress_supply_gross_net_comparison.png'
-fig.savefig(plot_path, dpi=160, bbox_inches='tight')
-plt.close(fig)
-display(Image(filename=str(plot_path)))
-"""
-    ),
-    code(
-        r"""
-supply_net = supply_government.query("exposure == 'net_market_pct_gdp'")
-display(supply_net.query("sample == 'ex_tariff' and omitted != 'none'")[
-    ['design', 'tenor', 'omitted', 'bps_per_10pp', 'ci_low', 'ci_high']].round(3))
-display(supply_net[supply_net['sample'].str.startswith('ex_episode_')].groupby(
-    ['design', 'tenor']).bps_per_10pp.agg(['min', 'max', 'count']).round(3))
-display(supply_advantage.query("sample == 'ex_tariff'").round(3))
-"""
-    ),
-    md(
-        r"""
-### Result and stopping rule
-
-- In the four-country 2021 Q4 design, excluding the tariff weeks, the 5Y/10Y slope is **+0.26/+0.30 bps per 10 GDP percentage points** for gross bonds and **+0.63/+0.54** for net bonds. After scaling by the cross-country standard deviation, the comparison is **+0.54/+0.61** versus **+0.77/+0.66 bps**. The 10Y gain in magnitude is small on the comparable scale.
-- Moving to 2022 Q2 and adding Australia leaves the net slopes positive (**+0.70/+0.61** without tariff weeks); also adding Germany leaves **+0.60/+0.52**. Both signs survive dropping any one country in that six-market design, but some intervals cross zero. Dropping any one observed contiguous stress block from the full sample preserves both signs. The four-country 5Y result changes sign without Sweden (**about -0.14 bps** without tariff weeks); its 10Y result falls to **about +0.08**.
-- The formal same-week comparison uses the **difference** of the two standardized slopes, including their covariance. All exploratory intervals cover zero. For the six-market sample without tariff weeks, the differences are **+0.25 bps [-0.24, +0.74]** at 5Y and **+0.10 bps [-0.49, +0.70]** at 10Y. This does not establish a stronger association after subtracting central-bank holdings.
-- For the 2021 Q4 design without tariff weeks, the net association mainly loads onto **minus the foreign swap spread** (about **+0.64/+0.42 bps** per 10 points), not the benchmark-CIP component (about **-0.01/+0.12 bps**). The common U.S. term drops out of a cross-country slope by construction. This locates the association in the relative price; it does not identify a supply shock or demonstrate that net stock predicts better out of sample.
-
-The net-stock signal is worth reporting as a sensitivity, **not as a standalone mechanism or the headline capstone claim**. Do not promote it to a point-in-time panel until scope-matched holdings and pre-event vintages are verified. Outstanding gaps are Danish and Swiss matched holdings, German federal-only holdings if that scope is required, and the historic vintages of holdings and GDP. [The authors' public release](https://cip.jesseschreger.com/data/2024q4) ends in June 2025 and does not resolve these exposure gaps. A dated static-vintage baseline with confirmed holdings and GDP is a useful intermediate step; a fully rolling historical-vintage model is not required to report the bounded diagnostic.
+Section 15P starts again from audited scopes: it preserves the three-market baseline and restores NZD only through the newly reconciled D30 construction. It does not reinstate the invalid Section 15I coefficients. This correction does **not** change government-CIP raw quotes, the Equation 6 identity or the rebound accounting.
 """
     ),
     md(
@@ -1756,10 +1690,12 @@ from src.analyze_sovereign_cds import FOREIGN_WORKBOOKS, INPUT as CDS_INPUT, run
 
 cds_archive_tables = PROJECT_ROOT / "results" / "tables"
 cds_archive_figures = PROJECT_ROOT / "results" / "figures"
-if all((CDS_INPUT / workbook).is_file() for workbook in FOREIGN_WORKBOOKS):
+if (CDS_INPUT / FOREIGN_WORKBOOKS[0]).is_file():
     run_sovereign_cds()
+    print("CDS provenance: rebuilt from the archived raw workbook with epoch-aware serial-date conversion. Independent extraction is unavailable unless separately supplied.")
     cds_table_dir = cds_figure_dir = TABLE_DIR
 else:
+    print("CDS provenance: source workbooks are absent; displaying archived aggregate results, not a raw-data rerun.")
     cds_table_dir = cds_archive_tables
     cds_figure_dir = cds_archive_figures
 cds_coverage = pd.read_csv(cds_table_dir / "sovereign_cds_coverage.csv")
@@ -1947,7 +1883,9 @@ display(one_week_volatility.style.format({**{c: "{:.1%}" for c in coverage_colum
         r"""
 GARCH has the lowest basket QLIKE, while EWMA leads on the bilateral sample. The basket GARCH intervals cover 87.7% and 97.3% at nominal 80% and 95% coverage. The comparison assesses uncertainty around the mean forecast. See the [volatility results](../results/tables/treasury_one_week_volatility.csv).
 
-## 15O. Weekly 5Y Paper Trading
+## 15O. Archived Weekly-Mean Paper-Trading Arithmetic
+
+**Historical diagnostic, superseded for trading interpretation by Section 15Q.** The initial weekly mean occurs before the forecast is complete, so it is not an executable entry mark.
 
 The signal is the sign of each MA(1) or AR(1) bilateral forecast. A positive forecast of $\Phi$ opens a long U.S. Treasury position and a short USD-hedged foreign government bond position with matched USD DV01 on the two legs. A negative forecast reverses the positions. The spread P&L proxy is signed DV01 weight times the realized next-week change in the bilateral convenience spread. Each simulated position closes after one week.
 
@@ -1972,6 +1910,230 @@ Equal weight is profitable at zero cost for both signals. At 0.50 bps only the G
     ),
     md(
         r"""
+## 15P. Dynamic Supply Changes After the Mentor Meeting
+
+**Historical intermediate stage. Section 15R controls the final supply tests and figures; corrected NZD measurement here is retained.**
+
+### Scope and test
+
+This is a different question from the fixed-exposure stress screen: do **changes over time** in recorded bond balances and central-bank holdings covary with foreign bond-minus-swap repricing? The positive outcome $y_i^{govt}-r_i^{swap}$ contributes positively to Treasury convenience. No new Bloomberg quotes are required.
+
+Keep CAD, GBP and SEK as the original baseline. Add reconciled NZD from D30 as a fourth market, with or without German **general-government** long-term face-value debt in separate sensitivities; Germany is not a federal-only Bund substitute. UK holdings cover monetary-policy APF only. Use complete quarterly means of three monthly rate means (each month needs at least 15 joint quote dates and a stable benchmark), matched to actual quarter-end stocks. Regress quarterly rate changes on balance changes scaled by the previous quarter's trailing-four-quarter GDP:
+
+$$
+\Delta N_{i,q}=\Delta G_{i,q}-\Delta H_{i,q},
+\qquad
+\Delta b_{i,q}=\alpha_i+\tau_q+\beta\frac{\Delta N_{i,q}}{GDP^{4Q}_{i,q-1}/10}+\epsilon_{i,q}.
+$$
+
+Each coefficient is in bps per **10 GDP percentage points** of balance change. A second specification separates gross balance change and negative holdings change; a third uses the previous quarter's net balance change. A balance change is not an identified issuance shock, and a holdings reduction can include maturities rather than active sales. Country and quarter effects absorb fixed market differences and common global repricing. The resulting associations concern **relative cross-country variation** and cannot rule out a common global QT effect.
+
+The matched sample is 2023 Q1–2026 Q2: only **14 quarterly time observations**, not 42/56/70 independent macro shocks. Report quarter-score calendar HAC at 2 and 4 quarters with exploratory t(T−1) intervals. The latest-vintage inputs and lagged observations do not establish what a forecaster knew at the time.
+
+### NZD D30 measurement bridge
+
+The supplied D30 workbook was published November 17 and contains 136 actual months, July 2015–October 2026. Its dedicated nominal **Reserve Bank** series is `ROSN.MAB2.P1ZZD`; do not use the broader financial-corporation total or call it LSAP-only. To match the market-bond universe, remove NZDM's non-market RBNZ issuance from D30 RBNZ holdings and use NZDM Market Nominal Bonds as gross stock:
+
+$$
+G^{market}=G^{NZDM,market},\qquad
+H^{market}=H^{D30,RBNZ}-I^{NZDM,nonmarket\ to\ RBNZ},\qquad
+N^{outside\ RBNZ}=G^{market}-H^{market}.
+$$
+
+All **19** quarter-ends from 2021Q4–2026Q2 reconcile: D30 nominal total equals NZDM nominal total, and the resulting outside-RBNZ balance equals D30's nominal secondary-market memo. Blank D30 EQC cells are **not** filled with zero; the separate NZDM source records zero EQC/SRESL amounts on these dates. Other public holders can remain, so this is not pure private-sector free float. Holdings changes include maturities and all relevant RBNZ portfolios, not identified QE purchases or active QT sales. Monthly D30 observations do not enlarge the 14-quarter matched sample, and this latest vintage does not establish historical release-time availability.
+""",
+        "supply-dynamics-method",
+    ),
+    code(
+        r"""
+from src.analyze_supply_dynamics import main as analyze_dynamic_supply
+dynamic_supply_panel, dynamic_supply_fits = analyze_dynamic_supply()
+display(pd.read_csv(TABLE_DIR / 'supply_scope_audit.csv'))
+dynamic_primary = dynamic_supply_fits.query(
+    "omitted == 'none' and hac_quarters == 2 and spec in ['net', 'lag_net'] and outcome == 'd_bond_minus_swap_bps'")
+display(dynamic_primary[['cohort', 'tenor', 'spec', 'predictor', 'beta', 'ci_low',
+                         'ci_high', 'quarters', 'residualized_exposure_sd']].round(3))
+scope_audit = pd.read_csv(TABLE_DIR / 'nzd_d30_quarterly_scope_audit.csv')
+display(scope_audit.iloc[[0, -1]][['quarter_end', 'd30_rbnz_bn', 'nzdm_nonmarket_rbnz_bn',
+    'outstanding_lcu_bn', 'cb_held_lcu_bn', 'net_outside_rbnz_bn', 'scope_reconciled']])
+display(Image(filename=str(FIGURE_DIR / 'supply_dynamic_paths.png')))
+display(Image(filename=str(FIGURE_DIR / 'supply_dynamic_coefficients.png')))
+display(Image(filename=str(FIGURE_DIR / 'nzd_d30_supply_sensitivity.png')))
+""",
+        "supply-dynamics-results",
+    ),
+    md(
+        r"""
+### Interpretation
+
+The contemporaneous net-change coefficients in the three-market sample are **+3.04 bps at 5Y** and **−2.60 bps at 10Y** per 10 GDP points, with very wide intervals including zero. Adding Germany changes them to **+9.93/+4.97**, again with intervals including zero. Splitting gross stock and central-bank holdings does not deliver a precise, consistently signed supply explanation.
+
+The three-market **lagged** net-change slopes are positive (**+38.03/+20.76**) and their HAC-2 intervals exclude zero. This is not a robust leading-indicator result: adding broader-scope Germany changes them to **+18.31/+3.74** with both intervals spanning zero. The short sample, small residualized stock variation, different issuer universes, smoothing and unverified historical vintages prevent a causal or predictive interpretation. Do not select only the favorable lagged coefficients.
+
+With corrected D30 NZD, the four-market contemporaneous slopes are **+9.14/+5.45**, with HAC-2 95% intervals **[-14.83, 33.11]/[-15.03, 25.93]**. The lagged slopes become **-1.10/-5.43**, both with intervals spanning zero. Adding Germany gives contemporaneous slopes **+6.94/+4.55**, again imprecise. The earlier favorable three-market lag result therefore fails even when adding a fourth nominal-market construction, without relying on Germany's broader issuer scope.
+
+NZD's corrected marketable RBNZ holdings decline from **NZD 50.093bn** in 2021Q4 to **11.691bn** in 2026Q2. The corresponding outside-RBNZ stock rises from **73.702bn** to **182.087bn**. These large balance movements demonstrate why using the old NZDM non-market issuance column was materially misleading; they do not identify a supply shock or explain the convenience rebound by themselves.
+
+The defensible finding remains that the available data **do not yet establish supply as the explanation for the rebound**. They also do not establish that supply has no role. D30 fixes an important measurement gap, not causal identification. Broader scope-aligned histories and real-time publication evidence matter more than another full yield/swap download. The original November workbook and invalid Section 15I results stay archived and superseded.
+""",
+        "supply-dynamics-interpretation",
+    ),
+    md(
+        r"""
+## 15Q. Trading Evaluation with Post-Signal Marks
+
+Keep the two no-drift signals and the original expanding-window estimates; do not search for new models or thresholds after seeing these results. Use equal weights and exactly the **same forecast origins** for all comparisons:
+
+1. Archived next-week weekly-mean change: arithmetic reference only, not executable.
+2. First common observed session **after** the origin to the last joint session of the following completed week.
+3. The same next-session construction one week later.
+
+Require all eight markets and complete price windows through September 30. Missing quote days are never filled. The signal still forecasts a weekly-average change, not the new close-to-close target; this is a timing/target sensitivity, not a separately tuned close-price strategy.
+
+Report zero cost and an **assumed 0.25 bp total round-trip cost** against deployed spread budget. No claim is made that this cost covers an executable bond, swap and FX hedge portfolio. Means, volatility and $\sqrt{52}\,\bar{P}/s_P$ describe a **spread-P&L proxy**, not investable total/excess returns. The 52-week scaling conditions on eligible weeks; excluded origins are not invented zero returns. Without a capital, financing, carry, roll and execution convention, do not fabricate a base-100 NAV or alpha.
+""",
+        "trading-review-method",
+    ),
+    code(
+        r"""
+from src.review_trading_evaluation import run as review_trading
+trading_review, trading_paths = review_trading(blp_points)
+display(trading_review[['method', 'signal', 'roundtrip_cost_bps', 'n_weeks',
+    'cumulative_net_bps', 'mean_weekly_bps', 'sd_weekly_bps', 'proxy_sharpe',
+    'max_drawdown_bps']].round(3))
+display(Image(filename=str(FIGURE_DIR / 'trading_review_timed_pnl.png')))
+display(Image(filename=str(FIGURE_DIR / 'trading_review_mean_uncertainty.png')))
+""",
+        "trading-review-results",
+    ),
+    md(
+        r"""
+### Interpretation and data decision
+
+On the common **72-origin** sample, MA(1)/AR(1) weekly-mean arithmetic gives approximately **+20.44/+19.51 bps gross**. Post-signal next-session marks reduce this to **+2.59/+2.45 bps**, and to **−15.41/−15.55 bps** after the assumed 0.25 bp cost. The corresponding proxy Sharpe ratios are approximately **−1.13/−1.31**. Even the zero-cost next-session mean has an exploratory interval spanning zero. The delayed-next-session check is also negative at the assumed cost.
+
+This does **not** demonstrate a reliably profitable executable strategy. A useful capstone contribution is to show that a small forecasting improvement or attractive weekly-mean arithmetic does not survive a more defensible marking convention. Keep the result rather than adding rules to recover historical gains.
+
+No new broad Bloomberg download is required for these completed tests. The initial [RBNZ D30](https://www.rbnz.govt.nz/statistics/series/new-zealand-debt-securities/holdings-of-central-government-debt-securities) download was blocked by HTTP 403, but the supplied manual copy now resolves that access gap. Section 15P reconstructs and audits marketable nominal NZD holdings; no repeat D30 download is needed. Actual synchronized bid/ask, portfolio-leg DV01 and financing data are needed only to upgrade the trading proxy to an executable return claim; no such upgrade is asserted here. Do not add supply to the forecasting model using backdated quarter-end observations: historical publication dates/vintages remain unverified.
+""",
+        "trading-review-interpretation",
+    ),
+    md(
+        r"""
+## 15R. Final Sovereign Supply Mechanism Tests
+
+### Locked scope and interpretation
+
+Use the corrected CAD/GBP/NZD/SEK core, add **validated Australia** in the predeclared extension, and retain separately labeled German **general-government / euro-area central-bank** sensitivities. The supplied AOFM files resolve the earlier download barrier. FaceValue contains negative liabilities: reverse that sign, use the observed total, and retain individual blanks. The AUD nominal Treasury Bond universe includes the nominal green bond but excludes indexed bonds, bills and semis. All 55 month-ends (2021Dec-2026Jun) and 19 quarter-ends match the RBA holdings; 1,006 positive bond-month holdings match gross face amounts by maturity/coupon. The 32 RBA bond series reconcile to AGSHSTOT. Earlier failed-download records are historical, not current gaps. CHF/DKK remain excluded without compatible holdings.
+
+The main quarterly window is **2023Q1-2026Q2**, with actual stocks back to 2021Q4. Long-horizon stock comparisons use March 2023 and June 2026, paired to common actual quote sessions at/before those dates; same-quarter mean repricing is retained as a sensitivity. The annual-mean rebound decomposition is a different, explicitly labeled comparison.
+
+$$
+N=G-H,\quad \Delta N=\Delta G-\Delta H,\qquad
+\Delta(N/GDP)=\Delta N/GDP_0+N_1(1/GDP_1-1/GDP_0).
+$$
+
+The first two contributions are **balance changes**, not independently verified net issuance or active central-bank sales. The denominator effect is reported separately. CAD scope includes the published G4 bonds/notes qualification; UK subtracts APF, not all BoE portfolios. German all-denomination S13 debt can have stock-flow/FX adjustments and is not Bund free float.
+
+Run only the predeclared contemporaneous net/gross models, one-quarter lag, separate gross/holdings components, identical-sample net-versus-gross, country deletion and HAC-2/4. Country and quarter FE identify relative cross-country association, not a common global QT effect. Do not choose a favorable subset or add models to obtain significance. This is **our mechanism test**, not exact replication of the paper's Eq.8/9 or Tables 6/7/A4. A new US ex-Fed series is not required for this single-tenor quarter-FE design: its common variation would be absorbed.
+""",
+        "final-supply-method",
+    ),
+    code(
+        r"""
+from src.finalize_supply_research import main as finalize_research, OUT as FINAL_EXECUTION
+import contextlib
+import io
+with contextlib.redirect_stdout(io.StringIO()):
+    final_supply_endpoints, final_supply_fits, final_joint_cds, final_trade, final_forecasts = finalize_research()
+display(final_supply_endpoints[['currency','tenor','delta_gross_bn','delta_holdings_bn',
+    'delta_net_bn','delta_net_fixed_gdp_pp','delta_net_ratio_pp','spread_compression_bps',
+    'quarter_mean_spread_compression_bps']].round(3))
+display(final_supply_fits.query("omitted == 'none' and hac_quarters == 2 and outcome == 'd_bond_minus_swap_bps'")
+    [['cohort','tenor','spec','predictor','beta','ci_low','ci_high','n','quarters']].round(3))
+for name in ['05a_supply_stocks','05a2_nominal_supply_stocks','05b_supply_change_accounting',
+             '05c_supply_vs_compression','05d_supply_coefficient_intervals']:
+    display(Image(filename=str(FINAL_EXECUTION / 'figures' / f'{name}.png')))
+display(pd.read_csv(FINAL_EXECUTION / 'australia_endpoint_flow_accounting.csv').round(6))
+display(Image(filename=str(FINAL_EXECUTION / 'figures/05e_australia_flow_bridge.png')))
+""",
+        "final-supply-results",
+    ),
+    md(
+        r"""
+### What the supply results mean
+
+From March 2023 to June 2026, outside-measured-CB stock rises in all four core markets, Australia and broader Germany. Both gross-stock increases and holdings reductions contribute. These simultaneous trends are **consistent with**, but do not identify, supply pressure: the unchanged core quarterly net slopes are **+9.14 bps at 5Y (95% CI -14.83 to +33.11)** and **+5.45 at 10Y (-15.03 to +25.93)** per 10 GDP pp balance change. Adding Australia gives **+10.24 [-10.22,30.69] / +5.85 [-14.79,26.49]**; also adding broader Germany gives **+7.91 [-11.23,27.04] / +4.95 [-15.46,25.35]**. Lagged, gross/holdings split, HAC-4 and country-deletion checks do not deliver a stable precise explanation. The four predeclared cohorts have 56/70/70/84 rows per tenor but still only 14 quarters. All specifications remain in `supply_final_regressions.csv`.
+
+Australia's gross stock rises **AUD 58.300bn**, measured RBA holdings fall **106.453bn**, and outside-RBA stock rises **164.753bn** (6.46 initial-GDP pp; the actual net/GDP ratio rises 2.83 pp after denominator growth). Thus holdings reduction is about **64.6%** of this balance increase. Actual settled nominal issuance is **290.000bn**; scheduled maturity principal from prior-month face stock is **231.699708bn**; the **-0.000095bn** residual is retained. No recent events appear in the provided buyback/switch archives, but their exhaustiveness is not independently certified. This is an issuance-identified maturity bridge, not a perfectly observed net-transaction series. All post-March-2023 RBA reductions align with bond maturities, with no observed nonmaturity net changes; offsetting gross trades cannot be excluded. Newer November/December file observations are not used to extend the frozen June-2026 mechanism window.
+
+**Decision:** even after resolving Australia, this sample does not robustly establish supply as the explanation for the rebound; end specification expansion. This is not evidence that supply has no economic role. Long-horizon scatters with four to six markets cannot override weak dynamic evidence, common trends, scope differences and only 14 time periods.
+
+The UK APF nominal transaction records permit a stronger channel distinction than stocks alone: **GBP 90.774bn active sales plus 179.564bn maturity runoff** reconcile to the **270.338bn holdings decline** from March 2023 to June 2026. This is APF-specific and does not classify other countries' balance changes as active sales. The numerical bridge is displayed with the CDS checks below.
+
+### CDS repair and same-sample joint test
+
+The raw workbook uses the 1899-12-30 Excel epoch (1900 date system). All **978 CAD 5Y serial-date quotes** are restored, with no duplicates or out-of-range dates; total raw quotes become **12,111**, rather than 11,133 under the native-date-only reader. The rebuilt CDS coefficients equal the archived coefficients at saved precision: this fixes reproducibility, not the archived economic conclusion. The independent extraction file remains unavailable, so no new claim of independent row-level reconciliation is made.
+
+The editable raw METADATA entries still mark reference-entity/field/unit/source verification as incomplete. These CDS estimates therefore remain **conditional on the supplied curve labels**, not independently terminal-certified sovereign-credit results. In particular, obtain existing DES/FLDS or original-downloader confirmation for the Canadian CANPAC entries; do not infer instrument identity from a sheet named CANADA or invent a replacement ticker. No new numeric price download is required.
+
+Joint models use CDS and rates on the same actual dates, complete monthly/quarterly means and adjacent quarters, with no interpolation. With Australia's supply admitted, the existing coverage gate allows **42 rows / 4 countries / 13 quarters at both tenors**. The countries differ: AUD/CAD/GBP/NZD at 5Y, CAD/GBP/NZD/SEK at 10Y. AUD 10Y fails the predeclared four-change coverage minimum and is not filled. Supply-only, CDS-only and combined models use identical observations within each tenor. Combined supply slopes are **12.63 [-14.64,39.89]** at 5Y and **10.75 [-29.69,51.18]** at 10Y, again imprecise. The 5Y joint update reflects nine added Australian rows, not changed CDS prices; archived weekly CDS coefficients and 10Y joint results are unchanged. The paired supply-tenor contrast elsewhere uses matching country samples, not these different CDS cohorts.
+""",
+        "final-supply-interpretation",
+    ),
+    code(
+        r"""
+display(pd.read_csv(FINAL_EXECUTION / 'uk_apf_active_passive_bridge.csv').round(3))
+ingestion_check = pd.read_csv(FINAL_EXECUTION / 'cds/sovereign_cds_ingestion_check.csv')
+display(ingestion_check.query('serial_dates_added > 0')[[
+    'currency','tenor','excel_epoch','old_date_object_count','fixed_count','fixed_first','fixed_last','duplicate_dates']])
+display(pd.read_csv(FINAL_EXECUTION / 'supply_cds_joint_decision.csv'))
+display(final_joint_cds[['tenor','spec','predictor','beta','ci_low','ci_high','n','quarters','within_r2']].round(3))
+for name in ['01_public_raw_extension','02_rebound_decomposition',
+             '03_foreign_rate_yield_contributions','04_cds_implied_observed']:
+    display(Image(filename=str(FINAL_EXECUTION / 'figures' / f'{name}.png')))
+""",
+        "final-advisor-figures",
+    ),
+    md(
+        r"""
+### Sign check
+
+The fixed-eight 10Y government-yield change is **+30.89 bps**, not -30.89. Since foreign swap spread equals swap rate **minus** government yield, its accounting contribution is **-30.89 bps**. The swap-rate change is -8.16 bps, giving -39.05 bps foreign spread compression. At 5Y the corresponding swap/yield changes are -41.50/-4.62 bps. These annual-mean accounting quantities must not be mixed with the March-2023/June-2026 supply endpoints.
+
+## 15S. Final Forecasting and Corrected Trading Evaluation
+
+Keep the existing random walk, no-drift MA(1) and AR(1) forecasts and equal absolute-DV01 positions. No new ARMA variants, filters, volatility rules or Supply-ARMAX are introduced. The random walk has lower basket out-of-sample RMSE at both tenors. Only **post-signal next-session** zero-cost and illustrative **0.25 bp round-trip** results are primary trading results. The cost is a transparent small-cost sensitivity, not a calibrated estimate or full multi-leg execution cost.
+
+The old MA(1) +21.58 bp headline used 73 origins and an entry weekly mean known before signal completion. On the **same 72-origin** comparison sample it is +20.44 bp; correcting only the mark timing reduces it to **+2.59 bp**. Thus +1.14 bp of the headline difference is sample removal and +17.85 bp is execution timing. After assumed costs it is **-15.41 bp**. AR(1) gives +2.45 bp gross / -15.55 bp after costs. Zero-cost mean intervals span zero. These are normalized DV01 **spread-P&L proxies**, not realized investment returns, NAVs or investable excess-return Sharpe ratios.
+
+Confidence intervals are exploratory circular four-calendar-week block bootstrap intervals, conditional on the fixed models/sample. Missing origins remain missing, not invented zero-return weeks. The 52-week Sharpe scaling describes eligible-week conditional P&L, not a full-year portfolio return. Active exposure, weekly mean/volatility, cumulative P&L and drawdown are reported below.
+""",
+        "final-trading-interpretation",
+    ),
+    code(
+        r"""
+display(pd.read_csv(FINAL_EXECUTION / 'trading_execution_bridge.csv').round(4))
+display(final_forecasts.query("series == 'Basket'").round(4))
+primary_trade = final_trade.query("method == 'next_session'")
+display(primary_trade[['signal','roundtrip_cost_bps','n_weeks','n_active_weeks',
+    'mean_absolute_exposure','mean_weekly_bps','sd_weekly_bps','proxy_sharpe',
+    'cumulative_net_bps','max_drawdown_bps']].rename(columns={
+    'roundtrip_cost_bps':'Cost (bp)','n_weeks':'Weeks','n_active_weeks':'Active weeks',
+    'mean_absolute_exposure':'Abs DV01','mean_weekly_bps':'Mean (bp/wk)',
+    'sd_weekly_bps':'SD (bp/wk)','proxy_sharpe':'Sharpe','cumulative_net_bps':'Cumulative (bp)',
+    'max_drawdown_bps':'Max DD (bp)'}).round(4))
+display(primary_trade[['signal','roundtrip_cost_bps','mean_weekly_ci_low','mean_weekly_ci_high',
+    'sd_weekly_ci_low','sd_weekly_ci_high','proxy_sharpe_ci_low','proxy_sharpe_ci_high',
+    'cumulative_ci_low','cumulative_ci_high']].round(4))
+for name in ['06_out_of_sample_forecasts','07_corrected_trading_pnl']:
+    display(Image(filename=str(FINAL_EXECUTION / 'figures' / f'{name}.png')))
+print('Final figures are exported as both PNG and PDF in', FINAL_EXECUTION / 'figures')
+""",
+        "final-trading-results",
+    ),
+    md(
+        r"""
 ## 16. Current Findings
 
 ### Completed
@@ -1985,7 +2147,7 @@ Equal weight is profitable at zero cost for both signals. At 0.50 bps only the G
 - Official Eq.5 extension panel with Treasury FiscalData marketable supply and NY Fed net-inventory proxies (not direct capacity).
 - Eq.5 robustness checks for detrended levels, 12-month changes, post-2013 dealer samples, NY Fed series breaks, reporting-break dummies, and within-break diagnostics.
 - Reviewed fixed-cohort interim results, reconciled nominal supply, additive rebound bridge, full-window break exclusion, calendar-aware HAC, and cohort/composition/COVID sensitivity.
-- Foreign-spread raw-leg decomposition: all 16 pairs decline; alternative windows and one-country exclusions preserve the relative-convenience rebound. Mechanism remains untested.
+- Foreign-spread raw-leg decomposition: all 16 pairs decline; alternative windows and one-country exclusions preserve the relative-convenience rebound. The supply mechanism is now tested in 15R, but not robustly established.
 - September 2026 refreshed accounting: 720 fixed-cohort country-tenor-months, 20/20 selected government-CIP checks, positive 5Y/10Y rebound under alternative baselines and endpoints. Section 15C is the controlling final evidence.
 - Sovereign CDS (Extension 1): positive two-way FE weekly spread slopes at 5Y and 10Y, with negative CDS-implied changes over the rebound window in the matched foreign sample.
 - Monthly stationarity diagnostics (Section 15J): level tests do not support stationarity around a fixed mean for either basket, while first differences are consistent with stationarity over the 45-month sample.
@@ -2000,7 +2162,10 @@ Equal weight is profitable at zero cost for both signals. At 0.50 bps only the G
 - Joint post-2023 risk exposure is nonzero; slope-change inference is sensitive to HAC/cohort choices and the short latest-regime pre-period. Joint significance is not a recovered-safety test.
 - A VIX-only 2010-2022 threshold defines recent stress weeks independently of Treasury outcomes. The 13 observed stress weeks have Treasury-convenience changes around -1.1 bps; stress-minus-ordinary differences around -1.24/-1.26 bps persist under the recorded bootstrap and excluding-NZD checks. This is association, not causality or an absolute-return finding.
 - Country stress accounting reconciles exactly to that aggregate on the same dates. AUD, Germany/EUR and SEK have the largest negative pair contrasts, alongside a negative shared U.S. swap-spread term. One-country deletions retain negative point estimates, but 5Y excluding AUD loses conventional HAC significance; the pattern is heterogeneous and not a causal country ranking.
-- Fixed-baseline sovereign-supply sensitivity: net-stock slopes are positive across four designs, including a six-market sensitivity, but four-country 5Y reverses without Sweden. The standardized net-minus-gross intervals all cover zero. Historical release vintages are not fully verified.
+- The former NZD net-supply measurement and Section 15I results are withdrawn after a source-definition audit. This does not affect CIP or rebound accounting.
+- Dynamic supply tests (15P): corrected D30 NZD restores four-market nominal scope, plus separate original-three and broader-scope Germany comparisons, all on 14 actual quarters. Contemporaneous slopes are imprecise, and favorable three-market lagged slopes disappear with corrected NZD.
+- Revised trade evaluation (15Q): next-session proxy P&L is much smaller gross and negative after assumed costs on the identical 72-origin sample. There is no validated executable-profit claim.
+- Final supply/CDS and trading results (15R-15S): positive measured outside-CB stock changes do not deliver a robust quarterly supply explanation; the same-sample CDS adjustment does not rescue it. CAD date ingestion is repaired and archived CDS conclusions are unchanged. Final performance and all requested figures are exported under `output/final_execution_2026-12-04/`.
 
 ### Mostly completed
 
@@ -2031,7 +2196,7 @@ Equal weight is profitable at zero cost for both signals. At 0.50 bps only the G
 4. Do not call dealer inventory measured capacity. A capacity claim requires separate balance-sheet/regulatory/liquidity evidence and a defensible design.
 5. The descriptive accounting, first-pass credit-risk extension and country stress attribution have the required numeric inputs. Audit the dominant AUD/EUR/SEK legs on the unchanged stress dates before adding a mechanism claim. Confirm NZD DES terms and credit-index/original-paper definitions when available, rather than downloading the same broad history again. Causal foreign supply/QT and supply-regression refreshes remain conditional later steps.
 6. Keep direct benchmark-CIP reconciliation, 3M conventions, and EM rules as separate open tasks, not prerequisites for the bounded 5Y/10Y project.
-7. Run `python -m src.build_research_notebook --execute` to rebuild and execute this notebook end to end, including both stress-supply screens. This uses archived inputs, not live Bloomberg or silently refreshed official vintages.
+7. Run `python -m src.build_research_notebook --execute` to rebuild and execute this notebook end to end, including the gross-debt screen, scoped supply dynamics and post-signal trade review. The invalid net-supply screen in 15I is not rerun. This uses archived inputs, not live Bloomberg or silently refreshed official vintages. If the raw sovereign-CDS workbooks are absent, Extension 1 explicitly displays the archived aggregate results rather than claiming a raw CDS rebuild.
 """
     ),
 ]

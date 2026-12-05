@@ -1,0 +1,62 @@
+[
+  {
+    "file": "nominal_bonds_settlement.xlsx",
+    "url": "https://www.aofm.gov.au/sites/default/files/2025-05-02/portfolio_aggregate_-_treasury_bonds_-_settlement.xlsx",
+    "attempted": "2026-12-04",
+    "status": "access_failed",
+    "error": "HTTPSConnectionPool(host='www.aofm.gov.au', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "file": "nominal_bond_issuance.xlsx",
+    "url": "https://www.aofm.gov.au/sites/default/files/2025-06-20/treasury%20bonds%20-%20issuance.xlsx",
+    "attempted": "2026-12-04",
+    "status": "access_failed",
+    "error": "HTTPSConnectionPool(host='www.aofm.gov.au', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "file": "nominal_bond_buybacks.xlsx",
+    "url": "https://www.aofm.gov.au/sites/default/files/2025-06-06/treasury%20bonds%20-%20buybacks.xlsx",
+    "attempted": "2026-12-04",
+    "status": "access_failed",
+    "error": "HTTPSConnectionPool(host='www.aofm.gov.au', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "file": "nominal_bond_switches.xlsx",
+    "url": "https://www.aofm.gov.au/sites/default/files/2025-06-06/treasury%20bonds%20-%20conversion%20and%20switch.xlsx",
+    "attempted": "2026-12-04",
+    "status": "access_failed",
+    "error": "HTTPSConnectionPool(host='www.aofm.gov.au', port=443): Read timed out. (read timeout=15)"
+  },
+  {
+    "file": "nominal_bonds_settlement.xlsx",
+    "provided": "2026-12-04",
+    "status": "user_supplied_original",
+    "original_path": "/Users/charlotte/Downloads/portfolio_aggregate_-_treasury_bonds_-_settlement.xlsx",
+    "sha256": "8e8a2a0681ee96e63f0156aa37608f0a7e442b4389d787da892b0fb3655d126e",
+    "bytes": 661520
+  },
+  {
+    "file": "nominal_bond_issuance.xlsx",
+    "provided": "2026-12-04",
+    "status": "user_supplied_original",
+    "original_path": "/Users/charlotte/Downloads/treasury bonds - issuance.xlsx",
+    "sha256": "b81992f44a098754bd16820934da3cca80e1226d9b22651fa8a3dbd77f931dd0",
+    "bytes": 301517
+  },
+  {
+    "file": "nominal_bond_buybacks.xlsx",
+    "provided": "2026-12-04",
+    "status": "user_supplied_original",
+    "original_path": "/Users/charlotte/Downloads/treasury bonds - buybacks.xlsx",
+    "sha256": "0b5c930a2e76a2c752bb37d18d6f6bd38859350e0fb72ee32a621f9e7dc00f8d",
+    "bytes": 34132
+  },
+  {
+    "file": "nominal_bond_switches.xlsx",
+    "provided": "2026-12-04",
+    "status": "user_supplied_original",
+    "original_path": "/Users/charlotte/Downloads/treasury bonds - conversion and switch.xlsx",
+    "sha256": "059d067017e6136a313960e3e60850981b593de826606309e20fedf4d2ccca85",
+    "bytes": 19400
+  }
+]

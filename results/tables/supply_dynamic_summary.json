@@ -1,0 +1,19 @@
+{
+  "run_date": "2026-12-04",
+  "data_vintage": "November 3 collection plus November 17 RBNZ D30; October 9 rates",
+  "sample": "2023Q1\u20132026Q2",
+  "frequency": "actual quarters; no interpolation or backfill",
+  "target": "foreign government yield minus local swap, bps",
+  "exposure": "quarterly face-value balance change / previous-quarter trailing-four-quarter GDP; per 10 GDP pp",
+  "cb_release": "negative holdings change, including maturities; not necessarily active sales",
+  "boundaries": [
+    "Not original-paper exact replication",
+    "Not point-in-time or causal",
+    "Country and quarter effects remove common global repricing",
+    "14 quarterly shocks; country-quarter rows are not independent time shocks",
+    "NZD restored using D30 nominal holdings, excluding NZDM non-market issuance from both legs; not LSAP-only",
+    "All 19 NZD quarter-end nominal totals and secondary-market bridges reconcile within NZD 2 million",
+    "UK subtracts monetary-policy APF only; Germany includes general government",
+    "Rates are quarterly means of complete monthly means; supply is quarter-end"
+  ]
+}

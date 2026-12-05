@@ -216,7 +216,8 @@ def main() -> dict:
                "validation_trend": trend.reset_index().assign(date=trend.index.strftime("%Y-%m")).to_dict("records"),
                "association_sensitivity": coefs[coefs["transform"].eq("change_12m") & coefs.hac_months.eq(12)].to_dict("records")}
     (TABLE / "treasury_final_presentation_data.json").write_text(json.dumps(payload, indent=2, allow_nan=False) + "\n")
-    lines = ["# Treasury Convenience: Final Research Findings", "", "Updated: 2026-10-09", "",
+    lines = ["# Treasury Convenience: Historical Accounting Findings", "", "Updated: 2026-10-09", "",
+             "Historical accounting snapshot. Final economic-mechanism and trading findings are in [the December 4 results](../final_execution_2026-12-04/Final_Research_Findings.md); notebook Sections 15R-15S control those conclusions.", "",
              f"Market accounting through {cutoff.date()}; supply/inventory regressions through {summary['association_end']}. These are different endpoints.", "",
              "## Scope", "", summary["scope"], "",
              "Equation 5 is estimated directly using government yields and the Appendix swap-implied hedging premium. Equation 6 is an additive explanation of that result, not an independent estimator. Dollar convenience is a benchmark/basis proxy, not an independently validated risk-free measure for every currency.", "",

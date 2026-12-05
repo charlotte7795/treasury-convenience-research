@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-04",
+  "code_cells_executed": 78,
+  "execution_errors": 0,
+  "final_markdown_matches_source": true,
+  "figure_png_pdf_pairs": 11,
+  "supply_coefficient_rows": 390,
+  "cds_archive_max_beta_change": 0.0,
+  "uk_apf_bridge_error_bn": -5.684341886080803e-14,
+  "checks": [
+    "stock-change identity",
+    "fixed-GDP contribution identity",
+    "GDP-denominator bridge",
+    "common endpoint dates",
+    "same samples across supply models",
+    "same samples across joint models",
+    "strict post-signal quotes",
+    "identical positions and exact cost debit",
+    "old-to-corrected PnL bridge",
+    "raw CDS rebuild vs archive",
+    "all deliverable links"
+  ],
+  "prose_update": "After full execution, one markdown cell was synchronized to clarify unverified CDS contract metadata; all code sources and saved results remain identical.",
+  "artifacts_sha256": {
+    "notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb": "4e17df5d104b19f1673d9949c2128feb4c974c793a11d57d39a16bd957133721",
+    "output/final_execution_2026-12-04/Final_Research_Findings.md": "a2c9f7fcefcbca5870700d959e312fda68ab8faa12e2099d073c40cabebae362",
+    "output/final_execution_2026-12-04/supply_final_regressions.csv": "ad67202af177ede26e3fae72a968277ba61a0354b60c0236b50605b96adcbf3d",
+    "output/final_execution_2026-12-04/final_trading_performance.csv": "8d51e6fa1aa1251623e6d7cd331bddbc703972c1491333eb79e97ef19be3e206"
+  }
+}

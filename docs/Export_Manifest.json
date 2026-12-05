@@ -1,21 +1,27 @@
 {
-  "prepared": "2026-11-16",
+  "prepared": "2026-12-04",
   "research_snapshot": "2026-10-09",
-  "latest_research_run": "2026-11-03",
-  "code_modules": 32,
-  "notebook_outputs_removed": true,
+  "latest_research_run": "2026-12-04",
   "executed_notebook_included": true,
   "raw_and_cleaned_market_data_included": true,
+  "data_manifest_files": 412,
+  "protected_teammate_files": {
+    "assignment/Preliminary_Project_Idea_Treasury_Convenience.pdf": "7c20bc7dc52850d4aefbf089f0f558aa2cfd99dac0659ba4c1617357108fed08",
+    "assignment/Project Proposal.pdf": "72360b0d283d7e2e75994b4d1cd7130bfba133b4bc5b28ef64011fcff0f0ed9e",
+    "results/Treasury_Convenience_Final_Presentation.pptx": "44ed9c4e3c2fb1277ea3b10d6d689454c81d8ffb5256282ac1409db7ca5c557c",
+    "results/Treasury_Convenience_Final_Presentation.pdf": "b76782d275294a3112a0ff4dcca181dcc7e695292af1439fcc84c7b5c5914511",
+    "results/extensions.pptx": "f2a57a14205af98e4388b44cde1af395f3e3650afa026ec66031423cc313d0a0"
+  },
   "files": [
     {
       "path": ".gitignore",
-      "bytes": 1826,
-      "sha256": "5451c50d4f17ffaa8fc7fbbb9c7ef6e037ddfef94c82fecabcbaa8509af041bd"
+      "bytes": 2259,
+      "sha256": "ea3d572e6b817b3436a0276c70bf08a6a891f19a4351cc334cca03966872f336"
     },
     {
       "path": "README.md",
-      "bytes": 7043,
-      "sha256": "165d20728a42695253a77c0c58b8d8093bbc27bd88992f04db5a772cd1a16010"
+      "bytes": 9934,
+      "sha256": "c392461282137482108f7c7e84ae8bf90b6fed26938d6411788af3b02953ec83"
     },
     {
       "path": "assignment/Preliminary_Project_Idea_Treasury_Convenience.pdf",
@@ -23,19 +29,594 @@
       "sha256": "7c20bc7dc52850d4aefbf089f0f558aa2cfd99dac0659ba4c1617357108fed08"
     },
     {
-      "path": "assignment/Project_Proposal.docx",
-      "bytes": 36323,
-      "sha256": "5e65ea1ef7962256e08f11de836082c84b33707f0c5671d8abe4163bf6a07eb1"
+      "path": "assignment/Project Proposal.pdf",
+      "bytes": 91491,
+      "sha256": "72360b0d283d7e2e75994b4d1cd7130bfba133b4bc5b28ef64011fcff0f0ed9e"
+    },
+    {
+      "path": "data/README.md",
+      "bytes": 9599,
+      "sha256": "9425f66555973c8ba2cd50c9f3e2775256593d53d16b64e7c719c3457b737bb8"
+    },
+    {
+      "path": "data/bloomberg/downloaded_bloomberg_ticker_coverage.csv",
+      "bytes": 241904,
+      "sha256": "89771da9eec623847c41b533ec6d3ea3865e339646aba42ff66236dac767203e"
+    },
+    {
+      "path": "data/bloomberg/downloaded_bloomberg_values_long.csv.gz",
+      "bytes": 18119766,
+      "sha256": "95675bfc5b441a9501154660db013594bc46a794615fd0d7e6339e72db15f785"
+    },
+    {
+      "path": "data/bloomberg/downloaded_bloomberg_workbook_summary.csv",
+      "bytes": 927,
+      "sha256": "5354a575d6f24a82e01f77d49c59bb2fc2e1a0f4dd8dcfe73bd8c8c11ec12122"
+    },
+    {
+      "path": "data/cip_dataset_v4.csv.gz",
+      "bytes": 27924040,
+      "sha256": "186228bb708e8b5da08c29fe124b3729f97bb1e4b92ea2a005a634156a8422ee"
+    },
+    {
+      "path": "data/derived/bbg_loader_metadata.csv.gz",
+      "bytes": 783,
+      "sha256": "2b49bec239ff0babfbeda5c982ac95ced56f1a252988f3acf77296df9a16e4ad"
+    },
+    {
+      "path": "data/derived/bbg_pilot_cip_long.csv.gz",
+      "bytes": 128729,
+      "sha256": "6b405caa9363e900a0787b9b2aa695069718bed4fe4289fba2f91399e4f6b915"
+    },
+    {
+      "path": "data/derived/bbg_pilot_cip_wide.csv.gz",
+      "bytes": 42801,
+      "sha256": "1c6022577c2cc986d2af0a79a8823d43e3bcef450bccd1694ec9ffe7a6a3c023"
+    },
+    {
+      "path": "data/derived/bbg_raw_long.csv.gz",
+      "bytes": 342753,
+      "sha256": "bf1276ba3da2321b317729cd169a454e7158cb30dd19ab5b505eac581cfb7ebd"
+    },
+    {
+      "path": "data/derived/bbg_raw_wide.csv.gz",
+      "bytes": 77149,
+      "sha256": "33daf8d8c552b612e7681b0ae761343df1467053975989bf7dcebf09f24bc72d"
+    },
+    {
+      "path": "data/derived/country_stress_weekly_panel.csv.gz",
+      "bytes": 225869,
+      "sha256": "cca1eaa759d0e7ed2ee616634541edb6d68c06168b18780968c7893787b3dc5d"
+    },
+    {
+      "path": "data/derived/credit_risk_downloaded_values.csv.gz",
+      "bytes": 165519,
+      "sha256": "0298119d3142319e911d0560915abf472936f920c49b5f2713c786e0d7cd21a8"
+    },
+    {
+      "path": "data/derived/credit_risk_weekly_panel.csv.gz",
+      "bytes": 431036,
+      "sha256": "55e41c5802b2d5e6aa3318f0fe05ed2436499c705ea5efe476c5066eb9557049"
+    },
+    {
+      "path": "data/derived/eq5_ust_extension_monthly_panel.csv",
+      "bytes": 209434,
+      "sha256": "c906d30f7dd3b8d8a525cbe4f983772f86c8b373b8d447f079ff0ba5b427890d"
+    },
+    {
+      "path": "data/derived/eq5_ust_supply_dealer_official_monthly_panel.csv.gz",
+      "bytes": 301228,
+      "sha256": "e73f5ed6d5e5bcdb954d5adc0d0f917a978a995d79c75c486085376657360c9b"
+    },
+    {
+      "path": "data/derived/eq5_ust_supply_extension_monthly_panel.csv.gz",
+      "bytes": 77432,
+      "sha256": "dfd4ce86e385a94a98aa7da3cbe1198128f2de3aba1269aadfa7235d31fcd5a0"
+    },
+    {
+      "path": "data/derived/foreign_swap_spread_country_monthly.csv.gz",
+      "bytes": 28753,
+      "sha256": "1476692d46df452e1c61b5705c92116fc1dc1c7cfa790d929e2042bcca0a4949"
+    },
+    {
+      "path": "data/derived/g10_5y_bdh_raw_cip_long.csv.gz",
+      "bytes": 1393789,
+      "sha256": "f675294aca085a8f9ccde0e2c2fd07737a5309f30b4a6d6cfd324569ccac6d5a"
+    },
+    {
+      "path": "data/derived/g10_5y_bdh_raw_long.csv.gz",
+      "bytes": 2180922,
+      "sha256": "349f3a10fcab326a1863afdaf7872d49ff9bb633eb4d9a6ff1990eb4afe9ab36"
+    },
+    {
+      "path": "data/derived/g10_5y_bdh_raw_wide.csv.gz",
+      "bytes": 810796,
+      "sha256": "4ec7c8ec4d056b4d6e2df7b305b03f77cec74f3e032f5acec22adc0cb18b274e"
+    },
+    {
+      "path": "data/derived/nyfed_primary_dealer_selected_monthly.csv.gz",
+      "bytes": 6622,
+      "sha256": "025525c250b806065fe2d475beb98af3c723b124a778dd63f0426d0cb62782b7"
+    },
+    {
+      "path": "data/derived/nyfed_primary_dealer_selected_weekly_long.csv.gz",
+      "bytes": 45167,
+      "sha256": "46fe973e63a3cdc2985d8f08781b72d2ba654cd74870e187e6854372c82a20b5"
+    },
+    {
+      "path": "data/derived/nzd_d30_monthly_bridge.csv.gz",
+      "bytes": 3735,
+      "sha256": "39ce17dd446e6a23adf9298097c7df966e68e74ffe6e7ebc1ce0b84fea6eafc0"
+    },
+    {
+      "path": "data/derived/post_meeting_weekly_risk_panel.csv.gz",
+      "bytes": 158642,
+      "sha256": "13463815d13f8e701eaeda45bc36d2d4561ec4b90e62a7213e5df9d040439968"
+    },
+    {
+      "path": "data/derived/public_cip_cleaned.csv.gz",
+      "bytes": 31182234,
+      "sha256": "b5c1828072d383de18a8803f14a04aff24ee6cddefb36084bb7622facbcb51d8"
+    },
+    {
+      "path": "data/derived/raw_em_5y_irs_bs_diagnostic_panel.csv.gz",
+      "bytes": 297217,
+      "sha256": "cecfb90c035ff4e9e81014defd284524f3758a5ac72e9381a929bfb6abedf2d0"
+    },
+    {
+      "path": "data/derived/raw_figure3_long_tenors_combined_by_public_break.csv.gz",
+      "bytes": 3793449,
+      "sha256": "656fa23328f36e66608d99c3da504c342661f7e3e0f5c58ce2f22288401fcc22"
+    },
+    {
+      "path": "data/derived/raw_figure3_long_tenors_regime_panel.csv.gz",
+      "bytes": 3899494,
+      "sha256": "a519afb6293bdbe7ddbc00f14543747234a1fb1b036702d64e1ee27ba89b2df6"
+    },
+    {
+      "path": "data/derived/raw_figure3_long_tenors_vs_public_comparison.csv",
+      "bytes": 2965,
+      "sha256": "8a2a3998355a32ff0f784f823aec4ab6fa9f0f3292f7f11f3ae7345a88821f1f"
+    },
+    {
+      "path": "data/derived/raw_g10_5y_combined_by_public_break.csv.gz",
+      "bytes": 1533844,
+      "sha256": "516734610c6cd38035a76b42642d8e3f727d6f90b078d3efc6002c66b57f1dff"
+    },
+    {
+      "path": "data/derived/raw_g10_5y_regime_panel.csv.gz",
+      "bytes": 1563318,
+      "sha256": "6d41bca4a74cb094ed21082220e1f99e8a0db81666143aff79da4986ff7afb03"
+    },
+    {
+      "path": "data/derived/raw_g10_benchmark_eq6_5y10y_panel.csv.gz",
+      "bytes": 5699233,
+      "sha256": "eaafc37795c04795e6880cf5e34595cf6f31938af741b4ce20ed7def4ceb03f1"
+    },
+    {
+      "path": "data/derived/raw_g10_benchmark_eq6_5y10y_refreshed_panel.csv.gz",
+      "bytes": 5752797,
+      "sha256": "1c8e1424905336e178971f8798854a659d1437cf79a13b5484de5afd3ae08e76"
+    },
+    {
+      "path": "data/derived/risk_properties_stress_calendar.csv.gz",
+      "bytes": 11723,
+      "sha256": "90b10bba94bb0981d60c5e51661e12627a8adbcdaaed16adb41536f74a5b2bdb"
+    },
+    {
+      "path": "data/derived/supply_dynamic_quarterly_panel.csv.gz",
+      "bytes": 16434,
+      "sha256": "25bbc837512174823e9ced3f354615d23fc35f2f18c66394c11ce663bbe1af7f"
+    },
+    {
+      "path": "data/derived/trading_review_forecast_points.csv.gz",
+      "bytes": 38417,
+      "sha256": "9a9fae24b621986e5f0a1f677521f4e1e0b6f58620bf3c8eb0f68f6f4c03f1ce"
+    },
+    {
+      "path": "data/derived/trading_review_timed_marks.csv.gz",
+      "bytes": 30198,
+      "sha256": "7169c8ca1a460d610a381f777ced6f84827ac801800c6dc3d8125cd29763c67e"
+    },
+    {
+      "path": "data/derived/trading_review_weekly_paths.csv.gz",
+      "bytes": 9499,
+      "sha256": "abc4108cfa07aefa4635f018feb619e977daf3958c239a848b600bca4a7c0452"
+    },
+    {
+      "path": "data/derived/treasury_final_association_panel.csv",
+      "bytes": 190111,
+      "sha256": "7b15ed82799d4a1e73464e1d9bb78dd927f1cb4360d39fc49d88ff9af0e30844"
+    },
+    {
+      "path": "data/derived/treasury_final_country_monthly.csv",
+      "bytes": 143084,
+      "sha256": "68db0c1ef5ceb225cb55dda0fcb87e3c9ca6b4bbd5756895f67c19d267f370d2"
+    },
+    {
+      "path": "data/derived/treasury_final_monthly.csv",
+      "bytes": 18378,
+      "sha256": "b9278be44bbed473b1c146eddd2a4c21b434439b3f1ee96b4814f08fc116e1ec"
+    },
+    {
+      "path": "data/derived/treasury_interim_country_monthly.csv.gz",
+      "bytes": 195457,
+      "sha256": "8a919cc3eb6c6a164be5e43b228713799094b68ea42a27be5be67f4e7f632cfc"
+    },
+    {
+      "path": "data/derived/treasury_interim_monthly_panel.csv",
+      "bytes": 191500,
+      "sha256": "304643aeddcd7657396ca0c9de2768e923f728a76ee7b096f576957f75b218e9"
+    },
+    {
+      "path": "data/derived/treasury_refresh_values_long.csv.gz",
+      "bytes": 266213,
+      "sha256": "a647d0418c88b7aa633847c8fb997a0a5d6892b34968973061d19f4ed12b39a1"
+    },
+    {
+      "path": "data/derived/treasury_supply_official_monthly.csv.gz",
+      "bytes": 54017,
+      "sha256": "6857b90b94aad9358d9b836cf7f39c1e3dc44cbdd5d4f427e50515e9b7bb94c2"
+    },
+    {
+      "path": "data/fred_GFDEBTN.csv",
+      "bytes": 7022,
+      "sha256": "2bac89ada53a9fd94affe958254a389275d87ca842f9c5943c834cc4f115a9ef"
+    },
+    {
+      "path": "data/fred_GFDEGDQ188S.csv",
+      "bytes": 4899,
+      "sha256": "2bd1ca53fa2cf7bfc51999e6eb1414a4de395eb0f84bb785f6b97ee0a2ca16d8"
+    },
+    {
+      "path": "data/manifest.json",
+      "bytes": 220381,
+      "sha256": "6514be0951d7644ac739753da1fe56fb01bab46c20dfc2b7106b53d645697666"
+    },
+    {
+      "path": "data/official/aofm_2026-12-04/nominal_bond_buybacks.xlsx",
+      "bytes": 34132,
+      "sha256": "0b5c930a2e76a2c752bb37d18d6f6bd38859350e0fb72ee32a621f9e7dc00f8d"
+    },
+    {
+      "path": "data/official/aofm_2026-12-04/nominal_bond_issuance.xlsx",
+      "bytes": 301517,
+      "sha256": "b81992f44a098754bd16820934da3cca80e1226d9b22651fa8a3dbd77f931dd0"
+    },
+    {
+      "path": "data/official/aofm_2026-12-04/nominal_bond_switches.xlsx",
+      "bytes": 19400,
+      "sha256": "059d067017e6136a313960e3e60850981b593de826606309e20fedf4d2ccca85"
+    },
+    {
+      "path": "data/official/aofm_2026-12-04/nominal_bonds_settlement.xlsx",
+      "bytes": 661520,
+      "sha256": "8e8a2a0681ee96e63f0156aa37608f0a7e442b4389d787da892b0fb3655d126e"
+    },
+    {
+      "path": "data/official/aofm_2026-12-04/source_manifest.json",
+      "bytes": 2591,
+      "sha256": "86d652a0a4788cc2a3f2c65d6640ce3c3b17b3c14913bde043d2239a12f8d06f"
+    },
+    {
+      "path": "data/official/fiscal_mspd_table_1.csv",
+      "bytes": 450423,
+      "sha256": "674a861d2f28784fb121e26c10157ccf5733fbab0e83bfacf92e1d82036b3554"
+    },
+    {
+      "path": "data/official/fiscal_mspd_table_3_market.csv",
+      "bytes": 23197455,
+      "sha256": "05d3903a6d04cf11d0e828c3a3e955e50f98899d279a9f2b5ecb23687b2f493d"
+    },
+    {
+      "path": "data/official/fiscal_mspd_table_4.csv",
+      "bytes": 109638,
+      "sha256": "78abb7c7f403d43f477038c77221a5f86134bd3c89a6cc68691b728b537fa6f1"
+    },
+    {
+      "path": "data/official/imf_fiscal_monitor_oct2022_debt_exposure.csv",
+      "bytes": 321,
+      "sha256": "f412cb9b81d219579d9d757841dfec88312ed88e2ce6351d24abd9b38a2789bc"
+    },
+    {
+      "path": "data/official/imf_fiscal_monitor_oct2022_statistical_appendix.pdf",
+      "bytes": 466324,
+      "sha256": "0ebac6bdc609ee96a4eed8fe5052980425815f289f3f55d90a0d5c756a04bcee"
+    },
+    {
+      "path": "data/official/nyfed_PDFTR-USTET.csv",
+      "bytes": 48703,
+      "sha256": "3f2781e2620ed7d9608a34058b86c90c1ab5baf058eb297fc706da79e23022dc"
+    },
+    {
+      "path": "data/official/nyfed_PDGSWOEXTTOT.csv",
+      "bytes": 43565,
+      "sha256": "f109c7adabb29378303feaeacf863db479ac52175bca3e3830835a4bd94cc37f"
+    },
+    {
+      "path": "data/official/nyfed_PDPOSGS-B.csv",
+      "bytes": 39381,
+      "sha256": "0161900abea91f6ba45f416bcea170ec525211b431451cd7b29e3df63540c0ab"
+    },
+    {
+      "path": "data/official/nyfed_PDPOSGSC-G3L6.csv",
+      "bytes": 43444,
+      "sha256": "71d137e42f4cf1b0fcb337dd913ced45b89dbcbc5ca411da45da69f02c5a7494"
+    },
+    {
+      "path": "data/official/nyfed_PDPOSGSC-G7L11.csv",
+      "bytes": 44668,
+      "sha256": "1ea17c49f6a28f970b0958bd230d11543fffe5b62401f5ef47f337449c052eb6"
+    },
+    {
+      "path": "data/official/nyfed_PDPOSGSC-L2.csv",
+      "bytes": 40027,
+      "sha256": "f02ab4e009f69b4b6ebc3e437b55e4724c244d7dafd80a221e5d8534e6338cca"
+    },
+    {
+      "path": "data/official/nyfed_PDPOSGST-TOT.csv",
+      "bytes": 44738,
+      "sha256": "bd75ae26b9498405fc57212e5192c0a264fb7ad17bcef41af8af8d7ea85c8e6b"
+    },
+    {
+      "path": "data/official/nyfed_PDSIRRA-UTSETTOT.csv",
+      "bytes": 51050,
+      "sha256": "6c8d6e40c9b7cf81afcc9a95b6b9b44f84e9408faf4e776b95f776901c9f6978"
+    },
+    {
+      "path": "data/official/nyfed_PDSORA-UTSETTOT.csv",
+      "bytes": 44741,
+      "sha256": "8284eb5c26f4bd1802b5e3466ac19be23daf01f06a8c9244a6486b7a4cac18ea"
+    },
+    {
+      "path": "data/official/rbnz_d30_2026-11-17/README.md",
+      "bytes": 1395,
+      "sha256": "f0478b886cfff7bdf7c1682f785b353659c901d52ea74888717a702b70ef59bf"
+    },
+    {
+      "path": "data/official/rbnz_d30_2026-11-17/hd30.xlsx",
+      "bytes": 71861,
+      "sha256": "da057f6bd3d5441de769c2aa2b8e3eb471e86b18fd298ab33ba807c78ef31047"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/aofm_fy2022_treasury_bonds.csv",
+      "bytes": 288,
+      "sha256": "fbde645914629bf4d39a0fcb69c8d171d51069c612d9c9c1e2a104abe4ee4317"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/bis_broad_nominal_candidates.csv",
+      "bytes": 5742,
+      "sha256": "bcf0bc08cfaaf7ec80e50420577068de0e5623156a79dfbbbb1f98429367216d"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/boc_g4.json",
+      "bytes": 14947,
+      "sha256": "ea165930ac214f275f874cbab7051187c472c3bedf43a07f6bcdd8ff3a09d8c1"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/boe_apf.xlsx",
+      "bytes": 691440,
+      "sha256": "5f1ba56e0b55d4bee3b5043766f0fb5e52e93d4cd279ee18fbb9c7a91ebf3305"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/boe_apf_purchases.xlsx",
+      "bytes": 1241457,
+      "sha256": "b6b595a21e41b7be765275583f5612b9aab165a1d15865997559189fb2d4ea0d"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/boe_apf_sales.xlsx",
+      "bytes": 780383,
+      "sha256": "6e93c615a3d57a667dbb3489e379cdba8529844f06cd38b3d990053447a027c0"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/ecb_csec_de_long_gov_face.csv",
+      "bytes": 26859,
+      "sha256": "2ef00beedabdddb244e90806a383555a40cd21346a2656797f816dd32c36a6fc"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/ecb_shss_de_long_gov_face.csv",
+      "bytes": 13714,
+      "sha256": "700c6fe4a17622d677bb86a0f01918577617408fc44b6c8125022c3548b3544b"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/nzdm_bonds_history.xlsx",
+      "bytes": 479210,
+      "sha256": "8e383dd326c04b9fda294dfbc282d359b7ae0212abf9cf6dd2676206e9f7ca4f"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/oecd_nominal_gdp.csv",
+      "bytes": 46947,
+      "sha256": "7fc527c323f71515f36b464c51ff28132dff5f1d2a7a0a1e83a4f41555bad472"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/rba_ags_bonds.csv",
+      "bytes": 19082,
+      "sha256": "d7618789bff9120aaf834de8084ffc4e102115031f4253c9aa7874dd86e56a8f"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/rba_ags_summary.csv",
+      "bytes": 11074,
+      "sha256": "f8b5dce2e12c5633cfe1602c350eb1d2ada346808f6c823f495086f6d874440a"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/rba_d4.csv",
+      "bytes": 55734,
+      "sha256": "0851b88a4239917e94c8dab667f327616d6d6dd3afd884809cf24108a331289f"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/riksbank_bond_holdings.csv",
+      "bytes": 38446,
+      "sha256": "54af9723592584b0a075f899af6a2b017dc1f925d25b78f4a0a511656dbc16f7"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_conventional_stock.csv",
+      "bytes": 2911,
+      "sha256": "c84cb4bc324c0188c980c0b8e72316bad1e1e3ddd481c709eef4f3d4aa071c88"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2021-12-31.pdf",
+      "bytes": 268011,
+      "sha256": "f68cb6d14241b0fc6422135330849571c4d0b6f1aa7a2326ae8434bbc3589ae1"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2022-03-31.pdf",
+      "bytes": 267723,
+      "sha256": "92cf3e5b30f6012c6513d95001a8f13e24c372ad114d1f608a78bac6988237cd"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2022-06-30.pdf",
+      "bytes": 235724,
+      "sha256": "1669cc6d1e7e38f3f4e6282b3f0e82c2aacebf56b00bb124c534e5674a669bde"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2022-09-30.pdf",
+      "bytes": 243273,
+      "sha256": "41a74c868492d34c1ac85f01981f9ae8e797a5f77803f524eeefffe35e976566"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2022-12-31.pdf",
+      "bytes": 239257,
+      "sha256": "6ca3feb34df132363a962e7fe83d516c7c00d5ae682e207a76d0f6124ce5fec9"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2023-03-31.pdf",
+      "bytes": 241122,
+      "sha256": "bb92bcdfdf38a52870c1ba4de2c6200b4c7c0b344e80b4778da7a52f20e60772"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2023-06-30.pdf",
+      "bytes": 240311,
+      "sha256": "1b62d1fa0eaabc0b56c423c5b63dd06785d511e1c1704b6c00f8cf1ff771dc74"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2023-09-30.pdf",
+      "bytes": 242135,
+      "sha256": "042d4d2be0ce8a04ee50e5bb8199ed7ba2e91fb137896b7ed8f2564e240f96a2"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2023-12-31.pdf",
+      "bytes": 244191,
+      "sha256": "6753d0718f0f654e053c201df1c906f0f356926e736898f0cd0041bf8983c87e"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2024-03-31.pdf",
+      "bytes": 247146,
+      "sha256": "8754fc9f972d1a2b0c8cb66f813b16306b72011d06b5cecb3638911e1241b6ef"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2024-06-30.pdf",
+      "bytes": 250247,
+      "sha256": "30d35a14a758dcf3eb061784b239bfca64ccd75254fd6d8f009625f8c5b95b1d"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2024-09-30.pdf",
+      "bytes": 252041,
+      "sha256": "7fd5999eda1efc0b3b18525532efbf62121bef7d0685536498f5ab592df93695"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2024-12-31.pdf",
+      "bytes": 255105,
+      "sha256": "5f76ace888ad3da09d1f7a029535839fa67e4ae5828f4b5a718f4f57aeda88d0"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2025-03-31.pdf",
+      "bytes": 202048,
+      "sha256": "14235ff2c463e4e3a94db82708b5550e7deafda80e1f3c9910303b5eb99b730d"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2025-06-30.pdf",
+      "bytes": 209329,
+      "sha256": "5a51c6d0718d98c3df7fba1cc314744ff8a0c46dd796aa6b8578f1aa89ff5d35"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2025-09-30.pdf",
+      "bytes": 204503,
+      "sha256": "2619ce7210cf18edbdb5b0a2b71bdd319804baf61aa48fa08ba0212fad8cca5c"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2025-12-31.pdf",
+      "bytes": 206901,
+      "sha256": "48c242908ee1edf06fd1894d69376b8cfc8616720a1eedc5854a1a06adc0eff1"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2026-03-31.pdf",
+      "bytes": 207777,
+      "sha256": "315b53f75fa2f79676df1e10edee595e466c7df0439843d1df875199cbec7bbe"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/2026-06-30.pdf",
+      "bytes": 209212,
+      "sha256": "dc47fd2e947d25c2667d8f4c14a7d6c6865249bd9e94127aa206e635f057a30d"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/archive_1.html",
+      "bytes": 181986,
+      "sha256": "e2b977a4bad355318e94629e516c615df42a0b1c4c61a829ba7a9a7b971ebd09"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/archive_2.html",
+      "bytes": 183038,
+      "sha256": "dace573e49d1242d9308332b8b191ed92d425a4f123de9ad4defd437a8ac40b2"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/archive_3.html",
+      "bytes": 182177,
+      "sha256": "f6d286cd40cccfddffcba63747e8ebee4fe563224c738e7743dfd5267e33a022"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/archive_4.html",
+      "bytes": 181845,
+      "sha256": "e95e7a8f7a8712cb01b2904258b4a2f5228000f2c0a02d5c69f6776cdc677aa1"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/sweden_reports/archive_5.html",
+      "bytes": 169000,
+      "sha256": "1627527a1351cb30cd83aa926ecc0fea0eea94a5ac20fdeb065a54f148c80b07"
+    },
+    {
+      "path": "data/official/stress_supply_2026-11-03/uk_dmo_history.xls",
+      "bytes": 179712,
+      "sha256": "8733a95f0cb473f01b116c74f63dd323f7dbd9d8c8f4ced8c82d1edb39c34b67"
+    },
+    {
+      "path": "data/refresh/Foreign_Spread_5Y10Y_2026-10-09.xlsx",
+      "bytes": 706484,
+      "sha256": "bdfb0fc1b213fbc640ab24bd75c6e9ddd0f7f97a63c7dde9e58725550ec2e3a2"
+    },
+    {
+      "path": "data/refresh/risk_extension_2026-11-02/NZD_Benchmark_Check_Bloomberg_BDH_Template.xlsx",
+      "bytes": 113363,
+      "sha256": "866e9b01e2a2733eb904e68bca0408d3fe485db9a1eca38172bb6975319d998e"
+    },
+    {
+      "path": "data/refresh/risk_extension_2026-11-02/Risk_Extension_Bloomberg_BDH_Template.xlsx",
+      "bytes": 435852,
+      "sha256": "10c71211fbe041d626926b0f67d84908343d750981e942e2a38f5c01201f48c8"
+    },
+    {
+      "path": "data/refresh/sovereign_cds_2026-11-19/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx",
+      "bytes": 253403,
+      "sha256": "a263f4a7af3f82c6fb3515fc459aeb183ec77d0bef9b823857992d3f19bb8e97"
+    },
+    {
+      "path": "data/refresh/sovereign_cds_2026-11-19/README.md",
+      "bytes": 1796,
+      "sha256": "89810b986ed7ac71bb3fcdb49882ce9b876e99bd575a89326e42a3ac14785aae"
+    },
+    {
+      "path": "data/source_discovery/nyfed_pd_seriesbreaks.json",
+      "bytes": 716,
+      "sha256": "ef2ba93b10af9551181daf5a6f013dab9774ad0c84b9136d51fc17b79164ab78"
     },
     {
       "path": "docs/Current_Progress.md",
-      "bytes": 4580,
-      "sha256": "061982adfe97e9e8636ff18778208f08add19d37a595383face9ce2664eeb642"
+      "bytes": 12093,
+      "sha256": "9cbce7333f69f2c19642f052ce73f8ce9fa21bc5038467beac64aeba6b5d12dc"
     },
     {
       "path": "docs/Data_Setup.md",
-      "bytes": 5981,
-      "sha256": "6f306299679f6479b56290b7453db179c6771a78ab4ad43ecb14bcdd3d749a61"
+      "bytes": 6368,
+      "sha256": "dca4021c58319b1118e10ac94f58b7b56b55e386fca757b8f76bedfab004b283"
     },
     {
       "path": "docs/Mentor_Brief.md",
@@ -54,8 +635,8 @@
     },
     {
       "path": "docs/Research_Status.md",
-      "bytes": 3266,
-      "sha256": "5694c6b54e16929c782cdfb7661a1f31ad4746f7c2bbb271f32f4885b985be0b"
+      "bytes": 3822,
+      "sha256": "d262051a44adb334abd0a9344e181308094aa700a8b6d6ce35bb88fff9fe78f1"
     },
     {
       "path": "metadata/foreign_swap_spread_refresh_inputs.csv",
@@ -64,13 +645,18 @@
     },
     {
       "path": "notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication.ipynb",
-      "bytes": 122359,
-      "sha256": "8fac327de9c52d43dad6dc14e15dc5b3635d376af220f18b7f37299f34489eb7"
+      "bytes": 165460,
+      "sha256": "1677c1112f641936d9605d25d89c218fc1ac149de303da7817c0f86cbf49a69b"
     },
     {
       "path": "notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb",
-      "bytes": 7808390,
-      "sha256": "0b603f8cbde20fb6b305a02f1d8eafc82e2fa68daa91a4cad0f07edb1ff3a206"
+      "bytes": 11903647,
+      "sha256": "6f4c3c64c7da0214db7a11fc46f960107d94fc87f4fbcbce30d4aa71d6b3a047"
+    },
+    {
+      "path": "outputs/samim-stress-supply/README.md",
+      "bytes": 1208,
+      "sha256": "c1e3763bbc0ddb31cf7d13dcc791230e6024a1de11874b8e6baa748d1e08727a"
     },
     {
       "path": "outputs/samim-stress-supply/Sovereign_Stress_Supply_Data_Request.xlsx",
@@ -83,6 +669,11 @@
       "sha256": "cad24b528b3bfc7318e1b31cba347c33ab03d572bb722e28aac88fc661ce851a"
     },
     {
+      "path": "outputs/samim-stress-supply/sovereign_stress_supply_corrected_panel.csv",
+      "bytes": 16471,
+      "sha256": "9fb8b10c79624f2f58ceb758f24b4a025955fd93b109e76e0c5fbb5848e5f21c"
+    },
+    {
       "path": "outputs/samim-stress-supply/sovereign_stress_supply_public_panel.csv",
       "bytes": 15063,
       "sha256": "887ebf58fb139d0b743964970edb22224bd4675cf7b597e7f441c631257944b0"
@@ -93,9 +684,14 @@
       "sha256": "ac1f7323a698225c6c29b00aae0b79ddfb7d64e67df2712b4f9462aff28d7765"
     },
     {
+      "path": "results/Final_Research_Results_2026-12-04.zip",
+      "bytes": 2875679,
+      "sha256": "1c3b93f8a0a67f8904245e9eb4e008baed0db9d97d8ea791d14bc7d40621b919"
+    },
+    {
       "path": "results/Findings.md",
-      "bytes": 11203,
-      "sha256": "11adb1a1eae642d0b434d2a7a33b25fa552a475905fe2ea9ad6edb96a430f248"
+      "bytes": 11514,
+      "sha256": "3168d28134294f641ffa370fb15d7296f94c4b8558acbd22e15b08817eeb79d7"
     },
     {
       "path": "results/Treasury_Convenience_Final_Presentation.pdf",
@@ -111,6 +707,86 @@
       "path": "results/Treasury_Convenience_Presentation_Notes.md",
       "bytes": 14626,
       "sha256": "f30dab1645631522dd4f5d565318e0ad4b2f4fbe87199ffa991cc70293006898"
+    },
+    {
+      "path": "results/archive/Treasury_Convenience_Accounting_October_2026.md",
+      "bytes": 11433,
+      "sha256": "bf1ce54cf4b0ed18e99e987c9d01f9c55464e6cc3d97cc99fe8706996f5ad7d0"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/Changelog.md",
+      "bytes": 4044,
+      "sha256": "2c88f17b5e3fa1834a9e827dcf2b44321768d5b5c4d6c7d95eae19235ef2f6d6"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/Final_Research_Findings.md",
+      "bytes": 15925,
+      "sha256": "a2c9f7fcefcbca5870700d959e312fda68ab8faa12e2099d073c40cabebae362"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/Remaining_Data_Gaps.md",
+      "bytes": 4088,
+      "sha256": "8e5a2b15c9a4e463aaca36f59d3902f6d0620adcee0800ed7175193525954d67"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/country_supply_endpoint_comparison.csv",
+      "bytes": 6033,
+      "sha256": "9fbe51107dd10fcba5f1b204d326ea835e8ce1126ec29aad5f8878aa6854984c"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/execution_receipt.json",
+      "bytes": 915,
+      "sha256": "02765ad8641ff8500c78e3b76483987bafa1875e3f086aeafa5d7ea3c66749e7"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/final_forecasting_performance.csv",
+      "bytes": 5153,
+      "sha256": "5703209e6c415023700c1c6032e0926f3d39c62fbd39f97320627e2eab007d9d"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/final_trading_performance.csv",
+      "bytes": 5912,
+      "sha256": "8d51e6fa1aa1251623e6d7cd331bddbc703972c1491333eb79e97ef19be3e206"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/supply_cds_joint_decision.csv",
+      "bytes": 461,
+      "sha256": "dadd4be18e27de706fa7bfcdda407cf62bb8bad9c5c17586dcd9c3d601ebbe25"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/supply_cds_joint_results.csv",
+      "bytes": 2031,
+      "sha256": "d7217a8eb948690898a6f053b13b593df468b6152d44814a6353e8b39171bda4"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/supply_cds_joint_sample.csv",
+      "bytes": 34024,
+      "sha256": "dad3775cd0cd4c2522dc63e7ff592dd9ad8bc8b6d5e24adf4183a59fd6405112"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/supply_final_regressions.csv",
+      "bytes": 97743,
+      "sha256": "ad67202af177ede26e3fae72a968277ba61a0354b60c0236b50605b96adcbf3d"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/supply_stock_panel.csv",
+      "bytes": 21572,
+      "sha256": "94b9363c22e3d29e63d34522dabe415d658a05b029425878a980b722791e5bea"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/supply_tenor_contrast.csv",
+      "bytes": 668,
+      "sha256": "4836d575dc47edd50d37f08e177eaebcc66b214cdd44d4f9d325e1854898ff22"
+    },
+    {
+      "path": "results/archive/pre_australia_2026-12-04/validation_receipt.json",
+      "bytes": 1451,
+      "sha256": "31a7cf1e023bf1a3851052baca50ab3f98222ae112a14830623b71136359a37d"
+    },
+    {
+      "path": "results/extensions.pptx",
+      "bytes": 100933,
+      "sha256": "f2a57a14205af98e4388b44cde1af395f3e3650afa026ec66031423cc313d0a0"
     },
     {
       "path": "results/figures/country_stress_component_contributions.png",
@@ -248,6 +924,11 @@
       "sha256": "55fa366fe1b9e7cb33b6bdb265010efefbd743acb000e69913282f0087fd65b8"
     },
     {
+      "path": "results/figures/nzd_d30_supply_sensitivity.png",
+      "bytes": 116237,
+      "sha256": "42dd4293188b1f8297e6cd2b5e172e55747b808eb6761b71f333950c729fce3f"
+    },
+    {
       "path": "results/figures/post_meeting_benchmark_sensitivity.png",
       "bytes": 64874,
       "sha256": "37db365e4d769d37276ac88751a3a5793df0999dd3adc247eb20370d6684787e"
@@ -353,14 +1034,39 @@
       "sha256": "99ddf21df8b082ff30358f1c728215b051c5b8d2614801f35cb29a50cd2e1bfe"
     },
     {
+      "path": "results/figures/sovereign_cds_country_rebound.png",
+      "bytes": 120630,
+      "sha256": "da45b4747e46ef3236cfd55c2f3c6eb1eb4bd345fd3bfb9ee2c0c929db725187"
+    },
+    {
       "path": "results/figures/stress_supply_gross_net_comparison.png",
       "bytes": 66764,
       "sha256": "6e098db09c35a600b8b5447b72decda7df3eb72d7995fbd19ef7561033c1c130"
     },
     {
+      "path": "results/figures/supply_dynamic_coefficients.png",
+      "bytes": 72661,
+      "sha256": "aca3c4a127442d1d9c974579535c92624440cfd2ab97c4ec0dc25e5f31f16c5c"
+    },
+    {
+      "path": "results/figures/supply_dynamic_paths.png",
+      "bytes": 136196,
+      "sha256": "d35cc8e1c8852fe9516d4b96d69cb2310023bfd561a02ce51e99d5ea7a15794b"
+    },
+    {
       "path": "results/figures/three_month_sensitivity_public_g10.png",
       "bytes": 275791,
       "sha256": "bcb90ffb2b670fbaf37a19cd477549457e53a2aafb03f1772b8e5e64e7eaa55d"
+    },
+    {
+      "path": "results/figures/trading_review_mean_uncertainty.png",
+      "bytes": 46012,
+      "sha256": "a9296947f15ade70c9478f05a57bd6396f67c2f92143083c40575c7bffd5bb87"
+    },
+    {
+      "path": "results/figures/trading_review_timed_pnl.png",
+      "bytes": 197851,
+      "sha256": "2694e63d2213af6e1eca9e4dfa2f3468261ee0f5fb7a98d7ef6e36ee73d00db8"
     },
     {
       "path": "results/figures/treasury_final_foreign_legs.png",
@@ -398,6 +1104,336 @@
       "sha256": "6a0c6b6e9c8a3bf6d21736133d562a8e33bdd39ff3df4404b0b5034d322366fa"
     },
     {
+      "path": "results/final_execution_2026-12-04/Changelog.md",
+      "bytes": 6047,
+      "sha256": "424cd8ae71fa686ad159e114fdc02e476c1e1b62467c3bca8b1067fd3e1b21bd"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/Final_Research_Findings.md",
+      "bytes": 19069,
+      "sha256": "8dc733bb8a7c92d57837738a09bfa67b9c00f3c09df194e38fa1632c0446c753"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/Remaining_Data_Gaps.md",
+      "bytes": 2263,
+      "sha256": "e6a85152b6fd7df57ace4eb6c96707954b7717505504618933626a6d6fd88f9b"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_bond_scope_match.csv",
+      "bytes": 52325,
+      "sha256": "6f14f17adee981b7bb0f6fa667d7f94e795a98baf17f738eed50a78540086cc2"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_endpoint_flow_accounting.csv",
+      "bytes": 366,
+      "sha256": "29485ca192fec7852eb5291719914a5ccaa88a1693ceb12067534ace1926279b"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_matched_monthly.csv",
+      "bytes": 3082,
+      "sha256": "5161c15fa4eebb13b1c3d60a323627ca95177af6db8cca89add125aae9649051"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_monthly_stock_flow_bridge.csv",
+      "bytes": 4364,
+      "sha256": "02c672e24d60a72fbe2a2b7fe6a54d1d6f67d5290635b2f0bbcba9d7f8be769e"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_scope_receipt.json",
+      "bytes": 1200,
+      "sha256": "cf44e483c35b5f4e8fec171cf67bdf23be0248c6178e02b02389442de936ec13"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_settled_issuance_transactions.csv",
+      "bytes": 65605,
+      "sha256": "224356ba05e89a4578651389ca530f8558ca94d7c6df462d597089e772a95806"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/australia_verified_quarterly.csv",
+      "bytes": 1242,
+      "sha256": "f6a4c53c0517f43eee0be344784a0b76db5e361fd53fbd87a2066d7fae1e4271"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_country_rebound.csv",
+      "bytes": 6696,
+      "sha256": "67f59dfbc50d6be1857ef97a720c9e0648fd465ff3d3f3ef56d9b2930bd387c1"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_country_rebound.png",
+      "bytes": 120630,
+      "sha256": "71d148934ac570fc4afa4a28751f00e4b61100c457c756157bb67d2ed2483bc8"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_coverage.csv",
+      "bytes": 2595,
+      "sha256": "2e0e0de616ce0294bed325092f91699f1454850ac46be2cacb959330b4b0059a"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_daily_fixed.csv",
+      "bytes": 306847,
+      "sha256": "c52dbd6967ac51c4a0c0d39f7f0b448dfc4bf17985935559ca9e8920e4efd781"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_ingestion_check.csv",
+      "bytes": 1609,
+      "sha256": "4b32ead9c7b0ce6e23d74a82bab46cdb7d168cb29ce86e679b4df7a1614870e4"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_market_incremental_fit.csv",
+      "bytes": 2167,
+      "sha256": "db562474525f5e6f091fa3f272c595562cefc686ec985f54a9fc1e3db1317f94"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_quote_range_checks.csv",
+      "bytes": 1123,
+      "sha256": "f2814a7a537529e0658467789ffa88a95f5c4f4b8acba77f1a4defc116abad8f"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_rebound_summary.csv",
+      "bytes": 669,
+      "sha256": "72c908940abaef5f08a3a57f79773df28c4a18ec54165b7bd152bfd7bfc834fc"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_regressions.csv",
+      "bytes": 44748,
+      "sha256": "5f182dda40aaf302e3670eba1e0789a25fa4e9175dbe49996f4a7b3c37f17760"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_relative_country_rebound.csv",
+      "bytes": 138,
+      "sha256": "e5a8c42efe4ec714f5d8a27040cbd343005a743aaf7445f2facfdd8239b64b3e"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_relative_rebound_summary.csv",
+      "bytes": 341,
+      "sha256": "4d73eb4925266e302a2d8db867bacf37a063562ac63493311ef8562ed96feeb4"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds/sovereign_cds_relative_regressions.csv",
+      "bytes": 74,
+      "sha256": "5c9cb342409ba8836f967438ec7e91796e055ee1f3158b78bbf6a933d0f707b1"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/cds_repair_vs_archive.csv",
+      "bytes": 77437,
+      "sha256": "15a0e4877d36b1f424d145adb389f14c807f3601a826783dc7b77475e0056c6e"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/country_supply_endpoint_comparison.csv",
+      "bytes": 7319,
+      "sha256": "b3511ceea7bdce80a3307af7d5b4b765be9920837f7df28fc4143d7dd756a543"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/execution_receipt.json",
+      "bytes": 925,
+      "sha256": "7465ad614ea8154fb3a48e33ef401726e0b091f73db1fbd909ece1933fff8b0c"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figure_contact_sheet.png",
+      "bytes": 452343,
+      "sha256": "ca83973aba32b92ba93f256b515c5d71cdcb02feb1ce1a788dcf96d0542919aa"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/01_public_raw_extension.pdf",
+      "bytes": 29953,
+      "sha256": "3fbd962e1b7dff41adfb095bab9887b47a314d1257455db87f7e72d07160b7ab"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/01_public_raw_extension.png",
+      "bytes": 264028,
+      "sha256": "9b45d9411c294b28a436f8788679be049ae7979ff282ab4ea686f406a2ba7096"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/02_rebound_decomposition.pdf",
+      "bytes": 20924,
+      "sha256": "9c9e410d04a3e7a2c670ca2d39641279148a5ef3c1e3d1e065050bb5cb2be1c4"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/02_rebound_decomposition.png",
+      "bytes": 118537,
+      "sha256": "b55348602b3e383bce404b591d3c5e87544877b1e7a8925a34b2f9dd9c3bdd5d"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/03_foreign_rate_yield_contributions.pdf",
+      "bytes": 23483,
+      "sha256": "32b52a4046337dd7ff0906c0ff50288a3ceb67db8ddf4341104ef7dbfec7737e"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/03_foreign_rate_yield_contributions.png",
+      "bytes": 114655,
+      "sha256": "977468569b14f87e5586357170f7fd6048c9abf711bef499c0b9c47d0cfb3ad5"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/04_cds_implied_observed.pdf",
+      "bytes": 22995,
+      "sha256": "1f078b05429868d61725fc59954047bfe3182ea15e29cc1c9e7ef06cc680ebb6"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/04_cds_implied_observed.png",
+      "bytes": 104911,
+      "sha256": "df6dd9472023302acd7236227f75f471f3def94fb7c526fbc0b67ff94519f206"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05a2_nominal_supply_stocks.pdf",
+      "bytes": 27252,
+      "sha256": "ee091c6e48098ae440461fdd752d366dadd35fd96e1b177d84afda18cd127458"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05a2_nominal_supply_stocks.png",
+      "bytes": 382934,
+      "sha256": "caccd810532987bc4bedf7a460d989ff244237b871f4ee630f06f6eaa79c8e89"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05a_supply_stocks.pdf",
+      "bytes": 26877,
+      "sha256": "606fd93671e6a158ef0a702be0af17b09fc92f80b184e8ea02326a88f3777bcd"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05a_supply_stocks.png",
+      "bytes": 330078,
+      "sha256": "b4152d17fde18a1e47c9cee1870d00b2c878438cc4009655b3d83d4231dcc834"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05b_supply_change_accounting.pdf",
+      "bytes": 19458,
+      "sha256": "a3452c75bcc3f71ddff43865f0a122c6180f102bd13f58a806d7af319cb0d8ff"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05b_supply_change_accounting.png",
+      "bytes": 93873,
+      "sha256": "0799f6929deece6d6e93bece7f524d23d21280991b6d20f5ed81493cd7cbf9f9"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05c_supply_vs_compression.pdf",
+      "bytes": 22684,
+      "sha256": "3ede702f99383e79bf504ae80e56300450538a6e7916b466c5ec8173afc18726"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05c_supply_vs_compression.png",
+      "bytes": 115222,
+      "sha256": "e2dfd41ef7aa84e54ae0149f4f0c3217f6249f2cf759468ed29c2752ecfd21e5"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05d_supply_coefficient_intervals.pdf",
+      "bytes": 23405,
+      "sha256": "1ae60763d1055465fb9613bb8e2c6f779e3aab77e811380237f009558d608edd"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05d_supply_coefficient_intervals.png",
+      "bytes": 122445,
+      "sha256": "bcb7ea6979e262296f4b4600584c208895d9d691e3af2f66fd3f155531c9a47b"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05e_australia_flow_bridge.pdf",
+      "bytes": 19763,
+      "sha256": "74a4844ebe78da880855b051df33b2f4aaf5f4d4aba51369d1673b963b87e3a0"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/05e_australia_flow_bridge.png",
+      "bytes": 215749,
+      "sha256": "453576062d81ba9ab9c9e451ce3629643d67da922612f9c037e6404841ebb396"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/06_out_of_sample_forecasts.pdf",
+      "bytes": 18926,
+      "sha256": "149d496fd3e990640bae2115e6f9fa8a516c8a5a93e26228834b71e777d7fdca"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/06_out_of_sample_forecasts.png",
+      "bytes": 108460,
+      "sha256": "f212ac91566771ae115998f7fec2e1737d5f5cc7c3f86e72633b29c35d115e23"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/07_corrected_trading_pnl.pdf",
+      "bytes": 23690,
+      "sha256": "be00f52402916267fae19539c6894e02fcc44180656293d01a77c86c24733160"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/figures/07_corrected_trading_pnl.png",
+      "bytes": 206934,
+      "sha256": "53e6b2205e5061cdf748a18f0ca0d89ed5bf943fbfaedcd367270ce0371d68e6"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/final_forecasting_performance.csv",
+      "bytes": 5153,
+      "sha256": "5703209e6c415023700c1c6032e0926f3d39c62fbd39f97320627e2eab007d9d"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/final_trading_performance.csv",
+      "bytes": 5912,
+      "sha256": "8d51e6fa1aa1251623e6d7cd331bddbc703972c1491333eb79e97ef19be3e206"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/final_trading_weekly_paths.csv",
+      "bytes": 84504,
+      "sha256": "70b04c644d907391fcc5f22aff594d32a8d992a70367deb11ffd3e483216c1f7"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/germany_scope_verified.csv",
+      "bytes": 2557,
+      "sha256": "a52302e1ea4958b5b9a1ac9daf84cb41b40e5a83b5ee143e62658823179af358"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/rebound_decomposition.csv",
+      "bytes": 772,
+      "sha256": "235ba5b097e52c9a0d9127b819cba0b80acd90bfe8b1691ba3baf4e41deeb0da"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_cds_joint_coverage.csv",
+      "bytes": 354,
+      "sha256": "d83d9e3f042a6fe6774195845bdd1739e940fef0350e45074f9dce08fca54187"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_cds_joint_decision.csv",
+      "bytes": 461,
+      "sha256": "1761ca268a3109e544483fef3d957f1396bde68bccd8b82c8330b288251cf5b0"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_cds_joint_results.csv",
+      "bytes": 2043,
+      "sha256": "cc0c04e08b768fe9860500e4e2300f9f24d1971610a95a92b50d53dba4433909"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_cds_joint_sample.csv",
+      "bytes": 37954,
+      "sha256": "7813946cbda70683a5a5bd062c49f6b2b2c7d6ffaf616bbf62c5d3e0163ffe49"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_final_quarterly_panel.csv",
+      "bytes": 80466,
+      "sha256": "9091b429e1fa2a262a30c70655f5a6888899a9a4a88185be2add555bc9eaa0ce"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_final_regressions.csv",
+      "bytes": 215517,
+      "sha256": "f31a3385b7b904b3ade98af1441b67a109e93cb2353126b0f9066aa298840ceb"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_stock_panel.csv",
+      "bytes": 25472,
+      "sha256": "63a71d45bab561902c06976793bc57cdc481201c9aded999464f4a633b92bc22"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/supply_tenor_contrast.csv",
+      "bytes": 1169,
+      "sha256": "6f1f76d68069fca48175790bb5829bf27eb05d9fd5910549c9f3a5e5e5f489ea"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/trading_execution_bridge.csv",
+      "bytes": 374,
+      "sha256": "5c662dc6421d3e3d200e59bebb8b4454df37c1f641b12380e7c1d73a8987bf5b"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/uk_apf_active_passive_bridge.csv",
+      "bytes": 309,
+      "sha256": "e1fe713db4d2e09f65b01d2a992f9ae40e0e467e62176021e3023f3e1a53feed"
+    },
+    {
+      "path": "results/final_execution_2026-12-04/validation_receipt.json",
+      "bytes": 1248,
+      "sha256": "0195b62c7a1308ebf4455f42e29c5a73a77a71a992b2d6a8c3b8242c3607f0a3"
+    },
+    {
       "path": "results/notebook-assets/figure_table_replication_matrix.csv",
       "bytes": 6065,
       "sha256": "05a6ed383293993f9de98a76e0f41375777aa623f130c18aff140ba4d5ba340e"
@@ -411,6 +1447,51 @@
       "path": "results/notebook-assets/replication_figure3_public_exact_spec.png",
       "bytes": 216984,
       "sha256": "51893051910833eb59f006ece08a55996696ee8cba7785f7c5447e6a21b64aec"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/Audit_Report.md",
+      "bytes": 34953,
+      "sha256": "fe4623944cb76376dec211ba8bd55e47e501a6a8f5c55c4f18f12b2385ae961c"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/Data_Acquisition_Plan.csv",
+      "bytes": 14465,
+      "sha256": "bf69660b2293591bcbb8f19182fbb80a89909f29d5115e3e9073cff012f17799"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/audit_receipt.json",
+      "bytes": 2998,
+      "sha256": "45670740738b46889e6a8e1849aa70f3d0c66970d42cfd475d5c10153311495b"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/cds_quarter_availability.csv",
+      "bytes": 4467,
+      "sha256": "91f55cc22480aee3d80edda0d4fbd9bec176d113a4bc0a6b8872785dba782da3"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/comprehensive_supply_inventory.csv",
+      "bytes": 30350,
+      "sha256": "3bb135ce779f544881b53e89b05aa5a9d8ecdd6d28c48d8be78bf65736648979"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/existing_cds_raw_coverage.csv",
+      "bytes": 3181,
+      "sha256": "0e97d2f2ff6b799c1203c3b53ed000cb7d91b8eea0d0ee7ede84119aa05bc20b"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/existing_panel_missingness.csv",
+      "bytes": 8600,
+      "sha256": "2b9c26195b281e708df9d7cefad4e35f800332bd4277b1ff1e760f89f2017097"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/repository_file_manifest.csv",
+      "bytes": 17770,
+      "sha256": "58ba69a8614249fb12e768d36ef78ed810a21ba8416f6732cb0613e8a089e94c"
+    },
+    {
+      "path": "results/supply_audit_2026-12-04/source_coverage_checks.csv",
+      "bytes": 13738,
+      "sha256": "a33d2a6a7a05ae01cff509e7ca9eec4ffebfea9074fcd09e5ae6b712ca44f4c2"
     },
     {
       "path": "results/tables/bbg_candidate_comparison.csv",
@@ -748,6 +1829,11 @@
       "sha256": "837341208cd16209696da0a2ee0762fb271ce352d620462a824e0b4b25270a32"
     },
     {
+      "path": "results/tables/nzd_d30_quarterly_scope_audit.csv",
+      "bytes": 2436,
+      "sha256": "2253361ec30b619c5c4ee86c5753b1e70a569f4f4ebb2207d212abf1526b28b5"
+    },
+    {
       "path": "results/tables/post_meeting_benchmark_definition_audit.csv",
       "bytes": 2946,
       "sha256": "9ece130ae11a0eef3aeaf30f4f88480f1d0875d7bed70c3ce4eb9407953ac051"
@@ -869,8 +1955,8 @@
     },
     {
       "path": "results/tables/risk_properties_summary.json",
-      "bytes": 1889,
-      "sha256": "12ef2e415240aafa34dc19a6852d8afe4f35e07863f7c1909a383151961c897e"
+      "bytes": 1980,
+      "sha256": "f08b15b46d7180808824cfd11e93a093cb56065fd2ebccb809d21c25945cd847"
     },
     {
       "path": "results/tables/risk_properties_table5_comparison.csv",
@@ -881,6 +1967,56 @@
       "path": "results/tables/risk_properties_table5_specification.csv",
       "bytes": 1257,
       "sha256": "c9ac68182cd040b0e382ccca86f4760c09812de7fdc67ac1e48466caf545446a"
+    },
+    {
+      "path": "results/tables/sovereign_cds_country_rebound.csv",
+      "bytes": 6696,
+      "sha256": "67f59dfbc50d6be1857ef97a720c9e0648fd465ff3d3f3ef56d9b2930bd387c1"
+    },
+    {
+      "path": "results/tables/sovereign_cds_coverage.csv",
+      "bytes": 2595,
+      "sha256": "2e0e0de616ce0294bed325092f91699f1454850ac46be2cacb959330b4b0059a"
+    },
+    {
+      "path": "results/tables/sovereign_cds_daily_fixed.csv",
+      "bytes": 306847,
+      "sha256": "c52dbd6967ac51c4a0c0d39f7f0b448dfc4bf17985935559ca9e8920e4efd781"
+    },
+    {
+      "path": "results/tables/sovereign_cds_ingestion_check.csv",
+      "bytes": 1609,
+      "sha256": "4b32ead9c7b0ce6e23d74a82bab46cdb7d168cb29ce86e679b4df7a1614870e4"
+    },
+    {
+      "path": "results/tables/sovereign_cds_market_incremental_fit.csv",
+      "bytes": 2167,
+      "sha256": "db562474525f5e6f091fa3f272c595562cefc686ec985f54a9fc1e3db1317f94"
+    },
+    {
+      "path": "results/tables/sovereign_cds_rebound_summary.csv",
+      "bytes": 669,
+      "sha256": "72c908940abaef5f08a3a57f79773df28c4a18ec54165b7bd152bfd7bfc834fc"
+    },
+    {
+      "path": "results/tables/sovereign_cds_regressions.csv",
+      "bytes": 44748,
+      "sha256": "5f182dda40aaf302e3670eba1e0789a25fa4e9175dbe49996f4a7b3c37f17760"
+    },
+    {
+      "path": "results/tables/sovereign_cds_relative_country_rebound.csv",
+      "bytes": 138,
+      "sha256": "e5a8c42efe4ec714f5d8a27040cbd343005a743aaf7445f2facfdd8239b64b3e"
+    },
+    {
+      "path": "results/tables/sovereign_cds_relative_rebound_summary.csv",
+      "bytes": 341,
+      "sha256": "4d73eb4925266e302a2d8db867bacf37a063562ac63493311ef8562ed96feeb4"
+    },
+    {
+      "path": "results/tables/sovereign_cds_relative_regressions.csv",
+      "bytes": 74,
+      "sha256": "5c9cb342409ba8836f967438ec7e91796e055ee1f3158b78bbf6a933d0f707b1"
     },
     {
       "path": "results/tables/stress_supply_germany_general_government.csv",
@@ -908,6 +2044,21 @@
       "sha256": "284a4a7e90ad8116a6f7615c02717aee2541a1b91295ae851d70dc660baa23ac"
     },
     {
+      "path": "results/tables/supply_dynamic_regressions.csv",
+      "bytes": 130975,
+      "sha256": "d2775026084fe6426bd616db6905f27b6d3d5b3bc2e274bfc3f2a74d0e8218e1"
+    },
+    {
+      "path": "results/tables/supply_dynamic_summary.json",
+      "bytes": 1116,
+      "sha256": "7b5236659c14814a367ef9d4ee3761475055b17b7895fac726c9982333ef7e5e"
+    },
+    {
+      "path": "results/tables/supply_scope_audit.csv",
+      "bytes": 729,
+      "sha256": "45e7f75864207ad45a0d7e353d8773af7a9d4a4c3a7b622f32252ecb409772c4"
+    },
+    {
       "path": "results/tables/three_month_sensitivity_core_conclusion.csv",
       "bytes": 329,
       "sha256": "72256ce6fafeb177d381e5e35c6fa4a353d9030b685d32d347b984893a1824ae"
@@ -916,6 +2067,21 @@
       "path": "results/tables/three_month_sensitivity_public_g10_period_summary.csv",
       "bytes": 941,
       "sha256": "513f41dc7738a04a12dad2366e3fe219c745562a0f5f3dca7aca482ed5c4d4c3"
+    },
+    {
+      "path": "results/tables/trading_review_dropped_origins.csv",
+      "bytes": 125,
+      "sha256": "b123fc0a331f35c2b6a1ff59503a0802c177f90f482f9c81b5fd6a638a62c48e"
+    },
+    {
+      "path": "results/tables/trading_review_performance.csv",
+      "bytes": 5912,
+      "sha256": "8d51e6fa1aa1251623e6d7cd331bddbc703972c1491333eb79e97ef19be3e206"
+    },
+    {
+      "path": "results/tables/trading_review_summary.json",
+      "bytes": 1188,
+      "sha256": "98ea193535cba3e817bae3e1cc45db50b8634ec68be4c3caafa3a6b32678b8a4"
     },
     {
       "path": "results/tables/treasury_final_association_audit.csv",
@@ -998,6 +2164,36 @@
       "sha256": "4a7dcfe5f2b99cc4fc65340e9334526369039803c4382ed0c3db71dcfa65492c"
     },
     {
+      "path": "results/tables/treasury_model_selection.csv",
+      "bytes": 2696,
+      "sha256": "10926392ac91f53405915acd6d8796c6527fb2a3ebbd7938d8f875ed934fe536"
+    },
+    {
+      "path": "results/tables/treasury_model_selection_comparison.csv",
+      "bytes": 48206,
+      "sha256": "798310cf88deb1943eb557d09c4c71fa995e3d5ec4bc58ffb04e2e81d315f881"
+    },
+    {
+      "path": "results/tables/treasury_one_week_augmented_rmse.csv",
+      "bytes": 449,
+      "sha256": "9828ad43624fb1f070ee533d59649c012c4bbf16a922a75193e78d01d88f6e94"
+    },
+    {
+      "path": "results/tables/treasury_one_week_blp_rmse.csv",
+      "bytes": 1040,
+      "sha256": "6006f534cadd4d41ea95e639923a65920456ac77b3a8db9cf7046b3787397dca"
+    },
+    {
+      "path": "results/tables/treasury_one_week_paper_trades.csv",
+      "bytes": 2885,
+      "sha256": "e7bf8fc77f52aa141e7f52be1281ba95826727e3c4f93c64011512c67fdfc139"
+    },
+    {
+      "path": "results/tables/treasury_one_week_volatility.csv",
+      "bytes": 518,
+      "sha256": "00ca200c212ffbea00e103b26dcab8eebc8773942a733e27f7910820af81bfef"
+    },
+    {
       "path": "results/tables/treasury_refresh_qc.csv",
       "bytes": 6294,
       "sha256": "9cedd3ceec22455731906281079833372124a9062d5ea9188de2f43f4dc165c4"
@@ -1011,6 +2207,11 @@
       "path": "results/tables/treasury_refresh_retained_history.csv",
       "bytes": 618,
       "sha256": "9029bf26a468943f189ea48c195360ecae66caead91a5fb1369e5a88b1ca2962"
+    },
+    {
+      "path": "results/tables/treasury_stationarity_tests.csv",
+      "bytes": 11261,
+      "sha256": "ba3ba44ff38c40d5a7faf90d66391ef9ec94e32d35305b35192ced79b69671e5"
     },
     {
       "path": "results/tables/treasury_supply_dealer_source_map.csv",
@@ -1068,19 +2269,54 @@
       "sha256": "d561a07ce59df0c5daa82630a1c32e8155cdc2b5edb106eed20ef41738dd0de8"
     },
     {
+      "path": "src/analyze_sovereign_cds.py",
+      "bytes": 24559,
+      "sha256": "b307c03d87865bea3e92f30a68eb07f91121cbce8b711e626d93a689f56602a2"
+    },
+    {
       "path": "src/analyze_stress_supply_pilot.py",
-      "bytes": 10741,
-      "sha256": "4b608aff7a01710f11dc87540a27dfd03f62d20650dc607fe564d051b8de148c"
+      "bytes": 11027,
+      "sha256": "6cf037e69fcc7b24ad0a8b410da224fa79f9e10810d5cf2b544030f65b0128e2"
+    },
+    {
+      "path": "src/analyze_supply_dynamics.py",
+      "bytes": 18271,
+      "sha256": "695e4d00f20dfd0bee10f52525b65db8a1868ed88aa98aba1a4a91eaeff03b83"
     },
     {
       "path": "src/analyze_treasury_final.py",
-      "bytes": 19271,
-      "sha256": "4bc3d601b99d29489406bd065512a3788ea27b5f62efc8f7194afb3a62f7c6c4"
+      "bytes": 19520,
+      "sha256": "ca2047481e82cda43837c8396c60383e7deb101c62fcb4ea4f599c09434c49cc"
+    },
+    {
+      "path": "src/analyze_treasury_forecasting.py",
+      "bytes": 11347,
+      "sha256": "b6b2bf85df5708aedb34b1b75ddae9b4c92907fda618fdc651b37648016b5056"
     },
     {
       "path": "src/analyze_treasury_interim.py",
       "bytes": 29306,
       "sha256": "75f09e7673a3b8ba79a8df2bd4fb69b74fa237977974da651b3f07d45329c4c6"
+    },
+    {
+      "path": "src/analyze_treasury_model_selection.py",
+      "bytes": 4709,
+      "sha256": "5fb9e0964cd2edb57fa7425ae3c6ba36812552edcc8e16a51fe3f83284aa040e"
+    },
+    {
+      "path": "src/analyze_treasury_paper_trades.py",
+      "bytes": 3889,
+      "sha256": "e0e72292ecfcae83b2e4b61b1ba79b6f2f2ef85bf88206c9f9ebf2d5d0684ca2"
+    },
+    {
+      "path": "src/analyze_treasury_stationarity.py",
+      "bytes": 4964,
+      "sha256": "8336a4a1a991fdfc00bb94dca1f17f7a194f7b447538ca66b4aee75d86d4dc27"
+    },
+    {
+      "path": "src/audit_sovereign_supply_inventory.py",
+      "bytes": 20638,
+      "sha256": "584c98a94b8aca6e71d4bd383050901c57fdc4cdfc3c17ab1484020bddc3eeb3"
     },
     {
       "path": "src/build_current_data_completion_outputs.py",
@@ -1094,8 +2330,8 @@
     },
     {
       "path": "src/build_research_notebook.py",
-      "bytes": 111745,
-      "sha256": "ca358abf668a24505e78fd645739cd6914e84dce3e79d5968fd2bc4a04695143"
+      "bytes": 149515,
+      "sha256": "fc185d716b0ae4745149d084dd5d03285b8983ff1ef1a28fb63c35acbed07b58"
     },
     {
       "path": "src/build_treasury_supply_dealer_source_map.py",
@@ -1113,9 +2349,19 @@
       "sha256": "fb635f7bb5242a09461f377ea4cc145c4350c49fd23cda871ce64069209d500d"
     },
     {
+      "path": "src/collect_aofm_supply.py",
+      "bytes": 1889,
+      "sha256": "414888c484dd1874d49ecf11ed1f0705ad8d15aa18dc5e3f0e3249795ac1d7c1"
+    },
+    {
       "path": "src/collect_swedish_supply_reports.py",
       "bytes": 2722,
       "sha256": "28a6037d1fa9694d34f93327d0199e20ce409a62d083c829781be81067dee121"
+    },
+    {
+      "path": "src/finalize_supply_research.py",
+      "bytes": 36676,
+      "sha256": "c3f36648161acd552df5553c37b8873b4bb7a8457685c3bb53c71d69cc66c1d8"
     },
     {
       "path": "src/identity_checks.py",
@@ -1146,6 +2392,11 @@
       "path": "src/make_replication_assets.py",
       "bytes": 26277,
       "sha256": "d2e68a9fcf1658290400e32aa4e67bbc8a42833debdb6af92e8ec11bd44bcd1f"
+    },
+    {
+      "path": "src/prepare_australia_supply.py",
+      "bytes": 10001,
+      "sha256": "5e261bef232501ca3b7d118c9f4b3c277fa5c45565801c581948f299c0a308e4"
     },
     {
       "path": "src/qc_downloaded_bloomberg_workbooks.py",
@@ -1183,6 +2434,11 @@
       "sha256": "a5079c7df797427f86d590c5a76e81ef9f00115300d79bf0f36101c25e605ecb"
     },
     {
+      "path": "src/review_trading_evaluation.py",
+      "bytes": 11605,
+      "sha256": "4847cb2221502e6003b02b763760b9002035b72042dad22c7d77353c7402d89a"
+    },
+    {
       "path": "src/utils.py",
       "bytes": 3094,
       "sha256": "7ec5b0afd672d0823ff5e0584fd77a2236dae4ebb2980474e766e0139c6e20ab"
@@ -1198,6 +2454,11 @@
       "sha256": "f0172fd3d7291ac55c194bb76d9f89f5c1b73b20f5ecd3b8af3336b7d4d1b733"
     },
     {
+      "path": "tests/test_australia_supply.py",
+      "bytes": 1873,
+      "sha256": "52db49c343b790143c8f3726c9d747d3f98c3b3245bb4f37870b11a829067040"
+    },
+    {
       "path": "tests/test_country_stress_attribution.py",
       "bytes": 7221,
       "sha256": "1a80ad9099353130f275c54f20ee4365f542c719352e3691f83c387f97a6bcb2"
@@ -1206,6 +2467,11 @@
       "path": "tests/test_credit_risk_extension.py",
       "bytes": 4244,
       "sha256": "e9e6a0cab4f3661a4b7d2e9a94f25736432d61ef10679a3c557a3fc7f86e6592"
+    },
+    {
+      "path": "tests/test_final_supply_research.py",
+      "bytes": 2554,
+      "sha256": "cab04534fc796ba9cfeef44475e5aaa04322ff161b301ec19a62aab534d8a5eb"
     },
     {
       "path": "tests/test_foreign_swap_spread.py",
@@ -1223,9 +2489,24 @@
       "sha256": "76250ae024d756a7774ff622bc7fd41eaacce9049dddea7e2386ff5224d1a6fb"
     },
     {
+      "path": "tests/test_sovereign_cds.py",
+      "bytes": 3190,
+      "sha256": "8e2b21266a5ece42395570a15068c7b33e969a4f6f9502c7cf17591ef5a1d207"
+    },
+    {
       "path": "tests/test_stress_supply_pilot.py",
-      "bytes": 3252,
-      "sha256": "611a9c5f1947c0557d44a7fb96fc61da250975a25812e1ac18fcadae875319f7"
+      "bytes": 1886,
+      "sha256": "319e78723166aa005da1a64fa885f1c9abd1c18a4c0cdc0b4355d746f3006aa8"
+    },
+    {
+      "path": "tests/test_supply_dynamics.py",
+      "bytes": 3103,
+      "sha256": "feaad7fa8b5457be3c9c6459fa75ca3966cfaef5aae585c845283317157116f5"
+    },
+    {
+      "path": "tests/test_trading_evaluation.py",
+      "bytes": 2299,
+      "sha256": "0f2be336c977e35fecaa92dcc8145b61fdbf345a4d625c35b20927116f0a554d"
     },
     {
       "path": "tests/test_treasury_final.py",
@@ -1242,5 +2523,24 @@
       "bytes": 2669,
       "sha256": "9544ead22aa4b863d595d47a943f0c01430642d9c33a136d7593ad21b062c082"
     }
-  ]
+  ],
+  "files_count": 502,
+  "publication_visibility": "public",
+  "teammate_materials_preserved": true,
+  "clean_export_validation": {
+    "data_files_verified": 412,
+    "tests_run": 45,
+    "tests_passed": 44,
+    "independent_source_check_skipped": 1,
+    "notebook_code_cells_executed": 78,
+    "notebook_errors": 0,
+    "max_numeric_differences_vs_canonical": {
+      "supply_final_regressions.csv": 0.0,
+      "country_supply_endpoint_comparison.csv": 0.0,
+      "supply_cds_joint_results.csv": 0.0,
+      "final_trading_performance.csv": 0.0,
+      "final_forecasting_performance.csv": 0.0
+    },
+    "scope": "Fresh tracked-file copy; restored bundled inputs; no Bloomberg connection or private local paper required"
+  }
 }

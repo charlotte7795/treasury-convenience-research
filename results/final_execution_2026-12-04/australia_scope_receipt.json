@@ -1,0 +1,18 @@
+{
+  "months": 55,
+  "quarters": 19,
+  "positive_holding_bond_month_matches": 1006,
+  "first": "2021-12-31",
+  "last": "2026-06-30",
+  "units": "AUD billions; face/par",
+  "gross_scope": "AUD nominal Commonwealth Treasury Bonds including nominal Green Treasury Bond; no indexed bonds or bills",
+  "gross_reference": "Calendar month-end, settlement basis; published liability sign reversed",
+  "holdings_scope": "RBA nominal Commonwealth bond holdings; 32 observed bond series sum to published AGSHSTOT",
+  "blanks": "AOFM blanks retained; aggregate total used, not filled individual cells",
+  "active_sales": "No observed nonmaturity net position changes after March 2023; gross active trades not independently observed",
+  "flow_scope": "Actual settled issuance plus scheduled maturities from prior-month nominal stock; small residual retained, not forced to zero",
+  "max_monthly_stock_flow_residual_aud": 60000.000008386676,
+  "recorded_buybacks": "No events in provided archive for analysis window; not independently certified exhaustive",
+  "recorded_switches": "No events in provided conversion/switch archive for analysis window",
+  "history_vintages": "Not verified; retrospective use only"
+}

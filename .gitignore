@@ -41,6 +41,9 @@ __pycache__/
 !/data/official/*.pdf
 !/data/official/stress_supply_2026-11-03/
 !/data/official/stress_supply_2026-11-03/**
+!/data/official/rbnz_d30_2026-11-17/
+!/data/official/rbnz_d30_2026-11-17/hd30.xlsx
+!/data/official/rbnz_d30_2026-11-17/README.md
 !/data/source_discovery/
 /data/source_discovery/*
 !/data/source_discovery/nyfed_pd_seriesbreaks.json
@@ -64,3 +67,9 @@ __pycache__/
 !/outputs/samim-stress-supply/*.csv
 !/data/refresh/sovereign_cds_2026-11-19/
 !/data/refresh/sovereign_cds_2026-11-19/README.md
+!/data/refresh/sovereign_cds_2026-11-19/*.xlsx
+!/data/official/aofm_2026-12-04/
+!/data/official/aofm_2026-12-04/**
+!/results/final_execution_2026-12-04/**
+!/results/supply_audit_2026-12-04/**
+!/results/archive/**

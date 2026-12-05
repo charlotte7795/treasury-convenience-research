@@ -1,0 +1,18 @@
+{
+  "run_date": "2026-12-04",
+  "signals": "Pre-specified MA(1), AR(1), no drift; training through 2024; expanding means",
+  "common_origins": 72,
+  "original_origins": 73,
+  "rule": "Equal absolute spread budget across eight currencies, unchanged for all marking comparisons",
+  "cost": "0 and 0.25 bps assumed total round trip per deployed spread budget; not verified market costs",
+  "capital": "No capital or NAV convention; no fabricated base-100 compounded return",
+  "sharpe": "sqrt(52)*mean(PnL)/sd(PnL), zero proxy cash benchmark; not an investable excess-return Sharpe",
+  "annualization": "52-week scaling of eligible-week conditional moments; not calendar-year portfolio returns",
+  "caveats": [
+    "End-of-day component quotes are indicative, not synchronized executable bid/ask",
+    "Next-session signal is still trained on weekly-average changes, not a reoptimized close target",
+    "Financing, carry, roll, hedge revaluation and complete-leg execution costs absent",
+    "Timing comparisons use exactly the same forecast origins and no filled price observations",
+    "Intervals are exploratory and conditional on selected models; not adjusted for data snooping"
+  ]
+}

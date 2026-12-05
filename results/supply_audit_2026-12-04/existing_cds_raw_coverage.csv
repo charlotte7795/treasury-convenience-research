@@ -1,0 +1,17 @@
+currency,tenor,observations,first,last,excel_serial_dates,eligible_quarterly_levels,adjacent_eligible_quarter_changes,source_path,raw_metadata_ticker,quote_units
+EUR,5y,972,2023-01-02,2026-09-30,0,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Germany CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+GBP,5y,593,2024-06-24,2026-09-30,0,8,7,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,UK CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+AUD,5y,832,2023-01-03,2026-09-30,0,11,9,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Australia CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+CAD,5y,978,2023-01-02,2026-09-30,978,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,CANPAC CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+CHF,5y,978,2023-01-02,2026-09-30,0,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Switzerland CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+DKK,5y,349,2024-11-18,2026-09-30,0,4,2,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Denmark CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+NZD,5y,978,2023-01-02,2026-09-30,0,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,New Zealand CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+SEK,5y,352,2024-11-18,2026-09-30,0,4,2,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Sweden CDS USD SR 5Y D14 Corp,Candidate bps; DES unverified
+EUR,10y,952,2023-01-26,2026-09-30,0,13,12,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Germany CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+GBP,10y,952,2023-01-26,2026-09-30,0,13,12,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,UK CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+AUD,10y,316,2025-07-10,2026-09-30,0,4,3,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Australia CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+CAD,10y,978,2023-01-02,2026-09-30,0,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,CANPAC CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+CHF,10y,978,2023-01-02,2026-09-30,0,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Switzerland CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+DKK,10y,461,2024-06-24,2026-09-30,0,6,4,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Denmark CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+NZD,10y,978,2023-01-02,2026-09-30,0,14,13,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,New Zealand CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified
+SEK,10y,464,2024-06-24,2026-09-30,0,6,4,/Users/charlotte/Downloads/Bloomberg_8_Country_5Y_10Y_Sovereign_CDS_BDH_Template.xlsx,Sweden CDS USD SR 10Y D14 Corp,Candidate bps; DES unverified

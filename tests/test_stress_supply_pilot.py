@@ -3,8 +3,7 @@ import unittest
 import pandas as pd
 
 from src.analyze_stress_supply_pilot import (
-    AOFM_ANCHOR, CLEAN, COHORT, EXPOSURE, OUTCOMES, PUBLIC_PANEL,
-    german_general_government, paired_diagnostic, screen, standardized_net_advantage,
+    COHORT, EXPOSURE, OUTCOMES, run_paired_diagnostic, screen,
 )
 
 
@@ -32,22 +31,6 @@ class StressSupplyPilotTests(unittest.TestCase):
         with self.assertRaises(AssertionError):
             screen(panel, exposure.assign(vintage_month="2026-10"))
 
-    def test_paired_design_keeps_calendars_and_separates_german_scope(self):
-        panel = pd.read_csv(CLEAN / "country_stress_weekly_panel.csv", parse_dates=["week"])
-        public = pd.read_csv(PUBLIC_PANEL, parse_dates=["quarter_end"])
-        anchor = pd.read_csv(AOFM_ANCHOR, parse_dates=["quarter_end"])
-        german = german_general_government()
-        exposures, results = paired_diagnostic(panel, public, pd.read_csv(EXPOSURE), anchor, german)
-        advantage = standardized_net_advantage(panel, exposures, results)
-        self.assertEqual(len(german), 19)
-        self.assertEqual(exposures.groupby("design").currency.nunique().to_dict(), {
-            "2021Q4_four": 4, "2022Q2_four": 4, "2022Q2_plus_AUD": 5, "2022Q2_plus_AUD_DE": 6,
-        })
-        net = results.loc[results.outcome.eq(OUTCOMES[0]) & results.exposure.eq("net_market_pct_gdp")]
-        reference = net.query("design == '2022Q2_plus_AUD_DE' and omitted == 'none'").set_index(["tenor", "sample"])
-        self.assertEqual(reference.loc[("5y", "all"), "n_stress"], 13)
-        self.assertEqual(reference.loc[("5y", "ex_tariff"), "n_stress"], 11)
-        self.assertEqual(reference.loc[("5y", "ex_episode_2025-04-04"), "n_stress"], 11)
-        self.assertAlmostEqual(reference.loc[("5y", "ex_tariff"), "bps_per_10pp"], 0.5974, places=3)
-        self.assertEqual(len(advantage), 16)
-        self.assertTrue((advantage.ci_low.lt(0) & advantage.ci_high.gt(0)).all())
+    def test_withdrawn_nzd_scope_cannot_be_used_by_default(self):
+        with self.assertRaisesRegex(ValueError, "Withdrawn NZD scope"):
+            run_paired_diagnostic()

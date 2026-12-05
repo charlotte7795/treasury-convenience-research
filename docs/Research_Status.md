@@ -1,7 +1,6 @@
 # Research Readiness and Remaining Work
 
-Synchronized November 16, 2026. Latest completed research run: November 3.
-See [current progress](Current_Progress.md) and notebook Sections 15E-15I for the controlling updates.
+Synchronized December 4, 2026. See [current progress](Current_Progress.md), notebook Sections 15R-15S, and [Final Research Findings](../results/final_execution_2026-12-04/Final_Research_Findings.md) for the controlling conclusions. The remaining text preserves earlier scope/planning history; it does not reinstate withdrawn NZD estimates or old trading headlines.
 The October 23 [post-meeting plan](Post_Meeting_Research.md) is retained as a historical plan.
 
 ## Assessment
@@ -32,7 +31,9 @@ No claim is made about satisfying a particular course rubric without seeing that
 - Direct independent validation of benchmark/dollar convenience.
 - Exact original-paper sample, splice dates, Table 2 counts and all paper regressions.
 
-## Highest-Value Next Research
+## Historical Next-Research Notes
+
+The locked supply extension is now completed with corrected NZD and validated Australia. It remains inconclusive after CDS adjustment. Stop specification expansion. No Supply-ARMAX or broad new quote download is justified; the current manual request is contract-metadata confirmation in the [gap list](../results/final_execution_2026-12-04/Remaining_Data_Gaps.md).
 
 1. Preserve the validated rebound/risk/stress result and its distinction between relative convenience and absolute Treasury safety.
 2. Resolve detailed NZD pricing conventions and the paper's exact credit-index definitions when source evidence is available. Do not redownload the same risk history merely because the older plan requested it.

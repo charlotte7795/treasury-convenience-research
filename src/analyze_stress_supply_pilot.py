@@ -153,7 +153,12 @@ def standardized_net_advantage(panel, exposures, estimates):
     return pd.DataFrame(rows)
 
 
-def run_paired_diagnostic():
+def run_paired_diagnostic(*, allow_withdrawn_nzd=False):
+    if not allow_withdrawn_nzd:
+        raise ValueError(
+            "Withdrawn NZD scope: the NZDM RBNZ column is non-market issuance, not QE holdings. "
+            "Use the corrected supply dynamics; the original calculation is archival only."
+        )
     panel = pd.read_csv(CLEAN / "country_stress_weekly_panel.csv", parse_dates=["week"])
     public = pd.read_csv(PUBLIC_PANEL, parse_dates=["quarter_end"])
     germany = german_general_government()

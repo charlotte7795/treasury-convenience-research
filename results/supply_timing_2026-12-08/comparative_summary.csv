@@ -1,0 +1,41 @@
+band,tenor,supply_lag_months,outcome,n,pearson,beta,ci_low,ci_high,same_sign,sign_n,currency,supply_measure,coverage
+primary,10y,0,convenience_change_bp,39,-0.01985508,-0.01211364,-0.27593226,0.25170499,20,39,AUD,dv01,observed gross and matched holdings
+primary,10y,0,convenience_change_bp,39,-0.02608374,-0.01227387,-0.21757342,0.19302568,19,36,AUD,face,observed gross and matched holdings
+primary,10y,0,local_spread_compression_bp,39,0.05974400,0.03372760,-0.18339712,0.25085232,22,39,AUD,dv01,observed gross and matched holdings
+primary,10y,0,local_spread_compression_bp,39,0.05812689,0.02530911,-0.13872442,0.18934264,21,36,AUD,face,observed gross and matched holdings
+primary,5y,0,convenience_change_bp,39,-0.02634944,-0.04205042,-0.35764322,0.27354238,14,39,AUD,dv01,observed gross and matched holdings
+primary,5y,0,convenience_change_bp,39,-0.07544443,-0.05648659,-0.15918469,0.04621152,13,33,AUD,face,observed gross and matched holdings
+primary,5y,0,local_spread_compression_bp,39,-0.09778590,-0.13770771,-0.52879022,0.25337480,16,39,AUD,dv01,observed gross and matched holdings
+primary,5y,0,local_spread_compression_bp,39,-0.12072216,-0.07976057,-0.23794280,0.07842167,13,33,AUD,face,observed gross and matched holdings
+primary,10y,0,convenience_change_bp,39,-0.17892863,-0.08504232,-0.18164454,0.01155990,19,39,CAD,dv01,observed gross and matched holdings
+primary,10y,0,convenience_change_bp,39,-0.18312826,-0.06200567,-0.13136152,0.00735018,17,36,CAD,face,observed gross and matched holdings
+primary,10y,0,local_spread_compression_bp,39,-0.09066350,-0.03943821,-0.13771546,0.05883905,18,39,CAD,dv01,observed gross and matched holdings
+primary,10y,0,local_spread_compression_bp,39,-0.08979328,-0.02782590,-0.09752164,0.04186983,17,36,CAD,face,observed gross and matched holdings
+primary,5y,0,convenience_change_bp,39,0.31763281,0.19062892,0.03185999,0.34939785,28,39,CAD,dv01,observed gross and matched holdings
+primary,5y,0,convenience_change_bp,39,0.28605229,0.07230441,0.00023561,0.14437322,27,38,CAD,face,observed gross and matched holdings
+primary,5y,0,local_spread_compression_bp,39,0.10524149,0.07005853,-0.10236882,0.24248589,23,39,CAD,dv01,observed gross and matched holdings
+primary,5y,0,local_spread_compression_bp,39,0.09737560,0.02730110,-0.04652758,0.10112978,22,38,CAD,face,observed gross and matched holdings
+primary,10y,0,convenience_change_bp,39,0.18488100,0.13706454,0.05860601,0.21552307,20,37,DKK,dv01,reconstructed sensitivity
+primary,10y,0,convenience_change_bp,39,0.17543789,0.08949725,0.04238610,0.13660840,20,37,DKK,face,reconstructed sensitivity
+primary,10y,0,local_spread_compression_bp,39,0.22223018,0.11105033,0.06978270,0.15231796,24,37,DKK,dv01,reconstructed sensitivity
+primary,10y,0,local_spread_compression_bp,39,0.21628330,0.07436923,0.04959659,0.09914187,24,37,DKK,face,reconstructed sensitivity
+primary,5y,0,convenience_change_bp,39,-0.20922275,-1.12180402,-2.66045448,0.41684645,20,39,DKK,dv01,reconstructed sensitivity
+primary,5y,0,convenience_change_bp,39,0.18823877,0.66660342,-0.22927663,1.56248346,8,17,DKK,face,reconstructed sensitivity
+primary,5y,0,local_spread_compression_bp,39,-0.13978903,-0.58498055,-1.07221010,-0.09775101,13,39,DKK,dv01,reconstructed sensitivity
+primary,5y,0,local_spread_compression_bp,39,0.03231709,0.08932047,-0.31275677,0.49139771,8,17,DKK,face,reconstructed sensitivity
+primary,10y,0,convenience_change_bp,39,-0.33739804,-0.19427321,-0.38693062,-0.00161581,17,39,GBP,dv01,observed gross and reconstructed APF
+primary,10y,0,convenience_change_bp,39,-0.32416717,-0.14488861,-0.29945209,0.00967487,17,39,GBP,face,observed gross and reconstructed APF
+primary,10y,0,local_spread_compression_bp,39,-0.20789804,-0.08893224,-0.26576340,0.08789892,21,39,GBP,dv01,observed gross and reconstructed APF
+primary,10y,0,local_spread_compression_bp,39,-0.20366455,-0.06762684,-0.20815445,0.07290077,19,39,GBP,face,observed gross and reconstructed APF
+primary,5y,0,convenience_change_bp,39,-0.34507442,-0.26656731,-0.51322600,-0.01990863,17,39,GBP,dv01,observed gross and reconstructed APF
+primary,5y,0,convenience_change_bp,39,-0.33309508,-0.11246925,-0.21784894,-0.00708956,18,37,GBP,face,observed gross and reconstructed APF
+primary,5y,0,local_spread_compression_bp,39,-0.25272068,-0.15163590,-0.36886428,0.06559249,22,39,GBP,dv01,observed gross and reconstructed APF
+primary,5y,0,local_spread_compression_bp,39,-0.25225049,-0.06615531,-0.16504255,0.03273192,25,37,GBP,face,observed gross and reconstructed APF
+primary,10y,0,convenience_change_bp,39,-0.36206363,-0.21729593,-0.30766732,-0.12692455,21,39,SEK,dv01,observed gross and matched holdings
+primary,10y,0,convenience_change_bp,39,-0.36160036,-0.15071662,-0.21142471,-0.09000854,19,36,SEK,face,observed gross and matched holdings
+primary,10y,0,local_spread_compression_bp,39,-0.28779609,-0.15865445,-0.24347799,-0.07383092,18,39,SEK,dv01,observed gross and matched holdings
+primary,10y,0,local_spread_compression_bp,39,-0.28046525,-0.10737720,-0.16584298,-0.04891141,16,36,SEK,face,observed gross and matched holdings
+primary,5y,0,convenience_change_bp,39,-0.13357616,-0.09673961,-0.24606878,0.05258956,19,39,SEK,dv01,observed gross and matched holdings
+primary,5y,0,convenience_change_bp,39,-0.14497354,-0.04161467,-0.10038110,0.01715176,18,32,SEK,face,observed gross and matched holdings
+primary,5y,0,local_spread_compression_bp,39,0.07975929,0.04727466,-0.11188358,0.20643290,23,39,SEK,dv01,observed gross and matched holdings
+primary,5y,0,local_spread_compression_bp,39,0.07428450,0.01745130,-0.03943238,0.07433497,22,32,SEK,face,observed gross and matched holdings

@@ -73,3 +73,7 @@ __pycache__/
 !/results/final_execution_2026-12-04/**
 !/results/supply_audit_2026-12-04/**
 !/results/archive/**
+!/results/supply_timing_2026-12-08/**
+!/data/derived/supply_timing_2026-12-08/
+!/data/derived/supply_timing_2026-12-08/*.csv
+!/notebooks/Monthly_Sovereign_Supply_Timing.ipynb

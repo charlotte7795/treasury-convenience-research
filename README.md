@@ -4,6 +4,8 @@ Research workspace for Charlotte Liu and Qiyuan Cong. Updated December 4, 2026, 
 
 **Latest research:** notebook **15R-15S** and [Final Research Findings](results/final_execution_2026-12-04/Final_Research_Findings.md) control the economic/trading conclusions. Read the [executed notebook](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb) or [current progress](docs/Current_Progress.md). The [project proposal](assignment/Project%20Proposal.pdf) and teammate presentations are preserved rather than regenerated.
 
+**December 8 monthly supply extension.** [Eight-market timing study](results/supply_timing_2026-12-08/README.md) and [analysis notebook](notebooks/Monthly_Sovereign_Supply_Timing.ipynb). The study compares outside-central-bank DV01 and face changes with bilateral convenience and the local spread component. It includes four matched markets, a separate Denmark reconstruction and three documented data gaps.
+
 ## December 4 Update
 
 - [Final tables and 12 PNG/PDF figure pairs](results/final_execution_2026-12-04/) and a [downloadable results bundle](results/Final_Research_Results_2026-12-04.zip).

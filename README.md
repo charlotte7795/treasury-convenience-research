@@ -6,6 +6,8 @@ Research workspace for Charlotte Liu and Qiyuan Cong. Updated December 4, 2026, 
 
 **December 8 monthly supply extension.** [Eight-market timing study](results/supply_timing_2026-12-08/README.md) and [analysis notebook](notebooks/Monthly_Sovereign_Supply_Timing.ipynb). The study compares outside-central-bank DV01 and face changes with bilateral convenience and the local spread component. It includes four matched markets, a separate Denmark reconstruction and three documented data gaps.
 
+**Public supply forecasting and trading.** [Final report Section 10 results and reproduction](results/public_supply_forecasting_2026-12-08/README.md). Settled Australian tenders and U.K. APF sales do not improve one-week RMSE. The 5Y DV01 overlay remains negative after the assumed cost, and its incremental P&L interval includes zero.
+
 ## December 4 Update
 
 - [Final tables and 12 PNG/PDF figure pairs](results/final_execution_2026-12-04/) and a [downloadable results bundle](results/Final_Research_Results_2026-12-04.zip).

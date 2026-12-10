@@ -77,3 +77,4 @@ __pycache__/
 !/data/derived/supply_timing_2026-12-08/
 !/data/derived/supply_timing_2026-12-08/*.csv
 !/notebooks/Monthly_Sovereign_Supply_Timing.ipynb
+!/results/public_supply_forecasting_2026-12-08/*.csv

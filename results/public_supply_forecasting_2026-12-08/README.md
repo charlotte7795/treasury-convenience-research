@@ -1,6 +1,6 @@
 # Public sovereign supply and one-week Treasury convenience forecasts
 
-This is the publication-timed supply test in Section 10 of the final report. It tests whether settled auction flows add a useful one-week signal to the archived bilateral convenience forecasts. The [monthly supply study](../supply_timing_2026-12-08/README.md) uses a separate retrospective stock design.
+This is the publication-timed supply test summarized in Section 5 of the [December 11 submission-format report](../final_report_submission_2026-12-11/). It tests whether settled auction flows add a useful one-week signal to the archived bilateral convenience forecasts. The [monthly supply study](../supply_timing_2026-12-08/README.md) uses a separate retrospective stock design.
 
 ## Inputs and signal timing
 
@@ -29,7 +29,9 @@ The face-value and direct AR comparisons also show higher out-of-sample RMSE whe
 | MA(1) + DV01 flow | +5.97 | −12.03 | +3.38 |
 | MA(1) + face flow | +5.15 | −12.85 | +2.57 |
 
-Net P&L applies an assumed 0.25 bp round-trip cost. The DV01 overlay changes five of the eligible bilateral positions, three in AUD and two in GBP. The 95% incremental cumulative P&L interval is [−0.87, +9.63] bp from a circular block bootstrap with four calendar weeks per block. The experiment provides insufficient evidence to adopt the overlay. These P&L series are normalized spread proxies from indicative marks, with executable prices, financing, carry and roll outside the model.
+Net P&L applies an assumed 0.25 bp round-trip cost. The DV01 overlay changes five of the eligible bilateral positions, three in AUD and two in GBP. The report's paired 95% incremental cumulative P&L interval is **[-0.88, +9.94] bp**. The experiment provides insufficient evidence to adopt the overlay. These P&L series are normalized spread proxies from indicative marks, with executable prices, financing, carry and roll outside the model.
+
+**Version reconciliation.** `trading_summary.csv` retains the original [-0.87, +9.63] bp interval (10,000 draws, seed 20261208). The submission's [supporting bundle](../final_report_submission_2026-12-11/Treasury_Convenience_Supporting_Materials.zip) uses the same four-calendar-week circular blocks as the baseline table with 2,000 draws and seed 20261204. Its replay reproduces both intervals from the same 72 paired weekly P&L values. The change is due to the Monte Carlo draws; +3.3815 bp and all forecasts and positions are unchanged.
 
 ## Files and reproduction
 

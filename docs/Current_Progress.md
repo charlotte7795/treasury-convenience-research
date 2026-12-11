@@ -4,7 +4,7 @@ Updated December 4, 2026, with validated AOFM/RBA Australian supply, the locked 
 
 **December 8 monthly extension.** [Supply timing findings and eight-market coverage](../results/supply_timing_2026-12-08/README.md). Remaining-maturity buckets, monthly lags and fixed calendar periods broaden the descriptive supply evidence. Denmark remains a reconstructed sensitivity. New Zealand, Germany and Switzerland require monthly holdings information at issue level.
 
-**Public supply forecasting and trading.** [Section 10 methods, results and reproduction](../results/public_supply_forecasting_2026-12-08/README.md) document the settled-flow test on Australian tenders and U.K. APF sales.
+**Public supply forecasting and trading.** [Methods, results and reproduction](../results/public_supply_forecasting_2026-12-08/README.md) document the settled-flow test on Australian tenders and U.K. APF sales. See Section 5 of the [December 11 submission-format report](../results/final_report_submission_2026-12-11/) for the final presentation and unified trading intervals.
 
 ## Read First
 

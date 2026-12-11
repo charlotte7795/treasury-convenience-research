@@ -4,9 +4,11 @@ Research workspace for Charlotte Liu and Qiyuan Cong. Updated December 4, 2026, 
 
 **Latest research:** notebook **15R-15S** and [Final Research Findings](results/final_execution_2026-12-04/Final_Research_Findings.md) control the economic/trading conclusions. Read the [executed notebook](notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb) or [current progress](docs/Current_Progress.md). The [project proposal](assignment/Project%20Proposal.pdf) and teammate presentations are preserved rather than regenerated.
 
+**December 11 submission-format revision.** The [report and supporting materials](results/final_report_submission_2026-12-11/) consolidate the saved results and supplement the data citations; they do not change the empirical specification or sample. Section 5 presents forecasts and corrected trading. The [previous report package](results/final_report_2026-12-11/) is retained as an archive.
+
 **December 8 monthly supply extension.** [Eight-market timing study](results/supply_timing_2026-12-08/README.md) and [analysis notebook](notebooks/Monthly_Sovereign_Supply_Timing.ipynb). The study compares outside-central-bank DV01 and face changes with bilateral convenience and the local spread component. It includes four matched markets, a separate Denmark reconstruction and three documented data gaps.
 
-**Public supply forecasting and trading.** [Final report Section 10 results and reproduction](results/public_supply_forecasting_2026-12-08/README.md). Settled Australian tenders and U.K. APF sales do not improve one-week RMSE. The 5Y DV01 overlay remains negative after the assumed cost, and its incremental P&L interval includes zero.
+**Public supply forecasting and trading.** [Settled-flow results and reproduction](results/public_supply_forecasting_2026-12-08/README.md), summarized in submission report Section 5. Settled Australian tenders and U.K. APF sales do not improve one-week RMSE. At the illustrative fee, the 5Y DV01 overlay remains negative; its incremental +3.38 bp has a paired 95% interval of [-0.88, +9.94] bp under the report's unified bootstrap.
 
 ## December 4 Update
 

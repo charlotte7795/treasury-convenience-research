@@ -1,3 +1,0 @@
-outcome,predictor,beta,se,ci_low,ci_high,within_r2,n,quarters,countries,residual_df,country_list,first_quarter,last_quarter,hac_quarters,within_exposure_sd,effect_one_within_sd_bps,cohort
-tenor_contrast_bps,net_flow_10pp,-3.688457179640433,6.374067553339871,-17.458792936041025,10.081878576760158,0.010946380832133062,56,14,4,38,CAD GBP NZD SEK,2023-03-31,2026-06-30,2,0.059200454268564136,-0.2183583405848605,core4
-tenor_contrast_bps,net_flow_10pp,-2.3903509711178113,6.196253884357298,-15.77654365035812,10.995841708122496,0.00457515692510202,70,14,5,51,CAD EUR GBP NZD SEK,2023-03-31,2026-06-30,2,0.05609164979658962,-0.13407872956287817,core4_plus_Germany_broader

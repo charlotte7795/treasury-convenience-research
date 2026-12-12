@@ -1,6 +1,6 @@
 # Public sovereign supply and one-week Treasury convenience forecasts
 
-This is the publication-timed supply test summarized in Section 5 of the [December 11 submission-format report](../final_report_submission_2026-12-11/). It tests whether settled auction flows add a useful one-week signal to the archived bilateral convenience forecasts. The [monthly supply study](../supply_timing_2026-12-08/README.md) uses a separate retrospective stock design.
+This is the publication-timed supply test summarized in Section 5.6 of the [final report](../final_report_submission_2026-12-11/Treasury_Convenience_Word_Aligned_Report.pdf). It tests whether settled auction flows add a useful one-week signal to the archived bilateral convenience forecasts. The [monthly supply study](../supply_timing_2026-12-08/README.md) uses a separate retrospective stock design.
 
 ## Inputs and signal timing
 

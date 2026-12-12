@@ -2,7 +2,7 @@
 
 ## Australia Supplied-File Update
 
-- Resolved the AOFM download barrier with four user-supplied original files, preserving bytes/checksums and failed-request history. Pre-Australia tables and reports are archived under `output/archive/pre_australia_2026-12-04/`.
+- Resolved the AOFM download barrier with four user-supplied original files, preserving bytes/checksums and failed-request history. [Pre-Australia tables and reports](https://github.com/charlotte7795/treasury-convenience-research/tree/52a6a6734115c0d44fdc3da3171b876d9a59cab6/results/archive/pre_australia_2026-12-04) remain in Git history, not the submission tree.
 - Matched 55 monthly/19 quarterly nominal settlement stocks to RBA holdings; all 1,006 positive bond-month positions match by maturity/coupon and the 32 holdings series sum to AGSHSTOT. Reversed the liability sign, retained source blanks, and checked the June 2022 annual-report anchor. Indexed bonds/bills/semis are excluded; nominal green bonds are included and disclosed.
 - Identified March 2023-June 2026 settled gross issuance AUD 290.000bn, scheduled maturities 231.699708bn and a retained -0.000095bn residual, yielding gross-stock growth 58.300197bn. This is not a perfectly observed net transaction series.
 - RBA holdings fall 106.453bn and outside-RBA stock rises 164.753197bn. Holdings reduction contributes about 64.6%. All monthly reductions align with maturities; zero nonmaturity net change is not proof of zero offsetting gross trades.

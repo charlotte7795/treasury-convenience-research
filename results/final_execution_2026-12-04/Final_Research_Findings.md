@@ -6,7 +6,7 @@ Updated December 4, 2026. This is the controlling economic and trading conclusio
 
 The raw-data reconstruction supports a clear relative-Treasury-convenience rebound. Its positive accounting contribution comes from foreign swap-spread compression, not from a recovering dollar-convenience proxy. Measured bond stocks outside central banks/APF rose, but the locked quarterly tests do **not robustly establish supply as the explanation**. Adding sovereign CDS on matched observations does not resolve this gap. The existing models do not beat the random walk for basket forecasts, and the corrected trading proxy does not establish executable profits.
 
-**Stop expanding supply specifications.** The supplied AOFM files have now passed the nominal face-value/RBA scope bridge and Australia has been added to the predeclared cohorts. The inconclusive conclusion survives. No new model, threshold or outcome-selected sample was introduced. No Supply-ARMAX is justified by these results or by unverified release histories. The pre-Australia snapshot is preserved under `output/archive/pre_australia_2026-12-04/`.
+**Stop expanding supply specifications.** The supplied AOFM files have now passed the nominal face-value/RBA scope bridge and Australia has been added to the predeclared cohorts. The inconclusive conclusion survives. No new model, threshold or outcome-selected sample was introduced. No Supply-ARMAX is justified by these results or by unverified release histories. The [changelog](Changelog.md) links the pre-Australia snapshot in Git history.
 
 ## 1. Accounting Result: What Rebounded?
 

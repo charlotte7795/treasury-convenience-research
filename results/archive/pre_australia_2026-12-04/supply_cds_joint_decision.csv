@@ -1,3 +1,0 @@
-tenor,executed,n,countries,quarters,reason,interpretation
-5y,True,33,3,13,"Meets prespecified >=3 countries, >=8 quarters, >=28 rows; >=4 changes/country and >=2 countries/quarter","Unbalanced matched-price-date sample; exploratory, not causal or predictive"
-10y,True,42,4,13,"Meets prespecified >=3 countries, >=8 quarters, >=28 rows; >=4 changes/country and >=2 countries/quarter","Unbalanced matched-price-date sample; exploratory, not causal or predictive"

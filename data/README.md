@@ -8,7 +8,7 @@ Updated December 4, 2026 with AOFM/RBA Australian supply, corrected RBNZ D30 hol
 - `official/rbnz_d30_2026-11-17/`: nominal central-government holdings workbook and source notes. Do not substitute NZDM non-market issuance for RBNZ market holdings.
 - `refresh/sovereign_cds_2026-11-19/`: actual 16-series saved-value workbook, not only an empty request template. The parser restores 978 CAD 5Y Excel serial dates using the workbook epoch. Instrument metadata is not independently terminal-certified.
 - [Latest final results](../results/final_execution_2026-12-04/): scope receipts, actual monthly/quarterly panels, stock-flow bridges, coefficients, matched CDS samples and trading paths; 12 PNG/PDF figure pairs. These files restore to the corresponding `output/final_execution_2026-12-04/` paths.
-- [Pre-Australia results](../results/archive/pre_australia_2026-12-04/) and [pre-acquisition audit](../results/supply_audit_2026-12-04/) are historical snapshots. The corrected quarterly collection is `outputs/samim-stress-supply/sovereign_stress_supply_corrected_panel.csv`.
+- The [pre-acquisition audit](../results/supply_audit_2026-12-04/) documents historical coverage gaps. The corrected quarterly collection is `outputs/samim-stress-supply/sovereign_stress_supply_corrected_panel.csv`.
 
 ## Read or Analyze the Results First
 

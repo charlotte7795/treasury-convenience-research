@@ -6,7 +6,7 @@ Updated December 4, 2026 after receipt of the four AOFM workbooks. This file exc
 
 No further Australian stock/transaction download is requested. The supplied files are checksummed and archived under `data/official/aofm_2026-12-04/`, with the former failed requests retained in the source manifest. The nominal settlement stock passes the RBA face-value/bond-scope bridge and has been included in the locked cohorts. Newer source observations are excluded from the frozen June-2026 mechanism window.
 
-The small Australian stock-flow residual and the lack of independently observed gross RBA trades remain disclosed limitations, not reasons for another broad download or fabricated zeros. No extra Bloomberg price history is required. The pre-Australia gap list is preserved under `output/archive/pre_australia_2026-12-04/`.
+The small Australian stock-flow residual and the lack of independently observed gross RBA trades remain disclosed limitations, not reasons for another broad download or fabricated zeros. No extra Bloomberg price history is required. The [changelog](Changelog.md) links the pre-Australia snapshot in Git history.
 
 ## CDS Contract Metadata: Confirmation, Not Another History Download
 

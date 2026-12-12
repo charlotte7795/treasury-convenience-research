@@ -1,8 +1,21 @@
 # Treasury Convenience: Raw Replication and the Recent Rebound
 
-Charlotte Liu and Qiyuan Cong | NYU Courant, MATH-GA 2755 | December 11, 2026
+Charlotte Liu and Qiyuan Cong | NYU Courant, MATH-GA 2755 | December 12, 2026
 
-## Final Submission
+**Start here:** [Final report](results/final_report_submission_2026-12-11/Treasury_Convenience_Word_Aligned_Report.pdf) · [Presentation PDF](results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pdf) · [PowerPoint](results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pptx) · [Seven-minute script](results/final_presentation_2026-12-12/Seven_Minute_Track.pdf)
+
+## Final Presentation
+
+The Rebound in Relative U.S. Treasury Convenience. Slides 1–21 cover the talk, 22–32 provide supporting results for questions, and 33–36 list sources and acknowledgments. [Download the complete presentation kit](results/final_presentation_2026-12-12/Treasury_Convenience_Presentation_Kit.zip).
+
+| Material | Files |
+| --- | --- |
+| Slides | [PDF for projection](results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pdf) · [Editable PowerPoint with notes](results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pptx) · [Overleaf Beamer source](results/final_presentation_2026-12-12/Treasury_Convenience_Beamer.zip) (XeLaTeX) |
+| Rehearsal | [Two-page script](results/final_presentation_2026-12-12/Seven_Minute_Track.pdf) · [Editable script](results/final_presentation_2026-12-12/Seven_Minute_Track.md) · [Detailed notes for every slide](results/final_presentation_2026-12-12/Speaker_Notes.md) |
+| Figures | [Browse 17 figures by slide](results/final_presentation_2026-12-12/figures/) · [Vector PDFs, PNGs and plotting code](results/final_presentation_2026-12-12/Treasury_Convenience_Figures.zip) |
+| Revision notes | [Presentation changes and numerical checks](results/final_presentation_2026-12-12/Changelog.md) |
+
+## Final Report
 
 This is the current report, typeset in LaTeX to match the original Word layout and checked against the course guidelines. The main PDF is 15 pages, including references. The supplement is separate.
 
@@ -27,7 +40,7 @@ The corrected 72-week MA(1) trading replay yields +2.59 bp before costs and -15.
 - [Final findings, tables and figures](results/final_execution_2026-12-04/): corrected NZD holdings, Australia supply coverage, Canadian CDS dates and trading timing. See the [change log](results/final_execution_2026-12-04/Changelog.md) and [remaining data limits](results/final_execution_2026-12-04/Remaining_Data_Gaps.md).
 - [Monthly supply](results/supply_timing_2026-12-08/) and [settlement-timed forecast checks](results/public_supply_forecasting_2026-12-08/): distinct retrospective stock and out-of-sample flow tests.
 - [Data inventory](data/README.md), [supply audit](results/supply_audit_2026-12-04/Audit_Report.md) and [data setup](docs/Data_Setup.md): sources, coverage, terms and restoration instructions. Market accounting ends September 2026; the core foreign-supply sample ends June 2026.
-- [Project proposal](assignment/Project%20Proposal.pdf), [presentation](results/Treasury_Convenience_Final_Presentation.pdf) and [extensions deck](results/extensions.pptx): separate project materials, not alternative report versions.
+- [Project proposal](assignment/Project%20Proposal.pdf): original scope and research questions.
 
 ## Reproduce
 

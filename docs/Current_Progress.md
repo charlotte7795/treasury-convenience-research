@@ -1,6 +1,6 @@
 # Current Research Progress
 
-**Final submission.** [Word-aligned LaTeX report, source and formatting check](../results/final_report_submission_2026-12-11/).
+**Final submission.** [Report, source and formatting check](../results/final_report_submission_2026-12-11/) · [Presentation PDF](../results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pdf) · [Slides, script, figures and source](../results/final_presentation_2026-12-12/).
 
 Updated December 4, 2026, with validated AOFM/RBA Australian supply, the locked country-sample expansion, repaired CDS ingestion, UK APF sales/runoff accounting and corrected trading performance.
 
@@ -13,8 +13,7 @@ Updated December 4, 2026, with validated AOFM/RBA Australian supply, the locked 
 The [executed notebook](../notebooks/Decoupling_Dollar_Treasury_Privilege_Raw_Replication_executed.ipynb)
 is the canonical research log. Use Section 15C for the reviewed monthly accounting and
 Extension 1 for sovereign CDS and Extension 2 (15J–15O) for time-series forecasting.
-Sections 15R–15S contain the final supply and trading conclusions; 15P–15Q preserve the preceding stages. Read [Final Research Findings](../results/final_execution_2026-12-04/Final_Research_Findings.md) for the controlling summary, figures and exact result tables. The November
-[extension deck](../results/extensions.pptx) predates these corrections.
+Sections 15R–15S contain the final supply and trading conclusions; 15P–15Q preserve the preceding stages. Read [Final Research Findings](../results/final_execution_2026-12-04/Final_Research_Findings.md) for the controlling summary, figures and exact result tables. The [seminar slides](../results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pptx) include the updated supply results and corrected trading replay.
 
 ## Findings And Limits
 
@@ -35,7 +34,7 @@ Sections 15R–15S contain the final supply and trading conclusions; 15P–15Q p
 | Post-signal trade review, 15Q | Same 72 origins: MA(1)/AR(1) next-session gross proxy P&L +2.59/+2.45 bps, versus weekly-mean arithmetic +20.44/+19.51; assumed 0.25 bp round-trip cost gives −15.41/−15.55 bps | Not an investable total-return backtest; no verified financing, carry, full-leg execution costs or capital convention; zero-cost mean intervals include zero |
 | Sovereign CDS, Extension 1 | [Weekly regressions](../results/tables/sovereign_cds_regressions.csv) give +0.255/+0.232 bps of spread per bp of CDS at 5Y/10Y with country and week effects. [Matched rebound comparisons](../results/tables/sovereign_cds_rebound_summary.csv) give −3.85/−4.44 bps implied versus +39.27/+38.32 bps actual on complete windows. | Swap rates have more negative slopes than yields. Market-adjusted spread slopes are small, with intervals crossing zero. |
 | U.S.-relative CDS, Extension 1 | [Rebound thresholds](../results/tables/sovereign_cds_relative_rebound_summary.csv) quantify the U.S. CDS changes needed to offset or match observed moves. | With week fixed effects the common U.S. change is absorbed on the same sample. Realized relative results require both missing U.S. tenors. |
-| Monthly stationarity, 15J | Both fixed-eight baskets have level ADF p-values above 0.05 and level KPSS p-values ≤0.01. After differencing, ADF p-values are below 0.001 and KPSS p-values are ≥0.10 | The 10Y trend result is lag-sensitive. See the [full tests](../results/tables/treasury_stationarity_tests.csv) and the [extension slides](../results/extensions.pptx). |
+| Monthly stationarity, 15J | Both fixed-eight baskets have level ADF p-values above 0.05 and level KPSS p-values ≤0.01. After differencing, ADF p-values are below 0.001 and KPSS p-values are ≥0.10 | The 10Y trend result is lag-sensitive. See the [full tests](../results/tables/treasury_stationarity_tests.csv) and [seminar slide 28](../results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pdf#page=28). |
 | Weekly 5Y model selection, 15K | The no-drift MA(1) and AR(1) have training AICc values of 380.93 and 381.40, respectively. See the [full candidate table](../results/tables/treasury_model_selection.csv). | The ranking summarizes training fit and does not establish an advantage out of sample. |
 | One-week forecasts, 15L-15M | [BLP results](../results/tables/treasury_one_week_blp_rmse.csv) by tenor, sample and year. [Augmented regressions](../results/tables/treasury_one_week_augmented_rmse.csv) add each predictor separately. | Random walk leads for both baskets and the added 5Y predictors do not beat the best univariate comparison. |
 | Volatility, 15N | [Volatility comparison](../results/tables/treasury_one_week_volatility.csv) covers expanding historical variance, EWMA and GARCH(1,1). | GARCH leads basket QLIKE and EWMA leads bilateral QLIKE. |

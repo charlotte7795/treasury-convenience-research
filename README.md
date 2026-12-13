@@ -6,13 +6,13 @@ Charlotte Liu and Qiyuan Cong | NYU Courant, MATH-GA 2755 | December 12, 2026
 
 ## Final Presentation
 
-The Rebound in Relative U.S. Treasury Convenience. Slides 1–21 cover the talk, 22–32 provide supporting results for questions, and 33–36 list sources and acknowledgments. [Download the complete presentation kit](results/final_presentation_2026-12-12/Treasury_Convenience_Presentation_Kit.zip).
+The Rebound in Relative U.S. Treasury Convenience. Slides 1–19 cover the talk, 20–30 provide supporting results for questions, and 31–34 list references in APA style. Credits appear in the notes for slide 34. [Download the complete presentation kit](results/final_presentation_2026-12-12/Treasury_Convenience_Presentation_Kit.zip).
 
 | Material | Files |
 | --- | --- |
 | Slides | [PDF for projection](results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pdf) · [Editable PowerPoint with notes](results/final_presentation_2026-12-12/Treasury_Convenience_Seminar.pptx) · [Overleaf Beamer source](results/final_presentation_2026-12-12/Treasury_Convenience_Beamer.zip) (XeLaTeX) |
 | Rehearsal | [Two-page script](results/final_presentation_2026-12-12/Seven_Minute_Track.pdf) · [Editable script](results/final_presentation_2026-12-12/Seven_Minute_Track.md) · [Detailed notes for every slide](results/final_presentation_2026-12-12/Speaker_Notes.md) |
-| Figures | [Browse 17 figures by slide](results/final_presentation_2026-12-12/figures/) · [Vector PDFs, PNGs and plotting code](results/final_presentation_2026-12-12/Treasury_Convenience_Figures.zip) |
+| Figures | [Browse 14 slide figures and 3 supplementary charts](results/final_presentation_2026-12-12/figures/) · [Vector PDFs, PNGs and plotting code](results/final_presentation_2026-12-12/Treasury_Convenience_Figures.zip) |
 | Revision notes | [Presentation changes and numerical checks](results/final_presentation_2026-12-12/Changelog.md) |
 
 ## Final Report

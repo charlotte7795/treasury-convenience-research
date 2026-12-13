@@ -2,7 +2,7 @@
 
 Antong (Charlotte) Liu and Qiyuan (Elivia) Cong
 
-Slides 1–21: seminar. Slides 22–32: empirical appendix. Slides 33–36: references and credits. The seven-minute track is a separate rehearsal script.
+Slides 1–19 cover the seminar. Slides 20–30 support the discussion. Slides 31–34 list references. See the last note for credits.
 
 ## 1. The Rebound in Relative U.S. Treasury Convenience
 
@@ -12,21 +12,11 @@ Our main comparison is a change in relative yields. Keep the dollar, the Treasur
 
 **Sources**
 
-- NYU Courant, MATH-GA 2755, Fall 2026.
-- NYU wordmark from the supplied assets. Template by Timothy Sanders, CC BY 4.0. https://www.overleaf.com/latex/templates/new-york-university-nyu-presentation-template/vgnmxfjctkcr
+NYU Courant, MATH-GA 2755, Fall 2026.
 
-## 2. Treasuries lost much of their relative yield advantage
+NYU wordmark from the supplied assets. Template by Timothy Sanders, CC BY 4.0. https://www.overleaf.com/latex/templates/new-york-university-nyu-presentation-template/vgnmxfjctkcr
 
-Investors once accepted substantially lower yields on Treasuries than on comparable currency-hedged foreign bonds. Both public measures later moved below zero. The 2008 spike is a reminder that the decline was not smooth.
-
-The series here is a rolling median of 21 observations of the daily G10 median. Du, Keerati and Schreger attribute the historical divergence mainly to a narrowing U.S. swap spread. Our question is what changed after 2023. We answer it with a different, fixed group of eight markets and monthly averages, not by splicing a new line onto this chart.
-
-**Sources**
-
-- Source: Du, Keerati and Schreger (2025a), public V4. Final report, Figure 1.
-- V4: https://sites.google.com/view/jschreger/CIP
-
-## 3. Dollar convenience and Treasury convenience
+## 2. U.S. Dollar and U.S. Treasury Convenience
 
 To see what rebounded, we first need to put Treasury yields and foreign bond yields in the same currency. Let’s walk through that comparison.
 
@@ -36,10 +26,11 @@ We write i for the foreign market and $ for the United States. The published ser
 
 **Sources**
 
-- Source: Du, Keerati and Schreger (2025b), equations 1, 2 and 5. Final report, Section 2.1.
-- https://doi.org/10.17016/IFDP.2025.1427
+Source: Du, Keerati and Schreger (2025b), equations 1, 5 and 6. Final report, Section 2.1.
 
-## 4. Why the forward premium enters with a minus sign
+https://doi.org/10.17016/IFDP.2025.1427
+
+## 3. Formula Explanation
 
 A hundred dollars buys ninety euros. At five percent, that becomes ninety-four euros and fifty cents. Divide by the forward rate we locked in today. We get 102 dollars and 94 cents, a simple return of 2.94 percent. Buying back each dollar takes more euros than at spot. In logs, the division becomes a subtraction, which is why rho has a minus sign. The hedged foreign log return is 2.90 percent. Subtract the direct U.S. benchmark to get dollar convenience. For Treasuries, the steps are the same with government bond yields.
 
@@ -47,10 +38,11 @@ The 2.90% hedged log return is not yet a convenience yield. Compare it with the 
 
 **Sources**
 
-- Illustrative calculation using the exchange-rate convention in the final report, Section 2.1.
-- Original presentation, numerical example. The rates are hypothetical.
+Illustrative calculation using the exchange-rate convention in the final report, Section 2.1.
 
-## 5. The same currency hedge cancels in the decomposition
+Original presentation, numerical example. The rates are hypothetical.
+
+## 4. Decomposition Formula
 
 Subtract the dollar formula from the Treasury formula. The same hedge premium appears in both, so it cancels. Regroup by market. Each swap spread is the benchmark swap rate minus the government bond yield. Add dollar convenience back to both sides, and Treasury convenience is dollar convenience plus the U.S. swap spread minus the foreign swap spread.
 
@@ -58,8 +50,21 @@ A decline in the foreign spread raises the relative value of Treasuries, holding
 
 **Sources**
 
-- Source: Du, Keerati and Schreger (2025b), equation 6. Final report, Section 2.2.
-- Final report, Sections 2.2 and 3.2.
+Source: Du, Keerati and Schreger (2025b), equation 6. Final report, Section 2.2.
+
+Final report, Sections 2.2 and 3.2.
+
+## 5. Treasuries lost much of their relative yield advantage
+
+Investors once accepted substantially lower yields on Treasuries than on comparable currency-hedged foreign bonds. Both public measures later moved below zero. The 2008 spike is a reminder that the decline was not smooth.
+
+The series here is a rolling median of 21 observations of the daily G10 median. Du, Keerati and Schreger attribute the historical divergence mainly to a narrowing U.S. swap spread. Our question is what changed after 2023. We answer it with a different, fixed group of eight markets and monthly averages, not by splicing a new line onto this chart.
+
+**Sources**
+
+Source: Du, Keerati and Schreger (2025a), public V4. Final report, Figure 1.
+
+V4: https://sites.google.com/view/jschreger/CIP
 
 ## 6. The reconstruction closely matches 20 public series
 
@@ -71,8 +76,9 @@ We apply the authors’ currency-specific break dates. Legacy interbank rates ca
 
 **Sources**
 
-- Sources: Bloomberg and Du, Keerati and Schreger (2025a). Final report, Sections 3.1 and 5.1.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_final_replication_validation.csv
+Sources: Bloomberg and Du, Keerati and Schreger (2025a). Final report, Sections 3.1 and 5.1.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_final_replication_validation.csv
 
 ## 7. Both maturities rebounded but stayed below zero
 
@@ -86,8 +92,9 @@ The basket holds Australia, Canada, Switzerland, Denmark, Germany, the U.K., New
 
 **Sources**
 
-- Sources: Bloomberg and public V4. Final report, Figure 2. The vertical line marks the public cutoff.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_final_country_changes.csv
+Sources: Bloomberg and public V4. Final report, Figure 2. The vertical line marks the public cutoff.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_final_country_changes.csv
 
 ## 8. Foreign swap spreads account for the rebound
 
@@ -97,8 +104,9 @@ Read the contributions from left to right. Without the change in the foreign spr
 
 **Sources**
 
-- Source: Bloomberg. Final report, Figure 3 and equation 6. Totals use unrounded values.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/rebound_decomposition.csv
+Source: Bloomberg. Final report, Figure 3 and equation 6. Totals use unrounded values.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/rebound_decomposition.csv
 
 ## 9. Lower swap rates led at 5Y, higher bond yields at 10Y
 
@@ -108,8 +116,9 @@ A 30.89 bp rise in the government yield contributes minus 30.89 bp to swap minus
 
 **Sources**
 
-- Source: Bloomberg. Final report, Table 2 and Section 5.2. Supplement, Figure 3. EUR uses Germany.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_final_country_changes.csv
+Source: Bloomberg. Final report, Table 2 and Section 5.2. Supplement, Figure 3. EUR uses Germany.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_final_country_changes.csv
 
 ## 10. Bond stocks outside central banks grew in six markets
 
@@ -119,8 +128,9 @@ Each endpoint uses compatible stock and holding definitions within that market. 
 
 **Sources**
 
-- Sources: National debt offices and central banks, ECB and OECD. Supplement, Figure 4. Germany covers broader government debt.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/country_supply_endpoint_comparison.csv
+Sources: National debt offices and central banks, ECB and OECD. Supplement, Figure 4. Germany covers broader government debt.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/country_supply_endpoint_comparison.csv
 
 ## 11. Lower central bank holdings need not mean active sales
 
@@ -130,8 +140,9 @@ Bank of England records separate £90.7743 billion of sales and £179.5635 billi
 
 **Sources**
 
-- Sources: AOFM, RBA and Bank of England APF settlement records. Final report, Section 5.4. Totals use unrounded components.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/uk_apf_active_passive_bridge.csv
+Sources: AOFM, RBA and Bank of England APF settlement records. Final report, Section 5.4. Totals use unrounded components.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/uk_apf_active_passive_bridge.csv
 
 ## 12. Quarterly supply estimates are imprecise
 
@@ -145,8 +156,9 @@ Rounding check: the 10Y coefficient for core plus Australia and broader Germany 
 
 **Sources**
 
-- Sources: Official supply data, OECD and Bloomberg. Final report, Figure 4. Country and quarter effects, 95% HAC intervals, two lags.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/supply_final_regressions.csv
+Sources: Official supply data, OECD and Bloomberg. Final report, Figure 4. Country and quarter effects, 95% HAC intervals, two lags.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/supply_final_regressions.csv
 
 ## 13. The monthly relationship varies by market and maturity
 
@@ -156,8 +168,9 @@ Canada’s 5Y correlation is +0.105 with local compression and +0.318 with bilat
 
 **Sources**
 
-- Sources: National debt and holdings data, Bloomberg. Supplement, Figure 5. March 2023 to June 2026. Denmark is a reconstruction.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/comparative_summary.csv
+Sources: National debt and holdings data, Bloomberg. Supplement, Figure 5. March 2023 to June 2026. Denmark is a reconstruction.
+
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/comparative_summary.csv
 
 ## 14. CDS repricing points in the opposite direction
 
@@ -167,10 +180,11 @@ At 5Y the matched sample is Canada, Switzerland, Germany and New Zealand. At 10Y
 
 **Sources**
 
-- Source: Bloomberg, conditional on the saved CDS labels. Final report, Figure 5. Whiskers reflect only weekly slope uncertainty.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/cds/sovereign_cds_rebound_summary.csv
+Source: Bloomberg, conditional on the saved CDS labels. Final report, Figure 5. Whiskers reflect only weekly slope uncertainty.
 
-## 15. The random walk leads both basket forecasts
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/cds/sovereign_cds_rebound_summary.csv
+
+## 15. Forecast one-week changes with MA(1) and AR(1)
 
 For the basket, we average the eight markets first and forecast one series. For bilateral forecasts, we model each U.S.–foreign pair separately and pool the errors. The random walk wins for both baskets. The individual pairs show small gains.
 
@@ -178,21 +192,11 @@ The forecasts predict weekly changes. The random walk predicts zero. We refit th
 
 **Sources**
 
-- Source: Bloomberg. Final report, Table 3. January 17, 2025 to September 18, 2026. Lower RMSE indicates a smaller forecast error.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_one_week_blp_rmse.csv
+Source: Bloomberg. Final report, Table 3. January 17, 2025 to September 18, 2026. Lower RMSE indicates a smaller forecast error.
 
-## 16. Settled supply flows did not improve the forecasts
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_one_week_blp_rmse.csv
 
-Only Australian tenders and active U.K. APF sales enter the overlay. Use the prior week’s DV01 flow and estimate the correction from forecast errors already observable by the signal date. No future stock vintages enter.
-
-We observe only three active U.K. 10Y flow weeks. The result applies to these two public components, not to every possible measure of net supply. The face-value and direct AR checks also fail to reduce the four RMSEs.
-
-**Sources**
-
-- Sources: AOFM, Bank of England and Bloomberg. Final report, Section 5.6. Flows must settle strictly before each Friday forecast.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/public_supply_forecasting_2026-12-08/forecast_summary.csv
-
-## 17. A forecast sets direction, and volatility sets exposure
+## 16. A forecast sets direction, and volatility sets exposure
 
 The forecast sets trade direction. Volatility sets position size. Inverse volatility gives calmer markets more weight and still uses the full budget. The signal filter skips positions if the forecast is less than a quarter of predicted volatility in magnitude. That left just eight to fifteen percent of the budget deployed.
 
@@ -202,21 +206,19 @@ We use EWMA decay of 0.94 or GARCH(1,1) calibrated before 2025. For each market 
 
 **Sources**
 
-- Sources: Bloomberg and authors’ simulation. Final report, Sections 3.6 and 5.6. Exposure is the average share of the DV01 budget used.
-- Supplement, trading replay and volatility diagnostics.
+Sources: Bloomberg and authors’ simulation. Final report, Sections 3.6 and 5.6. Exposure is the average share of the DV01 budget used.
 
-## 18. Entry timing removes most of the apparent profit
+Supplement, trading replay and volatility diagnostics.
 
-Weekly averages incorporate observations from before the signal could be traded. Holding origins and weights fixed isolates a 17.85 bp reduction from using subsequent marks. An earlier headline used an additional origin and is not the baseline here.
+## 17. Trading performance with and without costs
 
-Enter on the first common mark after Friday. Exit on the last common mark within seven calendar days of the signal. Require at least two marks in both the primary and delayed windows. The full-budget scenario charges 72 times 0.25 bp, or 18 bp.
+Here we compare zero cost with a quarter-basis-point round-trip cost. Sharpe, drawdown and weekly volatility are calculated before costs. With AR and EWMA filtering, zero-cost Sharpe was 0.43, and maximum drawdown was 4.54 basis points. Every strategy lost money at a quarter basis point. AR with EWMA filtering lost the least.
 
 **Sources**
 
-- Source: Bloomberg and authors’ simulation. Final report, Section 5.6. The 0.25 bp round-trip cost is illustrative.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/trading_execution_bridge.csv
+The Rebound in Relative U.S. Treasury Convenience, final report, §5.6 and Appendix B, Tables B.1–B.2. Zero-cost statistics for all sizing rules are recomputed from the same 72 next-session weekly results. Sharpe proxy = mean weekly spread P&L divided by sample weekly standard deviation, multiplied by the square root of 52. Drawdown uses cumulative spread P&L from an initial zero.
 
-## 19. Both equal-DV01 strategies lose after assumed costs
+## 18. Both equal-DV01 strategies lose after assumed costs
 
 Gross P&L is the signed change in the spread, normalized by the DV01 budget. The two paths turn down sharply in spring 2026. Even with no assumed cost the final gains are small relative to the swings.
 
@@ -224,34 +226,25 @@ These are indicative marks. Bid–ask spreads, funding, carry and roll are not i
 
 **Sources**
 
-- Source: Bloomberg and authors’ simulation. Final report, Figure 6. Equal DV01 across eight markets. The cost is illustrative.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/final_trading_weekly_paths.csv
+Source: Bloomberg and authors’ simulation. Final report, Figure 6. Equal DV01 across eight markets. The cost is illustrative.
 
-## 20. Weekly mean P&L intervals include zero
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/final_trading_weekly_paths.csv
 
-The 95% intervals describe weekly mean P&L. Weekly SD and average P&L use bp per week. Total P&L and maximum drawdown use spread bp. Proxy Sharpe is the square root of 52 times weekly mean divided by weekly SD.
+## 19. Main findings & future work
 
-The common cost is constant each active week, so it shifts the mean without changing SD. The intervals are too wide to establish a positive expected net result.
+We reproduced the decline in the original sample. Extending the fixed eight-market basket through September 2026 revealed a partial rebound relative to the 2023 average. Lower foreign swap rates mattered most at five years and higher government yields at ten years.
 
-**Sources**
+The stress test asks a different question. In 13 weeks with unusually large VIX increases, bilateral changes were lower than in ordinary weeks, especially for Australia, Germany and Sweden. Those differences do not rank contributions to the rebound. Weekly CDS widening went with narrower swap spreads, but average CDS fell in the matched sample. Supply estimates varied across markets and maturities.
 
-- Source: Final report, Table 4. Four-week circular calendar blocks, 2,000 draws. Costs in bp per deployed DV01 round trip.
-- Supporting materials: reproduction/trading_intervals.csv and bootstrap_trading.py.
-
-## 21. What the rebound tells us about Treasury pricing
-
-Let’s return to the original question. The decomposition gives us a clear answer about which prices moved. The supply, credit and trading tests tell us where the evidence is still limited.
-
-If you take away one result, it’s that the two maturities rebounded through different foreign price components. Lower swap rates mattered most at five years. Higher government yields mattered most at ten. We still need a design that isolates supply from demand and hedging. The bilateral gains were small. Public flows made all four RMSEs worse. Retesting the strategy with executable quotes and fuller costs would tell us whether the gross signals translate into a trade.
-
-Separating the swap leg from the government yield leg is the central result. A useful next test would isolate unexpected supply news rather than treating a change in the measured stock as a shock. Executable prices would be essential for a new trading test.
+Adding previously settled Australian bond tender allotments and Bank of England gilt sales to MA(1) increased RMSE in all four comparisons. The overlay reduced the simulated loss by 3.38 bp, but the confidence interval included zero. We could test entry rules using executable bid and ask quotes and observed trading costs.
 
 **Sources**
 
-- Sources: Final report, Sections 5–7. Supplement and authors’ calculations.
-- Final report, discussion and conclusion.
+Final report, Sections 5–7 and Appendix B. Bloomberg, AOFM and Bank of England.
 
-## 22. Convenience fell relative to ordinary weeks
+Project results, public_supply_forecasting_2026-12-08/forecast_summary.csv and final_execution_2026-12-04/rebound_decomposition.csv.
+
+## 20. Convenience fell relative to ordinary weeks
 
 We identified thirteen stress weeks using unusually large increases in the VIX, a market volatility gauge. Treasury convenience changes were about 1.25 basis points lower than in ordinary weeks. Australia, Germany and Sweden showed the largest negative bilateral differences. The common U.S. swap spread also contributed negatively. When Australia is removed, the five-year interval spans zero.
 
@@ -261,10 +254,11 @@ The common U.S. spread contributes −0.71 and −0.96 bp once. At 5Y and 10Y, t
 
 **Sources**
 
-- Source: Bloomberg. Final report, Section 5.3. Whiskers: 95% HAC intervals, 26 lags. Basket: 95% block bootstrap intervals.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/country_stress_estimates.csv
+Source: Bloomberg. Final report, Section 5.3. Whiskers: 95% HAC intervals, 26 lags. Basket: 95% block bootstrap intervals.
 
-## 23. The Swedish 10Y result depends on the cutoff
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/country_stress_estimates.csv
+
+## 21. The Swedish 10Y result depends on the cutoff
 
 We value each nominal bond at a fixed 4% yield so that changing market yields do not mechanically alter the duration measure. We use four to under six years for the 5Y bucket and nine to under eleven years for 10Y.
 
@@ -272,10 +266,11 @@ In May 2026 one Swedish bond moved below nine years remaining. The measured DV01
 
 **Sources**
 
-- Sources: Swedish National Debt Office, Sveriges Riksbank and Bloomberg. Final report, Section 5.4.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/comparative_summary.csv
+Sources: Swedish National Debt Office, Sveriges Riksbank and Bloomberg. Final report, Section 5.4.
 
-## 24. Australia and Sweden: changes over three months
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/comparative_summary.csv
+
+## 22. Australia and Sweden: changes over three months
 
 The large Swedish 10Y supply move illustrates a maturity rule. It is not evidence that the central bank sold the bond. Australian outcomes likewise do not track every change in measured duration.
 
@@ -283,10 +278,11 @@ Each point is a trailing three-month change from the monthly data. The rows show
 
 **Sources**
 
-- Sources: AOFM, RBA, Swedish National Debt Office, Sveriges Riksbank and Bloomberg.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/
+Sources: AOFM, RBA, Swedish National Debt Office, Sveriges Riksbank and Bloomberg.
 
-## 25. Canada and the U.K.: changes over three months
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/
+
+## 23. Canada and the U.K.: changes over three months
 
 The non-overlapping one-month correlation for Canada 5Y is +0.318 with bilateral convenience and +0.105 with local compression. The first changes sign when supply leads by one month. Do not read those correlations off the smoothed panels.
 
@@ -294,10 +290,11 @@ Each point is a trailing three-month change from the monthly data. The rows show
 
 **Sources**
 
-- Sources: Bank of Canada, U.K. DMO, British Government Securities Database, Bank of England and Bloomberg.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/
+Sources: Bank of Canada, U.K. DMO, British Government Securities Database, Bank of England and Bloomberg.
 
-## 26. Denmark: changes over three months
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/
+
+## 24. Denmark: changes over three months
 
 Denmark is reconstructed rather than continuously observed on the same basis as the four core monthly markets. Keep it distinct from both the core panel and the Denmark 5Y benchmark transition check.
 
@@ -305,10 +302,11 @@ Each point is a trailing three-month change from the monthly data. The rows show
 
 **Sources**
 
-- Sources: Danmarks Nationalbank and Bloomberg. Sensitivity sample only.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/
+Sources: Danmarks Nationalbank and Bloomberg. Sensitivity sample only.
 
-## 27. Supply and CDS remain imprecise in joint tests
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/supply_timing_2026-12-08/
+
+## 25. Supply and CDS remain imprecise in joint tests
 
 We fit supply only, CDS only and the joint specification on exactly the same observations within a tenor from 2023Q2 through 2026Q2. The 5Y sample covers Australia, Canada, the U.K. and New Zealand. At 10Y Sweden replaces Australia.
 
@@ -316,10 +314,11 @@ Supply slopes use bp of compression per ten GDP percentage points. CDS slopes us
 
 **Sources**
 
-- Sources: Bloomberg and national supply data. Final report, Section 5.5. Country and quarter effects. HAC intervals with two lags.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/supply_cds_joint_results.csv
+Sources: Bloomberg and national supply data. Final report, Section 5.5. Country and quarter effects. HAC intervals with two lags.
 
-## 28. Why we model changes instead of levels
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/supply_cds_joint_results.csv
+
+## 26. Why we model changes instead of levels
 
 ADF takes a unit root as the null, while KPSS takes stationarity as its null. The 10Y trend ADF p-value is 0.0165 and is sensitive to lag choice. We therefore avoid claiming stable long-run mean reversion.
 
@@ -327,10 +326,11 @@ MA(1) has the lowest corrected Akaike information criterion at both maturities. 
 
 **Sources**
 
-- Source: Final report, Sections 3.6 and 5.6. ADF and KPSS specifications omit a time trend.
-- Said and Dickey (1984), Kwiatkowski et al. (1992), Hurvich and Tsai (1989).
+Source: Final report, Sections 3.6 and 5.6. ADF and KPSS specifications omit a time trend.
 
-## 29. Bilateral gains concentrate in 2026
+Said and Dickey (1984), Kwiatkowski et al. (1992), Hurvich and Tsai (1989).
+
+## 27. Bilateral gains concentrate in 2026
 
 For 5Y we have 40 origins in 2025 and 33 in 2026. For 10Y the counts are 41 and 30. Pooling the eight markets gives 584 and 568 bilateral errors. The full-sample 10Y MA improvement is less than 0.001 bp.
 
@@ -338,10 +338,11 @@ Australia accounts for 84% of the 5Y and 71% of the 10Y reduction in 2026 pooled
 
 **Sources**
 
-- Source: Bloomberg. Final report, Table 3. Forecast origins from January 17, 2025 to September 18, 2026.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_one_week_blp_rmse.csv
+Source: Bloomberg. Final report, Table 3. Forecast origins from January 17, 2025 to September 18, 2026.
 
-## 30. Position sizing changes exposure and drawdown
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/tables/treasury_one_week_blp_rmse.csv
+
+## 28. Position sizing changes exposure and drawdown
 
 Compare the gross case with a cost scenario of one quarter basis point per unit of deployed DV01 per round trip. The charge is a modeling assumption. The indicative marks do not capture execution, financing, carry or roll. Sharpe, drawdown and weekly volatility are calculated before costs. With AR and EWMA filtering, zero-cost Sharpe was 0.43, and maximum drawdown was 4.54 basis points. Every strategy lost money at a quarter basis point. AR with EWMA filtering lost the least.
 
@@ -349,10 +350,11 @@ Each signal trades the same calendar. Gross metrics use next-session entry. The 
 
 **Sources**
 
-- Source: Supplement, trading intervals. Weekly SD in bp. P&L and maximum drawdown in spread bp. Sharpe is an annualized proxy.
-- Supporting materials: reproduction/trading_intervals.csv.
+Source: Supplement, trading intervals. Weekly SD in bp. P&L and maximum drawdown in spread bp. Sharpe is an annualized proxy.
 
-## 31. The EWMA filter leaves most of the budget idle
+Supporting materials: reproduction/trading_intervals.csv.
+
+## 29. The EWMA filter leaves most of the budget idle
 
 Both panels use the same AR signal and the same vertical scale. The equal-weight trade ends down 15.55 basis points after costs. The EWMA filter reduces exposure and the loss to 0.64 basis points.
 
@@ -360,10 +362,11 @@ Filtered AR trades in 57 of 72 weeks, using 13.9% of the DV01 budget on average.
 
 **Sources**
 
-- Source: Bloomberg and authors’ simulation. Final report, Section 5.6. The 0.25 bp cost is illustrative.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/final_trading_weekly_paths.csv
+Source: Bloomberg and authors’ simulation. Final report, Section 5.6. The 0.25 bp cost is illustrative.
 
-## 32. The supply adjustment changed five positions
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/final_trading_weekly_paths.csv
+
+## 30. The supply adjustment changed five positions
 
 The monthly test uses finalized monthly positions to ask whether changes in outside-central-bank duration and spreads move together. A bond can cross a maturity boundary while it is still outstanding. For example, this matters for Swedish 10Y results. The flow test asks what could have been used by a Friday forecast. We only use public auction or gilt-sale flows settled before the origin. The added DV01 signal increases RMSE in all four comparisons. The equal-weight overlay improves cumulative net proxy P&L by 3.38 bp, with a block-bootstrap interval of −0.88 to +9.94 bp. It still loses 12.03 bp at the assumed 0.25 bp round-trip charge.
 
@@ -371,39 +374,35 @@ The incremental interval describes a difference in cumulative P&L, unlike the in
 
 **Sources**
 
-- Sources: AOFM, Bank of England and Bloomberg. Final report, Section 5.6. Paired four-week circular blocks, 2,000 draws.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/public_supply_forecasting_2026-12-08/
+Sources: AOFM, Bank of England and Bloomberg. Final report, Section 5.6. Paired four-week circular blocks, 2,000 draws.
 
-## 33. Benchmark measures and market structure
+https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/public_supply_forecasting_2026-12-08/
 
-Thank you for listening. The original CIP series and research papers are listed here.
+## 31. References
 
-The reference paper is the Federal Reserve discussion paper. The separately published V4 data are the comparison benchmark.
-
-**Sources**
-
-- Full bibliographic details and data links appear in the Word-aligned final report.
-- Final report bibliography. https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/
-
-## 34. Arbitrage, safe assets and sovereign credit
-
-These studies motivate the tests of bond supply, sovereign credit and intermediaries. Our decomposition does not establish which mechanism prevailed.
+The references begin with the BIS analysis of swap spreads and include the official bond and central bank data.
 
 **Sources**
 
-- Full bibliographic details and data links appear in the Word-aligned final report.
-- Final report bibliography. https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/
+See the individual citations and links on this page.
 
-## 35. Official data and instrument coverage
+## 32. References
 
-Stocks and measured central bank holdings must use compatible issuer coverage and valuations. The German sample covers broader government. Denmark is a separate reconstruction. OECD GDP is in current local prices.
+The V4 data set is our benchmark. The Federal Reserve discussion paper provides the decomposition.
 
 **Sources**
 
-- Source directory: final report, Section 4 and bibliography. Supporting materials include data definitions and frozen inputs.
-- https://github.com/charlotte7795/treasury-convenience-research/tree/16da8ef2c89cd272c3b8fd41c416237b606bc4bb/results/final_execution_2026-12-04/
+See the individual citations and links on this page.
 
-## 36. Methods and acknowledgments
+## 33. References
+
+These papers cover market structure, safe asset demand, sovereign credit and the time series methods used in the analysis.
+
+**Sources**
+
+See the individual citations and links on this page.
+
+## 34. References
 
 Samim Ghamami provided early research direction and guidance on replication. Rob Reider and Calin Ciordas provided project mentorship.
 
@@ -413,5 +412,6 @@ The updated Beamer theme adapts the original with new layout, typography, colors
 
 **Sources**
 
-- Adapted from Timothy Sanders, New York University (NYU) Presentation Template, CC BY 4.0. Source and license in the notes.
-- https://www.overleaf.com/latex/templates/new-york-university-nyu-presentation-template/vgnmxfjctkcr (license: https://creativecommons.org/licenses/by/4.0/)
+Adapted from Timothy Sanders, New York University (NYU) Presentation Template, CC BY 4.0. Source and license in the notes.
+
+https://www.overleaf.com/latex/templates/new-york-university-nyu-presentation-template/vgnmxfjctkcr (license: https://creativecommons.org/licenses/by/4.0/)

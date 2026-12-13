@@ -1,30 +1,30 @@
 # Seven-minute speaking track
 
-Times are elapsed. Start with Charlotte. Hand off at 3:25 after slide 9. End on slide 21. Reserve slides 22–36 for questions.
+Times are elapsed. Start with Charlotte. Hand off at 3:25 after slide 9. End on slide 19. Reserve slides 20–34 for questions.
 
 ## Charlotte Liu | 0:00 to 3:25
 
-*Spend time on slides 7–9. If needed, skip the example on slide 4. Hand off before slide 10.*
+*Spend time on slides 7–9. If needed, skip the example on slide 3. Hand off before slide 10.*
 
 **0:00 · Slide 1 · The question**
 
 Hi, we’re Charlotte and Elivia. Treasury convenience has recovered since 2023. Does that mean investors started valuing Treasuries more, or did something change in foreign bond markets?
 
-**0:15 · Slide 2 · History**
+**0:15 · Slide 2 · Two comparisons**
 
-Here’s the longer history. For years, investors accepted a lower yield on Treasuries than on comparable foreign bonds hedged into dollars. That advantage faded. By 2022 both lines were well below zero. These are public G10 medians. For the recent rebound, we keep the same eight markets throughout.
+The distinction on this slide matters. We first compare benchmark rates to measure the cost of getting dollars through a hedge. Then we compare government bond yields. That second difference is what we call relative Treasury convenience.
 
-**0:41 · Slide 3 · Two comparisons**
-
-The distinction on this slide matters. On the left we compare benchmark rates to measure the cost of getting dollars through a hedge. On the right we compare government bond yields. That second difference is what we call relative Treasury convenience.
-
-**1:05 · Slide 4 · Example**
+**0:39 · Slide 3 · Example**
 
 A quick example. A five percent euro return becomes just under three percent in dollars, because the forward contract makes each dollar more expensive to buy back.
 
-**1:20 · Slide 5 · Equation 6**
+**0:54 · Slide 4 · Equation 6**
 
 Both comparisons use the same currency hedge. Subtract them and the hedge cancels. The sign to remember is the minus sign before the foreign swap spread. When that spread narrows, relative Treasury convenience rises, holding everything else fixed.
+
+**1:16 · Slide 5 · History**
+
+How has this measure changed over time? For years, investors accepted a lower yield on Treasuries than on comparable foreign bonds hedged into dollars. That advantage faded. By 2022 both lines were well below zero. These are public G10 medians. For the recent rebound, we keep the same eight markets throughout.
 
 **1:42 · Slide 6 · Replication**
 
@@ -44,7 +44,7 @@ But look inside those spreads. At five years, foreign swap rates fell much faste
 
 ## Elivia Cong | 3:25 to 7:00
 
-*Emphasize slides 12 and 18. If needed, skip slides 13 and 20. Stop on slide 21 for questions.*
+*Emphasize slides 12 and 17. If time is short, skip slide 13. Pause on slide 19 for questions.*
 
 **3:25 · Slide 10 · Supply**
 
@@ -70,26 +70,19 @@ We also checked sovereign credit risk. Wider credit spreads tend to coincide wit
 
 Could we forecast next week’s change? For both baskets, predicting no change wins. Forecasting each country separately gives small improvements, but those gains come from 2026 and depend heavily on Australia.
 
-**5:27 · Slide 16 · Public flows**
+**5:27 · Slide 16 · Direction and sizing**
 
-We also tried using only supply flows that had already settled in Australia and the U.K. Forecast errors rose in all four comparisons.
+We match the two bonds’ dollar sensitivity to a one-basis-point yield change. If convenience is forecast to rise, we buy Treasuries and short the hedged foreign bonds. We reverse the trade for a decline. The filter skips weak signals and leaves the unused budget idle.
 
-**5:40 · Slide 17 · Trading rule**
+**5:52 · Slide 17 · Trading performance**
 
-We then matched the interest-rate sensitivity of the two bonds and used the forecast to choose which one to buy.
+We enter in the next session after each signal. The first number in each cell is MA, the second is AR. Before costs, the equal-weight trades gained about two and a half basis points over seventy-two weeks. With a quarter-basis-point round trip, all ten combinations lost money. The AR strategy with the EWMA filter lost the least, about two thirds of a basis point.
 
-**5:52 · Slide 18 · Execution timing**
+**6:24 · Slide 18 · Cumulative performance**
 
-The key trading result is timing. The first bar uses weekly averages that include prices from before we could trade. Keep the same seventy-two signals, but enter after the signal. The apparent gain falls from about twenty basis points to just two and a half. An illustrative quarter-basis-point round trip turns that into a fifteen-basis-point loss.
+The equal-weight paths show sharp losses in spring 2026. These are changes in spreads per unit of interest-rate risk, not returns on capital.
 
-**6:24 · Slide 19 · Cumulative performance**
+**6:39 · Slide 19 · Main findings and future work**
 
-Both strategies lose after that charge. These lines measure spread P&L per unit of rate risk, not returns on invested capital.
+Narrower foreign swap spreads explain the rebound, but the cause remains open. Adding Australian auction allotments and U.K. gilt sales raised forecast errors. Next we would test unexpected issuance and use executable quotes to refine trade entry. Thank you.
 
-**6:36 · Slide 20 · Uncertainty**
-
-Even before costs, the intervals for average weekly P&L include zero.
-
-**6:43 · Slide 21 · Close**
-
-What we can explain is the rebound’s arithmetic. Foreign swap rates mattered most at five years and foreign bond yields at ten. We cannot yet identify a single cause or a reliable trade. Thank you.

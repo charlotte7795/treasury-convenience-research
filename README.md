@@ -17,7 +17,7 @@ The Rebound in Relative U.S. Treasury Convenience. Slides 1–21 cover the talk,
 
 ## Final Report
 
-This is the current report, typeset in LaTeX to match the original Word layout and checked against the course guidelines. The main PDF is 15 pages, including references. The supplement is separate.
+The 17-page PDF contains the 15-page report (including references) and a [two-page appendix](results/final_report_submission_2026-12-11/Treasury_Convenience_Short_Appendix.pdf). The supporting materials remain separate.
 
 | File | Contents |
 | --- | --- |
